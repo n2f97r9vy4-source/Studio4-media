@@ -1,22 +1,22 @@
 {
  "colore": "oliva",
  "argomento": "Rame",
- "foto": "cubico",
+ "foto": "cubico30",
  "prodotti": [
   "cubico"
  ],
  "larghezza_foto": 480,
  "copertina": {
-  "tag": "Dicembre · Rame",
-  "titolo": "Rame che<br>precipita<br>in botte?<br><em>Usa quello<br>legato.</em>",
-  "sotto": "Cubico: rame al gluconato, <span>stabile da pH 1 a 10.</span>",
-  "box": "Cosa fa il rame e perché questo resta sciolto. Scorri."
+  "tag": "Dicembre · Acqua dura",
+  "titolo": "Acqua dura?<br>Il rame<br><em>si blocca.</em>",
+  "sotto": "Cubico: rame al gluconato, <span>resta sciolto da pH 1 a 10.</span>",
+  "box": "Perché il rame si perde in botte e cosa fa nella pianta. Scorri."
  },
  "slide": [
   {
    "tipo": "dose",
    "titolo": "Cubico:<br><em>la dose giusta.</em>",
-   "foto": "cubico",
+   "foto": "cubico30",
    "etichetta": "Per foglia, tutte le colture",
    "valore": "200–400 ml/hl",
    "nota": "Per radice: 2–3 l/ha",
@@ -34,42 +34,42 @@
    "titolo": "Cosa fa<br><em>nella pianta.</em>",
    "voci": [
     [
+     "🧪",
+     "Rame legato al gluconato",
+     "Lo stabilizza: l'etichetta dichiara la frazione chelata stabile da pH 1 a 10."
+    ],
+    [
      "🌿",
      "Pareti più robuste",
      "Il rame serve a fare la lignina: tessuti più consistenti."
     ],
     [
-     "☀️",
-     "Fotosintesi e respirazione",
-     "È negli enzimi che spostano l'energia dentro le cellule."
-    ],
-    [
-     "🧪",
-     "Legato al gluconato",
-     "L'acido gluconico avvolge il rame: resta sciolto e passa meglio nella foglia."
+     "⚡",
+     "Energia nelle cellule",
+     "È negli enzimi di fotosintesi e respirazione."
     ],
     [
      "🍃",
      "Foglia o radice",
-     "200–400 ml/hl per foglia, 2–3 l/ha in fertirrigazione."
+     "200–400 ml/hl per foglia, 2–3 l/ha per radice. In più 2,2% di azoto."
     ]
    ],
    "fonte": "Dall'etichetta; ruoli degli elementi da nozioni di fisiologia vegetale."
   },
   {
    "tipo": "sapevi",
-   "titolo": "Rame e calcare non vanno d'accordo.",
-   "grande": "Con il pH sopra 7 il rame libero forma sali che non si sciolgono più.",
-   "piccolo": "Legato al gluconato resta disponibile: in etichetta è stabile da pH 1 a pH 10.",
+   "titolo": "Rame concime non è rame fungicida.",
+   "grande": "Il rame nutriente si dà a dosi piccole e serve alla pianta, non a difenderla.",
+   "piccolo": "Cubico è un concime: porta rame (6%) in forma che resta disponibile anche con acqua dura.",
    "punti": [
-    "Il rame si sposta poco: i sintomi partono dalle foglie giovani",
-    "Troppo fosforo e zinco ne frenano l'assorbimento",
-    "Consentito in agricoltura biologica"
+    "Con pH sopra 7 il rame libero forma sali insolubili",
+    "Si sposta poco: i sintomi partono dalle foglie giovani",
+    "Troppo fosforo e zinco ne frenano l'assorbimento"
    ],
-   "chiusa": "Con il terreno freddo la via fogliare arriva prima.",
+   "chiusa": "Con il terreno freddo di dicembre, la via fogliare arriva prima.",
    "fonte": "Dall'etichetta; ruoli degli elementi da nozioni di fisiologia vegetale."
   }
  ],
- "didascalia": "Rame che precipita in botte? 🌿\n\nCon acqua dura e pH sopra 7 il rame libero forma sali che non si sciolgono più. Cubico porta rame legato all'acido gluconico: resta in soluzione da pH 1 a 10 e passa meglio nella foglia. E a dicembre, con il terreno freddo, per foglia arriva prima che dalle radici.\n\nCosa fa il rame: serve a costruire la lignina, quindi tessuti più robusti, ed è negli enzimi che spostano l'energia nelle cellule.\n\n💧 La dose giusta\n• Per foglia: 200–400 ml/hl\n• Per radice: 2–3 l/ha\nSolo in caso di bisogno riconosciuto, senza superare le dosi.\n\nConsentito in agricoltura biologica. Dosi da etichetta. Lo trovi al banco, Studio 4 · Vittoria.\n\n#studio4srl #rame #concime #biologico #serra",
+ "didascalia": "Acqua dura? Il rame si blocca. 💧\n\nIn botte, con acqua dura e pH sopra 7, il rame libero forma sali che non si sciolgono più. Cubico porta rame legato all'acido gluconico: l'etichetta dichiara la frazione chelata stabile da pH 1 a 10. E a dicembre, con il terreno freddo, la via fogliare arriva prima delle radici.\n\nCosa fa il rame: serve a costruire la lignina (tessuti più robusti) ed è negli enzimi di fotosintesi e respirazione. Cubico è un concime, non un trattamento antiparassitario.\n\n💧 La dose giusta\n• Per foglia: 200–400 ml/hl\n• Per radice: 2–3 l/ha\nRame 6% e azoto 2,2%. Solo in caso di bisogno riconosciuto, senza superare le dosi.\n\n💡 Lo sapevi? Il rame si sposta poco nella pianta: la carenza si vede prima sulle foglie giovani.\n\nConsentito in agricoltura biologica. Dosi da etichetta. Lo trovi al banco, Studio 4 · Vittoria.\n#studio4srl #rame #concime #biologico #serra",
  "id": "cubico"
 }

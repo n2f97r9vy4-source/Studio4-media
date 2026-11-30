@@ -1,7 +1,7 @@
 {
  "colore": "verde",
  "argomento": "Muffa grigia",
- "foto": "switch28",
+ "foto": "switch30",
  "prodotti": [
   "switch"
  ],
@@ -15,7 +15,7 @@
   {
    "tipo": "dose",
    "titolo": "Switch:<br><em>la dose giusta.</em>",
-   "foto": "switch28",
+   "foto": "switch30",
    "etichetta": "Pomodoro, campo e serra",
    "valore": "60–80 g/hl",
    "nota": "0,8 kg/ha",
