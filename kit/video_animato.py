@@ -103,7 +103,7 @@ background:linear-gradient(180deg,#eaf4ec 0%,#d6ead9 100%)}}
 <div class="bgc" style="left:640px;top:480px;width:640px;height:640px"></div>
 <div class="bgc" style="left:80px;top:1500px;width:520px;height:520px;background:rgba(40,150,70,.07)"></div>
 
-<div id="ph" class="abs"><img id="phimg" src="{foto('hook')}"><div class="cred" id="phcred">{cred('hook')}</div></div>
+<div id="ph" class="abs"><img id="phimg" src="{foto('hook')}" style="object-position:{h.get('focus','50% 50%')}"><div class="cred" id="phcred">{cred('hook')}</div></div>
 <div id="fade" class="abs"></div>
 <div id="hcard" class="abs"><div class="t">{h['titolo']}</div><div class="pillg">{esc(h['pill'])}</div></div>
 
