@@ -152,52 +152,55 @@ function ap2(el,t,t0,t1,dur=0.5,dy=36){{ // appare a t0, sparisce a t1
 const cardsN={len(c['voci'])}, chipsDN={len(p['chip'])}, chipsEN={len(d['chip'])};
 const BARV={b['barra']};
 function render(t){{
- // --- scena A/B: foto che passa da schermo intero a riquadro
- const m=E((t-3.5)/0.6);
+ // Ordine: A gancio 0-3.9 | D prodotto 3.9-8.1 | B dato 7.5-13.6 | C come agisce 13.0-18.3 | E dose 18.1-23.6 | F chiusura 23.4-27.2
+ const bi=E((t-7.5)/0.6), bo=E((t-13.0)/0.6);   // B entra da destra, esce a sinistra
+ const dOut=E((t-7.5)/0.6);                       // D esce a sinistra
+ // --- foto del gancio: schermo intero (A), poi riquadro in scena B
  const ph=$('ph');
- const x=L(0,60,m), y=L(0,292,m), w=L(1080,960,m), h=L(1920,500,m), r=L(0,44,m);
- // uscita scena B: scorre a sinistra 9.0-9.6
- const so=E((t-9.0)/0.6);
- ph.style.left=(x-so*1200)+'px';ph.style.top=y+'px';ph.style.width=w+'px';ph.style.height=h+'px';ph.style.borderRadius=r+'px';
- ph.style.opacity=t>9.7?0:1;
- $('phimg').style.transform=`scale(${{1+0.07*cl(t/3.6)}})`;
- $('phcred').style.opacity=cl((t-3.8)/0.3);
+ if(t<3.95){{
+  ph.style.left='0px';ph.style.top='0px';ph.style.width='1080px';ph.style.height='1920px';ph.style.borderRadius='0px';
+  ph.style.opacity=1-E((t-3.4)/0.5);
+  $('phimg').style.transform=`scale(${{1+0.07*cl(t/3.6)}})`;
+  $('phcred').style.opacity=0;
+ }} else {{
+  ph.style.left=((1-bi)*1200-bo*1200+60)+'px';ph.style.top='292px';ph.style.width='960px';ph.style.height='500px';ph.style.borderRadius='44px';
+  ph.style.opacity=(t<7.4||t>13.7)?0:1;
+  $('phimg').style.transform='scale(1.07)';
+  $('phcred').style.opacity=cl((t-7.9)/0.3);
+ }}
  $('fade').style.opacity=1-E((t-3.4)/0.5);
  const hc=$('hcard'); hc.style.opacity=(t<0.3?E(t/0.3):1)*(1-E((t-3.4)/0.4)); hc.style.transform=`translateY(${{t<0.3?(1-E(t/0.3))*30:0}}px)`;
  // header
- const hdr=t>=23.4?0:1; $('tag').style.opacity=hdr; $('logo').style.opacity=(t>=23.4?0:1);
- // --- scena B
- const sB=$('sB'); sB.style.opacity=t<3.9?0:(t>9.7?0:1); sB.style.transform=`translateX(${{-so*1200}}px)`;
- ap($('dk'),t,4.0,0.5,40);
- const bu=E((t-4.2)/1.6)*BARV; $('barf').style.width=(bu*784)+'px'; $('knob').style.left=(bu*784-15)+'px';
- ap($('chipB'),t,5.5); ap($('pillB'),t,7.0);
- // --- scena C
- const sC=$('sC'); const ci=E((t-9.0)/0.6), co=E((t-13.7)/0.5);
- sC.style.opacity=(t<9.0||t>14.3)?0:(1-co); sC.style.transform=`translateX(${{(1-ci)*1200}}px)`;
- const ct=[10.0,10.6,11.2];
- for(let i=0;i<cardsN;i++){{const el=$('c'+i);el.style.top=(769+i*158)+'px';ap(el,t,ct[i]);}}
- ap($('pillC'),t,12.0);
- // --- scena D
- const sD=$('sD'); const dOut=E((t-17.7)/0.5);
- sD.style.opacity=(t<14.4||t>=18.3)?0:1;
- const cs=E((t-14.5)/0.6); const circ=$('circ'); circ.style.transform=`scale(${{cs}})`; circ.style.opacity=cs*(1-dOut);
+ $('tag').style.opacity=(t>=23.4?0:1); $('logo').style.opacity=(t>=23.4?0:1);
+ // --- scena D (prodotto, 2a slide)
+ const sD=$('sD');
+ sD.style.opacity=(t<3.9||t>8.2)?0:1; sD.style.transform=`translateX(${{-dOut*1200}}px)`;
+ const cs=E((t-4.1)/0.6); const circ=$('circ'); circ.style.transform=`scale(${{cs}})`; circ.style.opacity=cs;
  const bt=$('bott'); const bw=bt.naturalWidth/bt.naturalHeight*740;
- // bottiglia: da cerchio (centro) a posizione piccola in basso a sinistra (scena E)
- const tx=L(540-bw/2,70,dOut), ty=L(365,1250,dOut), th=L(740,470,dOut);
- bt.style.height=th+'px'; bt.style.left=tx+'px'; bt.style.top=ty+'px';
+ bt.style.height='740px'; bt.style.left=(540-bw/2)+'px'; bt.style.top='365px';
  bt.style.opacity=cs; bt.style.transform=`scale(${{L(0.6,1,cs)}})`;
- const bd=$('badgeD'); ap2(bd,t,15.5,17.7,0.5,0); bd.style.transform=`scale(${{L(0.4,1,E((t-15.5)/0.5))}})`;
- ap2($('nameD'),t,15.0,17.7); ap2($('subD'),t,15.5,17.7);
- let yy=1428; for(let i=0;i<chipsDN;i++){{const el=$('pd'+i); ap2(el,t,16.0+i*0.5,17.7); el.style.top=(yy+i*84)+'px'; el.style.left=((1080-el.offsetWidth)/2)+'px';}}
- // --- scena E
+ const bd=$('badgeD'); bd.style.opacity=E((t-5.1)/0.5); bd.style.transform=`scale(${{L(0.4,1,E((t-5.1)/0.5))}})`;
+ ap($('nameD'),t,4.6); ap($('subD'),t,5.1);
+ let yy=1428; for(let i=0;i<chipsDN;i++){{const el=$('pd'+i); ap(el,t,5.6+i*0.5); el.style.top=(yy+i*84)+'px'; el.style.left=((1080-el.offsetWidth)/2)+'px';}}
+ // --- scena B (dato)
+ const sB=$('sB'); sB.style.opacity=(t<7.4||t>13.7)?0:1; sB.style.transform=`translateX(${{(1-bi)*1200-bo*1200}}px)`;
+ ap($('dk'),t,8.0,0.5,40);
+ const bu=E((t-8.2)/1.6)*BARV; $('barf').style.width=(bu*784)+'px'; $('knob').style.left=(bu*784-15)+'px';
+ ap($('chipB'),t,9.5); ap($('pillB'),t,11.0);
+ // --- scena C (come agisce)
+ const sC=$('sC'); const ci=E((t-13.0)/0.6), co=E((t-17.7)/0.5);
+ sC.style.opacity=(t<13.0||t>18.3)?0:(1-co); sC.style.transform=`translateX(${{(1-ci)*1200}}px)`;
+ const ct=[14.0,14.6,15.2];
+ for(let i=0;i<cardsN;i++){{const el=$('c'+i);el.style.top=(769+i*158)+'px';ap(el,t,ct[i]);}}
+ ap($('pillC'),t,16.0);
+ // --- scena E (dose)
  const sE=$('sE'); const eo=E((t-22.6)/0.8);
- const showE=(t>=17.9&&t<23.6);
- sE.style.opacity=showE?1:0;
+ const showE=(t>=18.1&&t<23.6);
  ap($('ph3'),t,18.2,0.5,30); sE.style.transform=`translateY(${{eo*60}}px)`; sE.style.opacity=showE?(1-eo):0;
  ap($('bx'),t,18.5,0.5,30); $('bigE').style.opacity=E((t-19.0)/0.4);
- const be=$('bottE'); be.style.display=(t>=18.3&&t<23.6)?'block':'none';
+ const be=$('bottE'); be.style.display=showE?'block':'none'; be.style.opacity=E((t-18.6)/0.4);
  const ex=[19.5,20.1,20.7]; for(let i=0;i<chipsEN;i++){{const el=$('ce'+i); el.style.top=(1235+i*118)+'px'; ap(el,t,ex[i]);}}
- // --- scena F
+ // --- scena F (chiusura)
  const sF=$('sF'); sF.style.opacity=t>=23.4?1:0;
  ap($('lcard'),t,23.5,0.5,30); ap($('ftit'),t,24.0); ap($('fpill'),t,24.5); ap($('flegal'),t,24.5);
 }}
