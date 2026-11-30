@@ -1,0 +1,80 @@
+{
+ "id": "radicone",
+ "tag": "Radici · Biologico",
+ "bottiglia": "kit/assets/foto/radicone.png",
+ "hook": {
+  "file": "kit/animati/foto/rv_hook.jpg",
+  "credito": "Foto: Shixart1985 · CC BY 2.0 · Wikimedia Commons",
+  "titolo": "Appena trapiantato?<br><em>Il lavoro vero<br>è sotto terra.</em>",
+  "pill": "Cosa serve alle radici 👇",
+  "focus": "50% 50%"
+ },
+ "dato": {
+  "label": "Dichiarato in etichetta",
+  "pre": "Radici fino a ",
+  "grande": "2,5×",
+  "barra": 1.0,
+  "sx": "1×",
+  "dx": "2,5×",
+  "sotto": "Lo dice il produttore: merito dell'equilibrio tra auxine e citochinine.",
+  "chip": [
+   "🧪",
+   "Sostanza organica <b>30%</b> con molecole sotto 50 kDa"
+  ],
+  "pill": "Ecco come lavora sotto terra."
+ },
+ "agisce": {
+  "file": "kit/animati/foto/rv_mech.jpg",
+  "credito": "Foto: Goldlocki · CC BY-SA 3.0 · Wikimedia Commons",
+  "badge": "Pomodoro · serra",
+  "voci": [
+   [
+    "🌱",
+    "Auxine e citochinine",
+    "Per germinazione e sviluppo delle radici"
+   ],
+   [
+    "🔬",
+    "Zinco, chiave degli enzimi",
+    "Serve per enzimi e per l'ormone degli internodi"
+   ],
+   [
+    "❄️",
+    "Meno stress",
+    "Riduce stress da trapianto, gelo e carenza idrica"
+   ]
+  ],
+  "pill": "Alghe brune + zinco chelato · da etichetta"
+ },
+ "prodotto": {
+  "nome": "Radic One",
+  "sub": "Concime organico azotato",
+  "badge": [
+   "0,2%",
+   "zinco chelato EDTA"
+  ],
+  "chip": [
+   "Consentito in agricoltura biologica",
+   "Chelato stabile da pH 4 a 9"
+  ]
+ },
+ "dose": {
+  "file": "kit/animati/foto/rv_dose.jpg",
+  "credito": "Foto: Josef Schlaghecken · CC BY-SA 4.0 · Wikimedia Commons",
+  "badge": "Pomodoro · dopo il trapianto",
+  "label": "Dose da etichetta",
+  "grande": "5–10 L/ha",
+  "sotto": "2 interventi: a 7 giorni dal trapianto o 15 dopo la semina",
+  "chip": [
+   "Pomodoro, melanzana e peperone",
+   "Si conserva tra 4 e 40 °C",
+   "Consentito in agricoltura biologica"
+  ]
+ },
+ "chiusura": {
+  "titolo": "Parti col piede giusto: passa al banco di <em>Studio 4, a Vittoria.</em>",
+  "pill": "💬 Dopo quanti giorni dal trapianto intervieni? Scrivilo qui.",
+  "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino."
+ },
+ "didascalia": "Appena trapiantato? Il lavoro vero è sotto terra. 🌱\n\nRadic One è un concime organico azotato a base di alghe brune e zinco chelato. Secondo l'etichetta del produttore l'equilibrio tra auxine e citochinine favorisce lo sviluppo delle radici (fino a 2,5 volte la massa radicale), e aiuta contro lo stress da trapianto, gelo e carenza idrica. Lo zinco serve a produrre enzimi e l'ormone che regola lo sviluppo degli internodi.\n\n💧 Dose (da etichetta)\n• Pomodoro, melanzana, peperone: 5–10 L/ha\n• 2 interventi: a 7 giorni dal trapianto o 15 giorni dopo la semina\n• Per le altre colture guarda la tabella in etichetta\n\n30% di sostanza organica con peso molecolare sotto 50 kDa, carbonio organico 10%, azoto organico 1%, zinco chelato EDTA 0,2% (stabile da pH 4 a 9). Si conserva tra 4 e 40 °C. Consentito in agricoltura biologica.\n\nChiedi al banco: Studio 4, Vittoria. Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #radici #trapianto #biologico #serra"
+}
