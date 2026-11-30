@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Video animato 1080x1920 (formato "Portento"): gancio con foto, dato, come agisce, prodotto, dose, chiusura.
+"""Video animato 1080x1920 (formato "Portento"): gancio con foto, slide 2 = prodotto + dato (unite), come agisce, dose, chiusura.
 Uso: python3 kit/video_animato.py kit/animati/<id>.json [--fps 25] [--solo T1,T2,...]
 Le animazioni sono calcolate dal tempo t (JS render(t)): ogni fotogramma e' uno screenshot di Playwright."""
 import sys, json, subprocess, shutil, html
@@ -11,7 +11,7 @@ REPO = KIT.parent
 LOGO = KIT / "assets" / "logo_s4.png"
 FONTS = KIT / "fonts"
 W, H = 1080, 1920
-DUR = 27.2
+DUR = 24.2
 
 
 def fp(f):
@@ -48,7 +48,8 @@ background:linear-gradient(180deg,#eaf4ec 0%,#d6ead9 100%)}}
 #tag{{left:60px;top:182px;font-size:27px;font-weight:700;letter-spacing:3.5px;color:#1f8a3b;text-transform:uppercase}}
 #tag i{{display:inline-block;width:15px;height:15px;border-radius:50%;background:#1f8a3b;margin-right:14px}}
 #logo{{left:790px;top:150px;width:230px}}
-#ph{{overflow:hidden;background:#123f1f}}
+#ph{{left:0;top:0;width:{W}px;height:{H}px;overflow:hidden;background:#123f1f}}
+#phcred{{bottom:880px;left:60px}}
 #ph img{{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}}
 #fade{{left:0;top:0;width:{W}px;height:460px;background:linear-gradient(180deg,#f3f9f4 0%,rgba(243,249,244,.92) 35%,rgba(243,249,244,0) 100%)}}
 #hcard{{left:60px;top:1065px;width:880px;background:#fff;border-radius:44px;padding:54px 54px 48px;box-shadow:0 20px 60px rgba(0,0,0,.18)}}
@@ -58,7 +59,7 @@ background:linear-gradient(180deg,#eaf4ec 0%,#d6ead9 100%)}}
 #hcard .pillg{{margin-top:36px}}
 .cred{{position:absolute;left:30px;bottom:22px;font-size:19px;color:rgba(255,255,255,.92);text-shadow:0 1px 6px rgba(0,0,0,.7)}}
 .badge{{position:absolute;right:26px;top:26px;background:#fff;color:#123f1f;font-weight:700;font-size:26px;padding:12px 26px;border-radius:30px}}
-#dk{{left:60px;top:827px;width:880px;height:420px;background:#123f1f;border-radius:44px;padding:44px 48px;color:#fff}}
+#dk{{left:60px;top:985px;width:880px;height:400px;background:#123f1f;border-radius:44px;padding:44px 48px;color:#fff}}
 #dk .l{{font-size:22px;font-weight:700;letter-spacing:3.5px;color:#cfe6d4;text-transform:uppercase}}
 #dk .big{{font-size:104px;font-weight:700;letter-spacing:-3px;line-height:1.05;margin-top:12px}}
 #dk .big small{{font-size:44px;font-weight:500;letter-spacing:0;margin-right:10px}}
@@ -71,18 +72,18 @@ background:linear-gradient(180deg,#eaf4ec 0%,#d6ead9 100%)}}
 .chip{{left:60px;width:880px;background:#fff;border-radius:34px;padding:26px 34px;display:flex;align-items:center;gap:26px;font-size:32px;font-weight:700;line-height:1.25;box-shadow:0 8px 30px rgba(0,60,20,.08)}}
 .chip .ic{{width:72px;height:72px;border-radius:36px;background:#e2f3e6;display:flex;align-items:center;justify-content:center;font-size:36px;flex:none}}
 .chip b{{color:#1f8a3b}}
-#chipB{{top:1275px}}
-#pillB{{left:60px;top:1450px}}
+#chipB{{top:1410px}}
+#pillB{{left:60px;top:1575px}}
 .card{{position:absolute;left:60px;width:880px;height:140px;background:#fff;border-radius:34px;display:flex;align-items:center;gap:26px;padding:0 34px;box-shadow:0 8px 30px rgba(0,60,20,.08)}}
 .card .ic{{width:72px;height:72px;border-radius:20px;background:#e2f3e6;display:flex;align-items:center;justify-content:center;font-size:38px;flex:none}}
 .ct{{font-size:38px;font-weight:700;line-height:1.1}} .cd{{font-size:27px;color:#456;margin-top:6px;line-height:1.2}}
 #pillC{{left:60px;top:1262px;background:#123f1f;color:#fff;font-weight:700;font-size:30px;padding:20px 38px;border-radius:40px;display:inline-block}}
-#circ{{left:150px;top:350px;width:780px;height:780px;border-radius:50%;background:#1f8a3b}}
+#circ{{left:280px;top:255px;width:520px;height:520px;border-radius:50%;background:#1f8a3b}}
 #bott{{left:0;top:0;height:740px}}
-#badgeD{{left:735px;top:360px;width:190px;height:190px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:700;color:#123f1f;box-shadow:0 10px 30px rgba(0,0,0,.2);border:6px solid #1f8a3b}}
-#badgeD b{{font-size:48px;line-height:1;color:#1f8a3b}} #badgeD span{{font-size:19px;line-height:1.15;margin-top:4px}}
-#nameD{{left:0;width:{W}px;top:1210px;text-align:center;font-size:96px;font-weight:700;letter-spacing:-2px}}
-#subD{{left:0;width:{W}px;top:1338px;text-align:center;font-size:40px;font-weight:700;color:#1f8a3b}}
+#badgeD{{left:690px;top:262px;width:176px;height:176px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:700;color:#123f1f;box-shadow:0 10px 30px rgba(0,0,0,.2);border:6px solid #1f8a3b}}
+#badgeD b{{font-size:42px;line-height:1;color:#1f8a3b}} #badgeD span{{max-width:132px;font-size:17px;line-height:1.15;margin-top:4px}}
+#nameD{{left:0;width:{W}px;top:795px;text-align:center;font-size:88px;font-weight:700;letter-spacing:-2px}}
+#subD{{left:0;width:{W}px;top:908px;text-align:center;font-size:36px;font-weight:700;color:#1f8a3b}}
 .chipD{{position:absolute;left:0;width:{W}px;text-align:center}}
 .chipD{{background:#fff;left:auto;width:auto;font-size:28px;font-weight:700;padding:14px 30px;border-radius:30px;box-shadow:0 6px 20px rgba(0,60,20,.08);white-space:nowrap}}
 #bx{{left:60px;top:927px;width:960px;height:285px;background:#123f1f;border-radius:44px;padding:40px 48px;color:#fff}}
@@ -107,7 +108,10 @@ background:linear-gradient(180deg,#eaf4ec 0%,#d6ead9 100%)}}
 <div id="fade" class="abs"></div>
 <div id="hcard" class="abs"><div class="t">{h['titolo']}</div><div class="pillg">{esc(h['pill'])}</div></div>
 
-<div id="sB" class="scene">
+<div id="sM" class="scene">
+ <div id="circ" class="abs"></div><img id="bott" class="abs" src="{bott}">
+ <div id="badgeD" class="abs"><b>{esc(p['badge'][0])}</b><span>{esc(p['badge'][1])}</span></div>
+ <div id="nameD" class="abs">{esc(p['nome'])}</div><div id="subD" class="abs">{esc(p['sub'])}</div>
  <div id="dk" class="abs"><div class="l">{esc(b['label'])}</div><div class="big"><small>{esc(b.get('pre',''))}</small>{esc(b['grande'])}</div>
  <div id="bar"><div id="barf"></div><div id="knob"></div></div><div id="bl">{esc(b['sx'])}</div><div id="br">{esc(b['dx'])}</div>
  <div class="s">{esc(b['sotto'])}</div></div>
@@ -119,13 +123,6 @@ background:linear-gradient(180deg,#eaf4ec 0%,#d6ead9 100%)}}
  <div id="ph2" class="abs" style="left:60px;top:292px;width:960px;height:436px;border-radius:44px;overflow:hidden;background:#123f1f"><img src="{foto('agisce')}" style="width:100%;height:100%;object-fit:cover"><div class="badge">{esc(c['badge'])}</div><div class="cred">{cred('agisce')}</div></div>
  {cards}
  <div id="pillC" class="abs">{esc(c['pill'])}</div>
-</div>
-
-<div id="sD" class="scene">
- <div id="circ" class="abs"></div><img id="bott" class="abs" src="{bott}">
- <div id="badgeD" class="abs"><b>{esc(p['badge'][0])}</b><span>{esc(p['badge'][1])}</span></div>
- <div id="nameD" class="abs">{esc(p['nome'])}</div><div id="subD" class="abs">{esc(p['sub'])}</div>
- {chipsD}
 </div>
 
 <div id="sE" class="scene">
@@ -152,57 +149,45 @@ function ap2(el,t,t0,t1,dur=0.5,dy=36){{ // appare a t0, sparisce a t1
 const cardsN={len(c['voci'])}, chipsDN={len(p['chip'])}, chipsEN={len(d['chip'])};
 const BARV={b['barra']};
 function render(t){{
- // Ordine: A gancio 0-3.9 | D prodotto 3.9-8.1 | B dato 7.5-13.6 | C come agisce 13.0-18.3 | E dose 18.1-23.6 | F chiusura 23.4-27.2
- const bi=E((t-7.5)/0.6), bo=E((t-13.0)/0.6);   // B entra da destra, esce a sinistra
- const dOut=E((t-7.5)/0.6);                       // D esce a sinistra
- // --- foto del gancio: schermo intero (A), poi riquadro in scena B
+ // Ordine: A gancio 0-3.9 | M prodotto+dato (2a slide) 3.9-10.6 | C come agisce 10.0-15.3 | E dose 15.1-20.6 | F chiusura 20.4-24.2
+ const mo=E((t-10.0)/0.6);                       // M esce a sinistra
+ // --- foto del gancio: schermo intero, poi dissolvenza
  const ph=$('ph');
- if(t<3.95){{
-  ph.style.left='0px';ph.style.top='0px';ph.style.width='1080px';ph.style.height='1920px';ph.style.borderRadius='0px';
-  ph.style.opacity=1-E((t-3.4)/0.5);
-  $('phimg').style.transform=`scale(${{1+0.07*cl(t/3.6)}})`;
-  $('phcred').style.opacity=0;
- }} else {{
-  ph.style.left=((1-bi)*1200-bo*1200+60)+'px';ph.style.top='292px';ph.style.width='960px';ph.style.height='500px';ph.style.borderRadius='44px';
-  ph.style.opacity=(t<7.4||t>13.7)?0:1;
-  $('phimg').style.transform='scale(1.07)';
-  $('phcred').style.opacity=cl((t-7.9)/0.3);
- }}
+ ph.style.opacity=t>=3.95?0:1-E((t-3.4)/0.5);
+ $('phimg').style.transform=`scale(${{1+0.07*cl(t/3.6)}})`;
+ $('phcred').style.opacity=cl((t-0.5)/0.4);
  $('fade').style.opacity=1-E((t-3.4)/0.5);
  const hc=$('hcard'); hc.style.opacity=(t<0.3?E(t/0.3):1)*(1-E((t-3.4)/0.4)); hc.style.transform=`translateY(${{t<0.3?(1-E(t/0.3))*30:0}}px)`;
  // header
- $('tag').style.opacity=(t>=23.4?0:1); $('logo').style.opacity=(t>=23.4?0:1);
- // --- scena D (prodotto, 2a slide)
- const sD=$('sD');
- sD.style.opacity=(t<3.9||t>8.2)?0:1; sD.style.transform=`translateX(${{-dOut*1200}}px)`;
+ $('tag').style.opacity=(t>=20.4?0:1); $('logo').style.opacity=(t>=20.4?0:1);
+ // --- scena M (slide 2: prodotto + dato)
+ const sM=$('sM');
+ sM.style.opacity=(t<3.9||t>10.7)?0:1; sM.style.transform=`translateX(${{-mo*1200}}px)`;
  const cs=E((t-4.1)/0.6); const circ=$('circ'); circ.style.transform=`scale(${{cs}})`; circ.style.opacity=cs;
- const bt=$('bott'); const bw=bt.naturalWidth/bt.naturalHeight*740;
- bt.style.height='740px'; bt.style.left=(540-bw/2)+'px'; bt.style.top='365px';
+ const bt=$('bott'); const BH=480; const bw=bt.naturalWidth/bt.naturalHeight*BH;
+ bt.style.height=BH+'px'; bt.style.left=(540-bw/2)+'px'; bt.style.top='275px';
  bt.style.opacity=cs; bt.style.transform=`scale(${{L(0.6,1,cs)}})`;
- const bd=$('badgeD'); bd.style.opacity=E((t-5.1)/0.5); bd.style.transform=`scale(${{L(0.4,1,E((t-5.1)/0.5))}})`;
- ap($('nameD'),t,4.6); ap($('subD'),t,5.1);
- let yy=1428; for(let i=0;i<chipsDN;i++){{const el=$('pd'+i); ap(el,t,5.6+i*0.5); el.style.top=(yy+i*84)+'px'; el.style.left=((1080-el.offsetWidth)/2)+'px';}}
- // --- scena B (dato)
- const sB=$('sB'); sB.style.opacity=(t<7.4||t>13.7)?0:1; sB.style.transform=`translateX(${{(1-bi)*1200-bo*1200}}px)`;
- ap($('dk'),t,8.0,0.5,40);
- const bu=E((t-8.2)/1.6)*BARV; $('barf').style.width=(bu*784)+'px'; $('knob').style.left=(bu*784-15)+'px';
- ap($('chipB'),t,9.5); ap($('pillB'),t,11.0);
+ const bd=$('badgeD'); bd.style.opacity=E((t-5.0)/0.5); bd.style.transform=`scale(${{L(0.4,1,E((t-5.0)/0.5))}})`;
+ ap($('nameD'),t,4.5); ap($('subD'),t,4.9);
+ ap($('dk'),t,5.6,0.5,40);
+ const bu=E((t-5.8)/1.6)*BARV; $('barf').style.width=(bu*784)+'px'; $('knob').style.left=(bu*784-15)+'px';
+ ap($('chipB'),t,7.2); ap($('pillB'),t,8.6);
  // --- scena C (come agisce)
- const sC=$('sC'); const ci=E((t-13.0)/0.6), co=E((t-17.7)/0.5);
- sC.style.opacity=(t<13.0||t>18.3)?0:(1-co); sC.style.transform=`translateX(${{(1-ci)*1200}}px)`;
- const ct=[14.0,14.6,15.2];
+ const sC=$('sC'); const ci=E((t-10.0)/0.6), co=E((t-14.7)/0.5);
+ sC.style.opacity=(t<10.0||t>15.3)?0:(1-co); sC.style.transform=`translateX(${{(1-ci)*1200}}px)`;
+ const ct=[11.0,11.6,12.2];
  for(let i=0;i<cardsN;i++){{const el=$('c'+i);el.style.top=(769+i*158)+'px';ap(el,t,ct[i]);}}
- ap($('pillC'),t,16.0);
+ ap($('pillC'),t,13.0);
  // --- scena E (dose)
- const sE=$('sE'); const eo=E((t-22.6)/0.8);
- const showE=(t>=18.1&&t<23.6);
- ap($('ph3'),t,18.2,0.5,30); sE.style.transform=`translateY(${{eo*60}}px)`; sE.style.opacity=showE?(1-eo):0;
- ap($('bx'),t,18.5,0.5,30); $('bigE').style.opacity=E((t-19.0)/0.4);
- const be=$('bottE'); be.style.display=showE?'block':'none'; be.style.opacity=E((t-18.6)/0.4);
- const ex=[19.5,20.1,20.7]; for(let i=0;i<chipsEN;i++){{const el=$('ce'+i); el.style.top=(1235+i*118)+'px'; ap(el,t,ex[i]);}}
+ const sE=$('sE'); const eo=E((t-19.6)/0.8);
+ const showE=(t>=15.1&&t<20.6);
+ ap($('ph3'),t,15.2,0.5,30); sE.style.transform=`translateY(${{eo*60}}px)`; sE.style.opacity=showE?(1-eo):0;
+ ap($('bx'),t,15.5,0.5,30); $('bigE').style.opacity=E((t-16.0)/0.4);
+ const be=$('bottE'); be.style.display=showE?'block':'none'; be.style.opacity=E((t-15.6)/0.4);
+ const ex=[16.5,17.1,17.7]; for(let i=0;i<chipsEN;i++){{const el=$('ce'+i); el.style.top=(1235+i*118)+'px'; ap(el,t,ex[i]);}}
  // --- scena F (chiusura)
- const sF=$('sF'); sF.style.opacity=t>=23.4?1:0;
- ap($('lcard'),t,23.5,0.5,30); ap($('ftit'),t,24.0); ap($('fpill'),t,24.5); ap($('flegal'),t,24.5);
+ const sF=$('sF'); sF.style.opacity=t>=20.4?1:0;
+ ap($('lcard'),t,20.5,0.5,30); ap($('ftit'),t,21.0); ap($('fpill'),t,21.5); ap($('flegal'),t,21.5);
 }}
 </script></body></html>"""
 
