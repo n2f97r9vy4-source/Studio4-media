@@ -1,0 +1,80 @@
+{
+ "id": "ridomil",
+ "tag": "Fungicida · Peronospora",
+ "bottiglia": "kit/assets/foto/ridomil.png",
+ "hook": {
+  "file": "kit/animati/foto/ri_hook.jpg",
+  "credito": "Foto: Scot Nelson · CC BY-SA 2.0 · Wikimedia Commons",
+  "titolo": "Peronospora?<br>Questo fungicida<br><em>va sempre in coppia.</em>",
+  "pill": "Perché 👇",
+  "focus": "50% 50%"
+ },
+ "dato": {
+  "label": "Composizione · da Prontuario",
+  "pre": "Metalaxil-M: ",
+  "grande": "44%",
+  "barra": 0.44,
+  "sx": "0%",
+  "dx": "100%",
+  "sotto": "Sistemico, codice FRAC 4. L'etichetta: sempre in miscela.",
+  "chip": [
+   "🧬",
+   "Concentrato solubile <b>SL</b> · flacone da <b>500 ml</b>"
+  ],
+  "pill": "Ecco come lavora nella pianta."
+ },
+ "agisce": {
+  "file": "kit/animati/foto/ri_mech.jpg",
+  "credito": "Foto: Scot Nelson · CC0 · Wikimedia Commons",
+  "badge": "Pomodoro · peronospora",
+  "voci": [
+   [
+    "🛡️",
+    "Fungicida sistemico",
+    "Per la peronospora di vite e colture orticole"
+   ],
+   [
+    "🤝",
+    "Sempre in miscela",
+    "Con fungicidi a diverso meccanismo d'azione"
+   ],
+   [
+    "🔁",
+    "Gruppo FRAC 4",
+    "Il codice FRAC indica il meccanismo d'azione del prodotto"
+   ]
+  ],
+  "pill": "Metalaxil-M 44% · da etichetta"
+ },
+ "prodotto": {
+  "nome": "Ridomil Gold",
+  "sub": "Fungicida · 480 SL",
+  "badge": [
+   "44%",
+   "metalaxil-M"
+  ],
+  "chip": [
+   "Fungicida sistemico",
+   "Sempre in miscela"
+  ]
+ },
+ "dose": {
+  "file": "kit/animati/foto/ri_dose.jpg",
+  "credito": "Foto: Petro Stelte · CC BY-SA 4.0 · Wikimedia Commons",
+  "badge": "Colture orticole",
+  "label": "Regola da etichetta",
+  "grande": "In miscela",
+  "sotto": "Sempre con fungicidi a diverso meccanismo d'azione. Dosi per coltura: etichetta o banco.",
+  "chip": [
+   "Fungicida sistemico per peronospora di vite e orticole",
+   "Concentrato solubile, flacone da 500 ml",
+   "Registrazione ministeriale n. 18800"
+  ]
+ },
+ "chiusura": {
+  "titolo": "Partner e dosi giuste: passa al banco di <em>Studio 4, a Vittoria.</em>",
+  "pill": "💬 Con quale fungicida lo abbini tu? Scrivilo qui.",
+  "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino."
+ },
+ "didascalia": "Peronospora? Questo fungicida va sempre in coppia. 🛡️\n\nRidomil Gold 480 SL è un fungicida sistemico a base di metalaxil-M (44%, codice FRAC 4) per il controllo della peronospora su vite e colture orticole. L'etichetta indica di applicarlo sempre in miscela con fungicidi a diverso meccanismo d'azione.\n\n💧 Dosi\nLe dosi e gli impieghi per coltura dipendono dall'etichetta autorizzata: leggila sul flacone oppure chiedi ai nostri tecnici, che ti indicano il partner giusto per la miscela.\n\nConcentrato solubile (SL), flacone da 500 ml. Registrazione ministeriale n. 18800.\n\nChiedi al banco: Studio 4, Vittoria. Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #peronospora #fungicida #ortive #serra"
+}

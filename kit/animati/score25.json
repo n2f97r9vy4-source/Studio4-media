@@ -1,0 +1,80 @@
+{
+ "id": "score25",
+ "tag": "Fungicida · Oidio",
+ "bottiglia": "kit/assets/foto/score25.png",
+ "hook": {
+  "file": "kit/animati/foto/sc_hook.jpg",
+  "credito": "Foto: Josef Schlaghecken · CC BY 4.0 · Wikimedia Commons",
+  "titolo": "Oidio in serra?<br><em>3 giorni di attesa<br>prima di raccogliere.</em>",
+  "pill": "Come si difende la foglia 👇",
+  "focus": "50% 50%"
+ },
+ "dato": {
+  "label": "Intervallo di sicurezza · da etichetta",
+  "pre": "In serra: ",
+  "grande": "3 giorni",
+  "barra": 0.43,
+  "sx": "3 gg · serra",
+  "dx": "7 gg · campo",
+  "sotto": "Cetriolo, pomodoro e melanzana in serra. In campo, su pomodoro e melanzana: 7 giorni.",
+  "chip": [
+   "🛡️",
+   "Fungicida sistemico, triazolo <b>FRAC 3</b>"
+  ],
+  "pill": "Ecco come lavora sulla foglia."
+ },
+ "agisce": {
+  "file": "kit/animati/foto/sc_mech.jpg",
+  "credito": "Foto: Josef Schlaghecken · CC BY-SA 4.0 · Wikimedia Commons",
+  "badge": "Oidio · cucurbitacee",
+  "voci": [
+   [
+    "🍃",
+    "Fungicida sistemico",
+    "Si muove nella pianta, non resta solo in superficie"
+   ],
+   [
+    "🩹",
+    "Curativo e persistente",
+    "Lunga persistenza e spiccata attività curativa"
+   ],
+   [
+    "🎯",
+    "Oidio, alternaria e non solo",
+    "Su pomodoro anche cladosporiosi, septoria e ruggine"
+   ]
+  ],
+  "pill": "Difenoconazolo 23,6% · da etichetta"
+ },
+ "prodotto": {
+  "nome": "Score 25 EC",
+  "sub": "Fungicida sistemico",
+  "badge": [
+   "23,6%",
+   "difenoconazolo"
+  ],
+  "chip": [
+   "Concentrato emulsionabile (EC)",
+   "250 g/L di difenoconazolo"
+  ]
+ },
+ "dose": {
+  "file": "kit/animati/foto/sc_dose.jpg",
+  "credito": "Foto: Pascal Kings · CC BY 4.0 · Wikimedia Commons",
+  "badge": "Cetriolo · serra",
+  "label": "Dose da etichetta",
+  "grande": "0,4–0,5 L/ha",
+  "sotto": "Massimo 3 trattamenti: ogni 7 giorni su pomodoro e melanzana, ogni 8 sul cetriolo",
+  "chip": [
+   "Pomodoro e melanzana: 40–50 ml/hl",
+   "Cetriolo: 50 ml/hl da inizio fioritura",
+   "Volume d'acqua di riferimento: 1000 L/ha"
+  ]
+ },
+ "chiusura": {
+  "titolo": "Fungicida giusto, al momento giusto: passa al banco di <em>Studio 4, a Vittoria.</em>",
+  "pill": "💬 Oidio o alternaria: cosa vedi sulle tue foglie? Scrivilo qui.",
+  "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino."
+ },
+ "didascalia": "Oidio in serra? 3 giorni di attesa prima di raccogliere. 🍃\n\nScore 25 EC è un fungicida sistemico a base di difenoconazolo (triazolo, codice FRAC 3). Secondo l'etichetta ha lunga persistenza e spiccata attività curativa. Sul cetriolo si usa contro oidio e alternariosi; su pomodoro e melanzana anche contro cladosporiosi, septoria e ruggine.\n\n💧 Dose (da etichetta)\n• Pomodoro e melanzana: 40–50 ml/hl (0,4–0,5 L/ha), massimo 3 trattamenti ogni 7 giorni dall'inizio dello sviluppo fogliare\n• Cetriolo: 50 ml/hl (0,5 L/ha), massimo 3 trattamenti ogni 8 giorni da inizio fioritura\n• Intervallo di sicurezza: 3 giorni in serra per cetriolo, pomodoro e melanzana; 7 giorni su pomodoro e melanzana in pieno campo\n\nDifenoconazolo 23,6% (250 g/L), concentrato emulsionabile. Leggi sempre l'etichetta per avvertenze e fasce di rispetto.\n\nChiedi al banco: Studio 4, Vittoria. Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #oidio #serra #fungicida #cetriolo"
+}

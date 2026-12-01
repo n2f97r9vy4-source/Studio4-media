@@ -1,0 +1,80 @@
+{
+ "id": "oroquin",
+ "tag": "Insetticida · Serra",
+ "bottiglia": "kit/assets/foto/oroquin.png",
+ "hook": {
+  "file": "kit/animati/foto/oq_hook.jpg",
+  "credito": "Foto: NobbiP · CC BY-SA 3.0 · Wikimedia Commons",
+  "titolo": "Mosca bianca?<br><em>In serra si combatte<br>con olio d'arancio.</em>",
+  "pill": "Come funziona 👇",
+  "focus": "46% 50%"
+ },
+ "dato": {
+  "label": "Dichiarato in etichetta",
+  "pre": "Un solo formulato: ",
+  "grande": "3 in 1",
+  "barra": 1.0,
+  "sx": "insetticida",
+  "dx": "fungicida · acaricida",
+  "sotto": "Per contatto, con modo d'azione fisico: secca la cuticola degli insetti.",
+  "chip": [
+   "🍊",
+   "Olio essenziale di arancio dolce <b>5,88%</b>"
+  ],
+  "pill": "Ecco come lavora sulla pianta."
+ },
+ "agisce": {
+  "file": "kit/animati/foto/oq_mech.jpg",
+  "credito": "Foto: Dave Kirkeby · CC BY-SA 4.0 · Wikimedia Commons",
+  "badge": "Tripidi · serra",
+  "voci": [
+   [
+    "🪰",
+    "Mosche bianche e tripidi",
+    "Secca la cuticola, in fase giovanile e da adulti"
+   ],
+   [
+    "🍄",
+    "Anche funghi e acari",
+    "Oidio, peronospora e ragnetto rosso, secondo coltura"
+   ],
+   [
+    "💧",
+    "Azione per contatto",
+    "Su vegetazione asciutta, con buona nebulizzazione"
+   ]
+  ],
+  "pill": "Olio essenziale di arancio dolce · da etichetta"
+ },
+ "prodotto": {
+  "nome": "Oro-Quin",
+  "sub": "Insetticida-fungicida-acaricida",
+  "badge": [
+   "5,88%",
+   "olio di arancio dolce"
+  ],
+  "chip": [
+   "Bidone da 5 litri",
+   "Su vegetazione asciutta"
+  ]
+ },
+ "dose": {
+  "file": "kit/animati/foto/oq_dose.jpg",
+  "credito": "Foto: VdS Comunicacion · CC BY-SA 4.0 · Wikimedia Commons",
+  "badge": "Pomodoro · serra",
+  "label": "Dose da etichetta",
+  "grande": "2–4 L/ha",
+  "sotto": "Mosca bianca 2 L/ha · tripidi 4 L/ha",
+  "chip": [
+   "In serra riduci di 100–200 ml/hl",
+   "Massimo 6 applicazioni · sicurezza 3 giorni",
+   "Non applicare durante la fioritura (api)"
+  ]
+ },
+ "chiusura": {
+  "titolo": "Mosca bianca e tripidi non aspettano: passa al banco di <em>Studio 4, a Vittoria.</em>",
+  "pill": "💬 Mosca bianca o tripidi: quale ti dà più problemi? Scrivilo qui.",
+  "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino."
+ },
+ "didascalia": "Mosca bianca in serra? Qui si combatte con olio d'arancio. 🍊\n\nOro-Quin è un insetticida-fungicida-acaricida a base di olio essenziale di arancio dolce. Agisce per contatto, con un modo d'azione fisico: secondo l'etichetta secca la cuticola degli insetti dal corpo molle (mosche bianche, tripidi, cicaline), giovani e adulti, e danneggia le strutture esterne dei funghi come micelio e conidi.\n\n💧 Dose (da etichetta)\n• Pomodoro, melanzana, peperone: mosca bianca 2 L/ha, tripidi 4 L/ha\n• Pomodoro: peronospora 3 L/ha, acari 4 L/ha\n• Cetriolo: oidio e tripidi 8 L/ha, mosca bianca 4 L/ha\n• Zucchino: oidio 4 L/ha, mosca bianca 2 L/ha\n• In serra riduci la concentrazione di 100–200 ml/hl\n• Massimo 6 applicazioni per ciclo · intervallo di sicurezza 3 giorni · non applicare durante la fioritura\n\nOlio essenziale di arancio dolce 5,88% (60 g/L). Applica su vegetazione asciutta, senza aggiungere bagnanti. In serra con poca ventilazione l'etichetta prescrive la maschera con filtri A1.\n\nChiedi al banco: Studio 4, Vittoria. Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #moscabianca #tripidi #serra #insetticida"
+}

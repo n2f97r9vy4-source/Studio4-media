@@ -1,0 +1,80 @@
+{
+ "id": "humifirst",
+ "tag": "Umici · Fertirrigazione",
+ "bottiglia": "kit/assets/foto/humifirst.png",
+ "hook": {
+  "file": "kit/animati/foto/hu_hook.jpg",
+  "credito": "Foto: Omega J · CC BY-SA 4.0 · Wikimedia Commons",
+  "titolo": "Acidi umici<br>dal gocciolatore?<br><em>Sì, ogni settimana.</em>",
+  "pill": "Cosa c'è nella busta 👇",
+  "focus": "50% 50%"
+ },
+ "dato": {
+  "label": "Sostanza organica umificata · da etichetta",
+  "pre": "Umificata: ",
+  "grande": "93%",
+  "barra": 0.93,
+  "sx": "0%",
+  "dx": "100%",
+  "sotto": "Calcolata sulla sostanza organica. Estratti umici da leonardite americana.",
+  "chip": [
+   "🧪",
+   "Sostanza organica <b>67%</b> · rapporto C/N <b>87,5</b>"
+  ],
+  "pill": "Ecco come lavora al piede."
+ },
+ "agisce": {
+  "file": "kit/animati/foto/hu_mech.jpg",
+  "credito": "Foto: Schumi4ever · CC BY-SA 4.0 · Wikimedia Commons",
+  "badge": "Pomodoro · serra",
+  "voci": [
+   [
+    "🪨",
+    "Estratti da leonardite",
+    "Da leonardite americana, con potassa (KOH)"
+   ],
+   [
+    "💧",
+    "Si scioglie, va in impianto",
+    "Granulo idrodisperdibile (WG) per la fertirrigazione"
+   ],
+   [
+    "📉",
+    "Dose a scalare",
+    "Si riduce gradualmente verso la fine del ciclo"
+   ]
+  ],
+  "pill": "Prodotto ad azione specifica · da etichetta"
+ },
+ "prodotto": {
+  "nome": "Humifirst WG",
+  "sub": "Estratti umici · granulo",
+  "badge": [
+   "93%",
+   "umificata sul s.o."
+  ],
+  "chip": [
+   "Leonardite americana",
+   "Per la fertirrigazione"
+  ]
+ },
+ "dose": {
+  "file": "kit/animati/foto/hu_dose.jpg",
+  "credito": "Foto: Petro Stelte · CC BY-SA 4.0 · Wikimedia Commons",
+  "badge": "Pomodoro · serra",
+  "label": "Dose da etichetta",
+  "grande": "2–4 kg/ha",
+  "sotto": "A settimana, per tutto il ciclo, da 7–10 giorni dopo il trapianto",
+  "chip": [
+   "Dose generale: 10–15 kg/ha in più applicazioni",
+   "Si riduce gradualmente a fine ciclo",
+   "Sei ortive, dal pomodoro al basilico"
+  ]
+ },
+ "chiusura": {
+  "titolo": "Parti dal piede della pianta: passa al banco di <em>Studio 4, a Vittoria.</em>",
+  "pill": "💬 Fai fertirrigazione ogni settimana? Scrivilo qui.",
+  "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino."
+ },
+ "didascalia": "Acidi umici dal gocciolatore? Sì, ogni settimana. 💧\n\nHumifirst WG è un prodotto ad azione specifica a base di estratti umici da leonardite americana (mezzo estraente: KOH), in granuli da sciogliere per la fertirrigazione. In etichetta: sostanza organica 67% sul tal quale, 93% di sostanza organica umificata, rapporto C/N 87,5.\n\n💧 Dose (da etichetta)\n• Colture orticole (pomodoro, zucchino, melanzana, peperone, cetriolo, basilico): 2–4 kg/ha ogni settimana per tutto il ciclo, da 7–10 giorni dopo il trapianto, riducendo gradualmente la dose a fine ciclo\n• Dose generale in fertirrigazione: 10–15 kg/ha, suddivisi in applicazioni periodiche durante il ciclo\n\nChiedi al banco: Studio 4, Vittoria. Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #fertirrigazione #acidiumici #serra #pomodoro"
+}

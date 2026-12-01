@@ -1,0 +1,80 @@
+{
+ "id": "frooti",
+ "tag": "Fitoregolatore · Melo e pero",
+ "bottiglia": "kit/assets/foto/frooti.png",
+ "hook": {
+  "file": "kit/animati/foto/fr_hook.jpg",
+  "credito": "Foto: XRay · CC BY-SA 4.0 · Wikimedia Commons",
+  "titolo": "Mele che cadono<br><em>prima di maturare?</em>",
+  "pill": "Cosa c'entrano le auxine 👇",
+  "focus": "50% 50%"
+ },
+ "dato": {
+  "label": "Dose massima in etichetta",
+  "pre": "Per ettaro: ",
+  "grande": "0,2 L",
+  "barra": 0.2,
+  "sx": "0 L",
+  "dx": "1 L",
+  "sotto": "Un flacone da 1 litro basta per 5 ettari, a un trattamento.",
+  "chip": [
+   "🍎",
+   "Acido naftalenacetico <b>NAA 7,8%</b>, auxina sintetica"
+  ],
+  "pill": "Ecco come funziona."
+ },
+ "agisce": {
+  "file": "kit/animati/foto/fr_mech.jpg",
+  "credito": "Foto: Norbert Nagel · CC BY-SA 4.0 · Wikimedia Commons",
+  "badge": "Melo · pre-raccolta",
+  "voci": [
+   [
+    "🍎",
+    "Anticascola",
+    "Fitoregolatore per melo e pero, contro la cascola dei frutti"
+   ],
+   [
+    "🧪",
+    "Auxina sintetica",
+    "Il NAA appartiene al gruppo delle auxine sintetiche"
+   ],
+   [
+    "📅",
+    "Periodo: BBCH 71–87",
+    "Dall'allegagione alla maturazione, massimo 2 applicazioni"
+   ]
+  ],
+  "pill": "NAA 7,8% · da etichetta"
+ },
+ "prodotto": {
+  "nome": "Frooti",
+  "sub": "Fitoregolatore · anticascola",
+  "badge": [
+   "7,8%",
+   "NAA (77,8 g/L)"
+  ],
+  "chip": [
+   "Auxina sintetica (NAA)",
+   "Per melo e pero"
+  ]
+ },
+ "dose": {
+  "file": "kit/animati/foto/fr_dose.jpg",
+  "credito": "Foto: XRay · CC BY-SA 4.0 · Wikimedia Commons",
+  "badge": "Melo e pero",
+  "label": "Dose da etichetta",
+  "grande": "0,2 L/ha",
+  "sotto": "In 1000 L di acqua · massimo 2 applicazioni, a 10 giorni l'una dall'altra",
+  "chip": [
+   "Dall'allegagione alla maturazione (BBCH 71–87)",
+   "Raccolta dopo 7 giorni dall'ultimo trattamento",
+   "Da solo, senza altri prodotti · ideale 15–25 °C"
+  ]
+ },
+ "chiusura": {
+  "titolo": "Meleto o pereto? Passa al banco di <em>Studio 4, a Vittoria.</em>",
+  "pill": "💬 Melo o pero: che varietà curi? Scrivilo qui.",
+  "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino."
+ },
+ "didascalia": "Mele che cadono prima di maturare? 🍎\n\nFrooti è un fitoregolatore anticascola per melo e pero a base di acido 1-naftalenacetico (NAA, 7,8%), una auxina sintetica. Si applica con irrorazione dall'allegagione fino alla maturazione dei frutti (BBCH 71–87).\n\n💧 Dose (da etichetta)\n• Melo e pero: massimo 0,2 L/ha in 1000 L di acqua\n• Massimo 2 applicazioni, a 10 giorni l'una dall'altra\n• Intervallo di sicurezza: 7 giorni\n• Usare da solo, senza altri prodotti; non trattare con la rugiada né nelle ore più calde, temperatura ideale 15–25 °C\n\nControlla in etichetta le indicazioni di pericolo e le fasce di rispetto dai corsi d'acqua.\n\nChiedi al banco: Studio 4, Vittoria. Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #melo #pero #anticascola #frutteto"
+}

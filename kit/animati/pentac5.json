@@ -1,0 +1,80 @@
+{
+ "id": "pentac5",
+ "tag": "Fotosintesi · Fogliare",
+ "bottiglia": "kit/assets/foto/pentac5.png",
+ "hook": {
+  "file": "kit/animati/foto/pe_hook.jpg",
+  "credito": "Foto: Giancarlo Dessì · CC BY-SA 3.0 · Wikimedia Commons",
+  "titolo": "Poca luce e freddo?<br><em>C'è una molecola<br>per la clorofilla.</em>",
+  "pill": "Scopri quale 👇",
+  "focus": "50% 50%"
+ },
+ "dato": {
+  "label": "Acido 5-aminolevulinico (ALA) · scheda tecnica",
+  "pre": "Oltre ",
+  "grande": "0,05%",
+  "barra": 0.015,
+  "sx": "0%",
+  "dx": "100%",
+  "sotto": "Una quantità minuscola di ALA, molecola alla base della sintesi della clorofilla.",
+  "chip": [
+   "🌿",
+   "Con <b>boro</b> e <b>molibdeno</b> · carbonio organico <b>3%</b>"
+  ],
+  "pill": "Ecco come lavora sulla foglia."
+ },
+ "agisce": {
+  "file": "kit/animati/foto/pe_mech.jpg",
+  "credito": "Foto: Trikutdas · CC BY-SA 4.0 · Wikimedia Commons",
+  "badge": "Patata · carciofo",
+  "voci": [
+   [
+    "🌿",
+    "Rinverdimento rapido",
+    "Più fotosintesi e più assorbimento di acqua e nutrienti"
+   ],
+   [
+    "☁️",
+    "Anche con poca luce",
+    "Effetti anche con bassa luminosità e basse temperature"
+   ],
+   [
+    "🌸",
+    "Boro e molibdeno",
+    "Per colture con scarsa allegagione o produzione alternante"
+   ]
+  ],
+  "pill": "Acceleratore di fotosintesi · da etichetta"
+ },
+ "prodotto": {
+  "nome": "Pentac-5 Ala",
+  "sub": "Concime organo-minerale",
+  "badge": [
+   "3-8-4",
+   "NPK in sospensione"
+  ],
+  "chip": [
+   "Miscibile con fitofarmaci comuni",
+   "Uso fogliare"
+  ]
+ },
+ "dose": {
+  "file": "kit/animati/foto/pe_dose.jpg",
+  "credito": "Foto: Krish Dulal · CC BY-SA 3.0 · Wikimedia Commons",
+  "badge": "Patata · carciofo",
+  "label": "Dose da etichetta",
+  "grande": "1,2–1,5 kg/ha",
+  "sotto": "Pari a 1–1,25 L/ha, per via fogliare, nelle ore più fresche",
+  "chip": [
+   "Carciofo: 2–3 applicazioni dalla 6ª–7ª foglia",
+   "Patata: 2–3 interventi da pre-fioritura",
+   "Miscibile con fungicidi, insetticidi e concimi comuni"
+  ]
+ },
+ "chiusura": {
+  "titolo": "Giornate corte, foglie al lavoro: passa al banco di <em>Studio 4, a Vittoria.</em>",
+  "pill": "💬 Carciofo o patata: a che fase sei? Scrivilo qui.",
+  "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino."
+ },
+ "didascalia": "Poca luce e freddo? C'è una molecola per la clorofilla. 🌿\n\nPentac-5 Ala è un concime organo-minerale NPK in sospensione (3-8-4 + C 3%) con boro, molibdeno e acido 5-aminolevulinico (ALA), sostanza alla base della sintesi della clorofilla. Secondo l'etichetta aumenta la fotosintesi, dà un rapido rinverdimento e un maggiore assorbimento radicale di acqua e nutrienti, con effetti anche in condizioni di bassa luminosità e temperatura.\n\n💧 Dose (da etichetta)\n• 1,2–1,5 kg/ha (1–1,25 L/ha) per via fogliare, nelle ore più fresche\n• Carciofo: 2–3 applicazioni a partire dalla 6ª–7ª foglia\n• Patata: 2–3 interventi a partire dalla pre-fioritura\n• Per le altre colture in etichetta (olivo, vite, agrumi, frutteti, cereali) guarda la modalità d'impiego sul retro\n\nPuò essere miscelato a fungicidi, insetticidi e concimi di uso comune.\n\nChiedi al banco: Studio 4, Vittoria. Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #fotosintesi #carciofo #patata #biostimolazione"
+}
