@@ -1,0 +1,80 @@
+{
+ "id": "phcontrol",
+ "tag": "Concime NP · pH",
+ "bottiglia": "kit/assets/foto/phcontrol.png",
+ "hook": {
+  "file": "kit/animati/foto/ph_hook.jpg",
+  "credito": "Foto: AgrisR · CC BY-SA 4.0 · Wikimedia Commons",
+  "titolo": "Che pH ha l'acqua<br><em>del tuo<br>trattamento?</em>",
+  "pill": "Perché conta 👇",
+  "focus": "50% 50%"
+ },
+ "dato": {
+  "label": "Obiettivo indicato dal produttore",
+  "pre": "pH della soluzione: ",
+  "grande": "6",
+  "barra": 0.43,
+  "sx": "pH 0",
+  "dx": "pH 14",
+  "sotto": "Dose indicativa del produttore per arrivarci. Dipende dalla durezza dell'acqua.",
+  "chip": [
+   "🧪",
+   "Concime <b>NP</b> con <b>indicatore visivo</b> del pH"
+  ],
+  "pill": "Ecco come lavora nel serbatoio."
+ },
+ "agisce": {
+  "file": "kit/animati/foto/ph_mech.jpg",
+  "credito": "Foto: AgrisR · CC BY-SA 4.0 · Wikimedia Commons",
+  "badge": "Misura del pH",
+  "voci": [
+   [
+    "🧪",
+    "Corregge il pH della soluzione",
+    "Per ottimizzare l'efficacia dei trattamenti fogliari"
+   ],
+   [
+    "👀",
+    "Con indicatore visivo",
+    "È un concime NP con indicatore visivo del pH"
+   ],
+   [
+    "🌿",
+    "Antiparassitari e concimi fogliari",
+    "E fitoregolatori, acido gibberellico in particolare"
+   ]
+  ],
+  "pill": "Concime NP · da etichetta"
+ },
+ "prodotto": {
+  "nome": "pH Control New",
+  "sub": "Concime NP · corregge il pH",
+  "badge": [
+   "NP",
+   "indicatore pH"
+  ],
+  "chip": [
+   "Soluzione nutritiva",
+   "Flacone da 1 litro"
+  ]
+ },
+ "dose": {
+  "file": "kit/animati/foto/ph_dose.jpg",
+  "credito": "Foto: Athira Thadathil Gopinathan · CC BY-SA 4.0 · Wikimedia Commons",
+  "badge": "Nel serbatoio",
+  "label": "Dose indicativa del produttore",
+  "grande": "70–100 ml/hl",
+  "sotto": "Per arrivare a pH 6, su tutte le colture",
+  "chip": [
+   "Dipende dalla durezza dell'acqua",
+   "Dose da sito del produttore",
+   "Prima misura il pH dell'acqua"
+  ]
+ },
+ "chiusura": {
+  "titolo": "pH giusto prima di trattare: passa al banco di <em>Studio 4, a Vittoria.</em>",
+  "pill": "💬 Hai mai misurato il pH dell'acqua? Scrivilo qui.",
+  "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino."
+ },
+ "didascalia": "Che pH ha l'acqua del tuo trattamento? 🧪\n\npH Control New è un concime NP con indicatore visivo del pH: secondo l'etichetta è una soluzione nutritiva che permette anche di correggere il pH della soluzione, per ottimizzare l'efficacia dei trattamenti fogliari con antiparassitari, fitoregolatori (acido gibberellico in particolar modo) e concimi fogliari.\n\n💧 Dose (da sito del produttore)\n• In genere 70–100 ml/hl per portare la soluzione a pH 6, su tutte le colture\n• La quantità dipende dalla durezza dell'acqua: misura il pH prima di preparare la miscela\n\nChiedi al banco: Studio 4, Vittoria. Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #phacqua #trattamenti #serra #concime"
+}

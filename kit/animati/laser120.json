@@ -1,0 +1,80 @@
+{
+ "id": "laser120",
+ "tag": "Insetticida · Tuta absoluta",
+ "bottiglia": "kit/assets/foto/laser.png",
+ "hook": {
+  "file": "kit/animati/foto/la_hook.jpg",
+  "credito": "Foto: Metin Gulesci, Bugwood.org · CC BY 3.0 US · Wikimedia Commons",
+  "titolo": "Tuta absoluta<br>nel pomodoro?<br><em>Si tratta di sera.</em>",
+  "pill": "Perché la sera 👇",
+  "focus": "50% 50%"
+ },
+ "dato": {
+  "label": "Limite in etichetta · da etichetta",
+  "pre": "Al massimo ",
+  "grande": "3 volte",
+  "barra": 1.0,
+  "sx": "0",
+  "dx": "3 trattamenti",
+  "sotto": "Non più di 2 consecutivi. Intervallo di sicurezza: 3 giorni.",
+  "chip": [
+   "🐝",
+   "Tossico per le api: <b>trattare la sera</b>"
+  ],
+  "pill": "Ecco come lavora sulla pianta."
+ },
+ "agisce": {
+  "file": "kit/animati/foto/la_mech.jpg",
+  "credito": "Foto: Patrick Clement · CC BY 2.0 · Wikimedia Commons",
+  "badge": "Tuta absoluta · pomodoro",
+  "voci": [
+   [
+    "🐛",
+    "Tuta, nottue e piralide",
+    "Pomodoro, melanzana, peperone, zucchino e cetriolo"
+   ],
+   [
+    "🪰",
+    "Tripidi e minatori",
+    "I minatori solo in serra, a dose più alta"
+   ],
+   [
+    "🧬",
+    "Codice IRAC 5",
+    "Alterna i meccanismi d'azione, non più di 2 di fila"
+   ]
+  ],
+  "pill": "Spinosad 11,6% · da etichetta"
+ },
+ "prodotto": {
+  "nome": "Laser 120 SC",
+  "sub": "Insetticida · spinosad",
+  "badge": [
+   "11,6%",
+   "spinosad (120 g/L)"
+  ],
+  "chip": [
+   "Sospensione concentrata (SC)",
+   "Flacone da 1 litro"
+  ]
+ },
+ "dose": {
+  "file": "kit/animati/foto/la_dose.jpg",
+  "credito": "Foto: Shixart1985 · CC BY 2.0 · Wikimedia Commons",
+  "badge": "Pomodoro · serra",
+  "label": "Dose da etichetta",
+  "grande": "80–100 ml/hl",
+  "sotto": "Tripidi 80 · Tuta e nottue 80–100 ml/hl, in 800–1200 L d'acqua/ha",
+  "chip": [
+   "Tripidi: ogni 7–10 giorni",
+   "Minatori (solo serra): 200–300 ml/hl",
+   "Intervallo di sicurezza: 3 giorni"
+  ]
+ },
+ "chiusura": {
+  "titolo": "Larve nel frutto? Passa al banco di <em>Studio 4, a Vittoria.</em>",
+  "pill": "💬 Tuta o tripidi: cosa trovi in serra? Scrivilo qui.",
+  "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino."
+ },
+ "didascalia": "Tuta absoluta nel pomodoro? Si tratta di sera. 🐛\n\nLaser 120 SC è un insetticida a base di spinosad (11,6%, 120 g/L), sospensione concentrata, codice IRAC 5. In etichetta è indicato su pomodoro, melanzana, peperone, zucchino e cetriolo contro tripidi, Tuta absoluta, nottue e piralide; i minatori fogliari solo in serra. È tossico per le api: sulle orticole l'etichetta chiede di trattare nelle ore serali.\n\n💧 Dose (da etichetta)\n• Tripidi: 80 ml/hl (minimo 800 ml/ha), ogni 7–10 giorni\n• Tuta absoluta e nottue: 80–100 ml/hl\n• Piralide: 60–80 ml/hl\n• Minatori (solo serra): 200–300 ml/hl\n• Volume d'acqua: 800–1200 L/ha su pomodoro e melanzana, 600–1000 L/ha su zucchino e cetriolo\n• Massimo 3 trattamenti, non più di 2 consecutivi · intervallo di sicurezza 3 giorni\n\nIn miscela fai prima un test di compatibilità e rispetta la carenza più lunga.\n\nChiedi al banco: Studio 4, Vittoria. Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #tutaabsoluta #pomodoro #serra #insetticida"
+}

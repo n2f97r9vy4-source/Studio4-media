@@ -1,0 +1,80 @@
+{
+ "id": "oikos",
+ "tag": "Insetticida · Nematodi",
+ "bottiglia": "kit/assets/foto/oikos.png",
+ "hook": {
+  "file": "kit/animati/foto/oi_hook.jpg",
+  "credito": "Foto: Shixart1985 · CC BY 2.0 · Wikimedia Commons",
+  "titolo": "Pomodoro in serra:<br><em>0 giorni di carenza<br>per un insetticida.</em>",
+  "pill": "Quale? 👇",
+  "focus": "50% 50%"
+ },
+ "dato": {
+  "label": "Pomodoro e melanzana · da etichetta",
+  "pre": "In serra: ",
+  "grande": "0 giorni",
+  "barra": 0.0,
+  "sx": "0 gg · spray in serra",
+  "dx": "3 gg · campo e fertirrigazione",
+  "sotto": "Vale per pomodoro e melanzana, con trattamento spray in serra. Altrove: 3 giorni.",
+  "chip": [
+   "🌿",
+   "Azadiractina A <b>2,4%</b> (26 g/L)"
+  ],
+  "pill": "Ecco come lavora sulla pianta."
+ },
+ "agisce": {
+  "file": "kit/animati/foto/oi_mech.jpg",
+  "credito": "Foto: Plant pests and diseases · CC0 · Wikimedia Commons",
+  "badge": "Nematodi · radici",
+  "voci": [
+   [
+    "🧪",
+    "Sistemico, anche dal gocciolatore",
+    "Etichetta: uso in fertirrigazione e fogliare"
+   ],
+   [
+    "🐛",
+    "Afidi, aleurodidi, tripidi, Tuta",
+    "Anche minatori, nottue e dorifora, secondo coltura"
+   ],
+   [
+    "🌱",
+    "Nematodi alle radici",
+    "In fertirrigazione, in campo e in serra"
+   ]
+  ],
+  "pill": "Azadiractina A 2,4% · da etichetta"
+ },
+ "prodotto": {
+  "nome": "Oikos",
+  "sub": "Nematocida-insetticida",
+  "badge": [
+   "2,4%",
+   "azadiractina A"
+  ],
+  "chip": [
+   "Concentrato emulsionabile (EC)",
+   "Flacone da 1 litro"
+  ]
+ },
+ "dose": {
+  "file": "kit/animati/foto/oi_dose.jpg",
+  "credito": "Foto: Josef Schlaghecken · CC BY 4.0 · Wikimedia Commons",
+  "badge": "Afidi · peperone",
+  "label": "Dose da etichetta",
+  "grande": "1–1,5 L/ha",
+  "sotto": "Spray: 100–150 ml/hl ogni 7–10 giorni, massimo 5 interventi l'anno",
+  "chip": [
+   "Fertirrigazione: 1,5 L/ha ogni 10–15 giorni",
+   "Insetti in fertirrigazione: solo in serra",
+   "Trattare nelle ore fresche e poco luminose"
+  ]
+ },
+ "chiusura": {
+  "titolo": "Insetti e nematodi? Passa al banco di <em>Studio 4, a Vittoria.</em>",
+  "pill": "💬 Nematodi o afidi: quale ti preoccupa di più? Scrivilo qui.",
+  "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino."
+ },
+ "didascalia": "Pomodoro in serra: 0 giorni di carenza per un insetticida. 🌿\n\nOikos è un nematocida-insetticida sistemico a base di azadiractina A (2,4%, 26 g/L), concentrato emulsionabile, per uso fogliare e in fertirrigazione. In etichetta è indicato contro nematodi e insetti dell'apparato aereo: afidi, aleurodidi, tripidi, Tuta absoluta, minatori fogliari, nottue e, su alcune colture, dorifora. Su pomodoro e melanzana la carenza è 0 giorni con trattamento spray in serra, 3 giorni negli altri casi.\n\n💧 Dose (da etichetta)\n• Spray (campo e serra) su pomodoro, melanzana, peperone, zucchino, cetriolo: 100–150 ml/hl (1–1,5 L/ha) ogni 7–10 giorni, massimo 5 interventi l'anno\n• Fertirrigazione: 1,5 L/ha ogni 10–15 giorni dal trapianto, massimo 5 interventi (insetti solo in serra; nematodi in campo e in serra)\n• Acidifica l'acqua a pH 4,5–6 prima di aggiungere il prodotto e usa la miscela subito dopo la preparazione; tratta nelle ore fresche e poco luminose\n\nChiedi al banco: Studio 4, Vittoria. Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #nematodi #pomodoro #serra #insetticida"
+}
