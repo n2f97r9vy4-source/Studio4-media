@@ -1,0 +1,75 @@
+{
+ "colore": "verde",
+ "argomento": "Fotosintesi",
+ "foto": "pentac5",
+ "prodotti": [
+  "pentac5"
+ ],
+ "larghezza_foto": 480,
+ "copertina": {
+  "tag": "Dicembre · Carciofo, patata",
+  "titolo": "Poca luce?<br>Aiuta la<br><em>fotosintesi.</em>",
+  "sotto": "Pentac-5 Ala: con acido aminolevulinico, <span>boro 1% e molibdeno 0,3%.</span>",
+  "box": "Dosi, cosa porta a ettaro e come agisce in pianta. Scorri."
+ },
+ "slide": [
+  {
+   "tipo": "dose",
+   "titolo": "Pentac-5 Ala:<br><em>la dose giusta.</em>",
+   "foto": "pentac5",
+   "etichetta": "Per foglia, carciofo e patata",
+   "valore": "1,2–1,5 kg/ha",
+   "nota": "Pari a 1–1,25 l/ha, cioè 120–150 g ogni 1.000 m²",
+   "punti": [
+    "Carciofo: 2–3 passaggi dalla 6ª–7ª foglia",
+    "Patata: 2–3 interventi dalla pre-fioritura",
+    "Nelle ore più fresche della giornata",
+    "Un flacone da 1 kg basta per circa 0,7–0,8 ha"
+   ],
+   "fonte": "Dosi da etichetta; g per 1.000 m² e ettari per flacone calcolati dalla dose."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Come agisce",
+   "titolo": "Cosa fa<br><em>nella pianta.</em>",
+   "voci": [
+    [
+     "🌿",
+     "ALA, primo passo verso la clorofilla",
+     "Da questo acido derivano clorofilla ed eme. L'etichetta lo indica come fondamentale per la sintesi della clorofilla."
+    ],
+    [
+     "☁️",
+     "Anche con poca luce",
+     "L'etichetta dichiara effetti anche con bassa luminosità e basse temperature."
+    ],
+    [
+     "🌸",
+     "Boro e molibdeno bilanciati",
+     "Indicato per colture con scarsa allegagione o produzione alternante (etichetta)."
+    ],
+    [
+     "🧪",
+     "In più NPK 3-8-4 e carbonio",
+     "Con aminoacidi e carbonio organico 3%. Si dà sulla foglia, anche in miscela con fungicidi e insetticidi di uso comune."
+    ]
+   ],
+   "fonte": "Dall'etichetta; ALA come precursore di clorofilla ed eme da nozioni di biochimica vegetale."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "Cosa porta davvero a ettaro?",
+   "grande": "Per passaggio: boro 12–15 g, molibdeno circa 4 g, azoto 36–45 g.",
+   "piccolo": "Calcolo dalla composizione in etichetta a 1,2–1,5 kg/ha. L'NPK è poco: non sostituisce la concimazione di fondo.",
+   "punti": [
+    "Il boro serve a fioritura e allegagione (tubetto pollinico)",
+    "Il molibdeno è nell'enzima che trasforma il nitrato in forma usabile",
+    "Fosforo 8% (P₂O₅) e potassio 4% (K₂O) a basso tenore di cloro"
+   ],
+   "chiusa": "Carciofo dalla 6ª–7ª foglia, patata dalla pre-fioritura: segui la fase, non il calendario.",
+   "fonte": "Composizione e dosi da etichetta; apporti calcolati; ruoli di boro e molibdeno da nozioni di fisiologia vegetale."
+  }
+ ],
+ "didascalia": "Poca luce? Aiuta la fotosintesi. 🌿\n\nPentac-5 Ala è un concime organo-minerale NPK 3-8-4 con carbonio organico 3%, boro 1%, molibdeno 0,3% e acido 5-aminolevulinico (ALA). Da ALA derivano clorofilla ed eme: l'etichetta lo indica come sostanza fondamentale per la sintesi della clorofilla e dichiara effetti anche con poca luce e temperature basse.\n\nCosa porta davvero? A 1,2–1,5 kg/ha, per passaggio: boro 12–15 g, molibdeno circa 4 g, azoto 36–45 g (calcolo dalla composizione). L'NPK è poco: non sostituisce la concimazione di fondo.\n\n💧 Dose (da etichetta)\n• 1,2–1,5 kg/ha (1–1,25 l/ha), cioè 120–150 g ogni 1.000 m²\n• Carciofo: 2–3 applicazioni dalla 6ª–7ª foglia\n• Patata: 2–3 interventi dalla pre-fioritura\n• Per via fogliare, nelle ore più fresche; miscibile con fungicidi, insetticidi e concimi di uso comune\n\n💡 Il boro serve a fioritura e allegagione, il molibdeno agli enzimi del nitrato (da nozioni di fisiologia vegetale).\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #carciofo #patata #biostimolante #fotosintesi",
+ "id": "pentac5"
+}

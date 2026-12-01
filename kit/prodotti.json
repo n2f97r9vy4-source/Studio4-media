@@ -586,5 +586,23 @@
       "miscibile solo con Anticrack"
     ],
     "foto": "quicelum"
+  },
+  "pentac5": {
+    "nome": "Pentac-5 Ala",
+    "tipo": "concime organo-minerale NPK in sospensione con boro, molibdeno e acido 5-aminolevulinico (ALA)",
+    "reg": null,
+    "fonte": "etichetta (foto 1/12/2026)",
+    "dosi": [
+      "1,2–1,5 kg/ha",
+      "1–1,25 l/ha"
+    ],
+    "fatti": [
+      "N 3,0% (organico 0,3%, ureico 2,7%), P2O5 8%, K2O 4% a basso tenore di cloro",
+      "boro 1%, molibdeno 0,3%, C organico 3%",
+      "carciofo 2–3 applicazioni dalla 6ª–7ª foglia",
+      "patata 2–3 interventi dalla pre-fioritura",
+      "per via fogliare, ore più fresche, miscibile con fungicidi, insetticidi e concimi di uso comune"
+    ],
+    "foto": "pentac5"
   }
 }
