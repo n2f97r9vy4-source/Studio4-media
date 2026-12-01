@@ -1,0 +1,75 @@
+{
+ "colore": "giallo",
+ "argomento": "Post trapianto",
+ "foto": "nova",
+ "prodotti": [
+  "nova"
+ ],
+ "larghezza_foto": 480,
+ "copertina": {
+  "tag": "Post trapianto · Pomodoro · Serra",
+  "titolo": "Dopo il<br>trapianto?<br><em>Aiuta le<br>radici.</em>",
+  "sotto": "Nova: primo intervento in serra <span>10&#8288;–&#8288;20&nbsp;giorni dopo il trapianto.</span>",
+  "box": "Quando darlo, quanto e come agisce sulle radici. Scorri."
+ },
+ "slide": [
+  {
+   "tipo": "dose",
+   "titolo": "Nova dopo il trapianto:<br><em>la dose giusta.</em>",
+   "foto": "nova",
+   "etichetta": "Orticole sotto serra, in fertirrigazione",
+   "valore": "1,5–2 L/1.000 m²",
+   "nota": "Pari a 15–20 L/ha. Una tanica da 20 L basta per circa 10.000–13.300 m²",
+   "punti": [
+    "Primo intervento: 10–20 giorni dopo il trapianto",
+    "Poi: dopo l'allegagione del 1° palco e in ingrossamento frutto",
+    "Colture indeterminate e a ciclo lungo: ripeti periodicamente",
+    "Terreni sabbiosi: meno prodotto per volta, più interventi"
+   ],
+   "fonte": "Dosi da etichetta (come nel Prontuario del banco); m² per tanica calcolati dalla dose."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Come agisce",
+   "titolo": "Cosa fa<br><em>nella pianta.</em>",
+   "voci": [
+    [
+     "🌱",
+     "Radici nuove, subito",
+     "Col trapianto parte dell'apparato radicale si danneggia e la pianta deve rifarlo. L'etichetta dichiara che Nova ne favorisce sviluppo e funzionalità."
+    ],
+    [
+     "🧬",
+     "Azoto organico di piccole molecole",
+     "Il 30% della sostanza organica ha peso molecolare sotto 50 kDa: molecole piccole, più semplici da assorbire."
+    ],
+    [
+     "⚖️",
+     "Crescita equilibrata",
+     "L'etichetta dichiara una crescita vegetativa equilibrata. Il frutto viene dopo: gli interventi seguenti partono dall'allegagione del 1° palco."
+    ],
+    [
+     "🌊",
+     "Lievito e alghe brune",
+     "Estratto fluido di lievito con alghe brune, ottenuto con acqua e soluzione alcalina. Consentito in agricoltura biologica."
+    ]
+   ],
+   "fonte": "Dall'etichetta; danno alle radici al trapianto e assorbimento delle molecole piccole da nozioni di agronomia e fisiologia vegetale."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "Cosa porta davvero in 1.000&nbsp;m² di serra?",
+   "grande": "Per intervento: azoto organico 17–23 g e carbonio organico 170–226 g.",
+   "piccolo": "Calcolo dalla composizione in etichetta a 1,5&#8288;–&#8288;2&nbsp;L/1.000&nbsp;m². Pochi grammi di azoto: accompagna la concimazione, non la sostituisce.",
+   "punti": [
+    "Azoto organico 1% (11,3 g/L) e carbonio organico 10% (113 g/L)",
+    "Colture stressate: l'etichetta prevede di raddoppiare la dose",
+    "Nessuna controindicazione di miscibilità; evita le miscele concentrate con prodotti molto acidi"
+   ],
+   "chiusa": "Conta i giorni dal trapianto, poi segui i palchi.",
+   "fonte": "Composizione e indicazioni da etichetta; apporti calcolati."
+  }
+ ],
+ "didascalia": "Dopo il trapianto? Aiuta le radici. 🌱🍅\n\nCol trapianto parte dell'apparato radicale si danneggia e la pianta deve rifarlo prima di riprendere a crescere (nozioni di agronomia). Nova è un concime organico azotato: estratto fluido di lievito con alghe brune, con azoto organico 1% e carbonio organico 10% (113 g/L). L'etichetta dichiara che favorisce sviluppo e funzionalità delle radici e una crescita vegetativa equilibrata. Il 30% della sostanza organica ha peso molecolare sotto 50 kDa: molecole piccole, più semplici da assorbire (nozioni di fisiologia vegetale).\n\nCosa porta davvero? A 1,5–2 L ogni 1.000 m², per intervento: azoto organico 17–23 g e carbonio organico 170–226 g (calcolo dalla composizione). Pochi grammi di azoto: accompagna la concimazione, non la sostituisce.\n\n💧 Dose (orticole sotto serra, in fertirrigazione)\n• 1,5–2 L ogni 1.000 m² (15–20 L/ha)\n• Primo intervento 10–20 giorni dopo il trapianto\n• Poi dopo l'allegagione del 1° palco e in ingrossamento frutto; nelle colture indeterminate e a ciclo lungo, ripetere periodicamente\n• Colture stressate: l'etichetta prevede di raddoppiare la dose; terreni sabbiosi: meno prodotto e più interventi\n\nNessuna controindicazione di miscibilità: evita le miscele concentrate con prodotti molto acidi e fai un piccolo saggio. Consentito in agricoltura biologica.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #pomodoro #serra #trapianto #radici",
+ "id": "nova_post_trapianto"
+}
