@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Voce narrante italiana (Kokoro, open source) + tempi delle parole per i sottotitoli.
+"""Voce narrante italiana + tempi delle parole per i sottotitoli.
+Due motori (spec["voce"]["motore"]):
+  - "edge"   (predefinito se indicato): voci neurali Microsoft it-IT (DiegoNeural, GiuseppeMultilingualNeural, ...)
+             via edge-tts; molto più naturali, accenti italiani corretti. Servizio online NON ufficiale
+             (Edge "Leggi ad alta voce"): termini d'uso poco chiari per uso commerciale, vedi bacheca.
+             Richiede: pip install --break-system-packages edge-tts
+  - "kokoro" (open source Apache-2.0, locale, offline): più meccanico, accenti da controllare a mano.
 Uso: python3 kit/voce_tts.py kit/agronomo/<id>.json
 Scrive /tmp/agr_<id>/voce.wav e /tmp/agr_<id>/tempi.json.
 
@@ -8,7 +14,7 @@ Modelli (si scaricano da soli in /tmp/tts da Hugging Face, fastrtc/kokoro-onnx; 
 vocale 'small' di faster-whisper serve solo a leggere i tempi delle parole della voce sintetica).
 Nel testo parlato i numeri si scrivono in lettere (cento, ottocentosettantacinque) e i nomi difficili
 con l'accento (Milbenòk); i sottotitoli usano il secondo elemento di ogni chunk."""
-import sys, json, re, subprocess, difflib, unicodedata
+import sys, json, re, subprocess, difflib, unicodedata, time, os
 from pathlib import Path
 import numpy as np
 import soundfile as sf
@@ -26,6 +32,31 @@ def ensure_models():
         p = MODELDIR / f
         if not p.exists() or p.stat().st_size < 1_000_000:
             subprocess.run(["curl", "-sL", "-m", "900", "-o", str(p), HF + f], check=True)
+
+
+def edge_say(testo, nome, rate):
+    """Sintetizza una frase con una voce neurale Microsoft (edge-tts) -> array float32 a 24 kHz."""
+    import asyncio, ssl, tempfile
+    import edge_tts, edge_tts.communicate as ec
+    ca = os.environ.get("SSL_CERT_FILE") or "/root/.ccr/ca-bundle.crt"
+    if os.path.exists(ca):   # il proxy della sessione ri-firma il TLS: si usa il suo CA (la verifica resta attiva)
+        ec.SSL_CTX = ssl.create_default_context(cafile=ca)
+    with tempfile.TemporaryDirectory() as td:
+        mp3 = os.path.join(td, "x.mp3")
+        err = None
+        for tent in range(5):
+            try:
+                asyncio.run(edge_tts.Communicate(testo, nome, rate=rate).save(mp3))
+                if os.path.getsize(mp3) > 2000:
+                    break
+            except Exception as e:
+                err = e
+            time.sleep(2 * (tent + 1))
+        else:
+            raise RuntimeError("edge-tts non risponde: %r" % (err,))
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", mp3, "-ar", str(SR), "-ac", "1", "-f", "f32le", "-"],
+                             check=True, capture_output=True).stdout
+    return np.frombuffer(raw, dtype="<f4").copy()
 
 
 def trim(a, thr=0.012, keep=0.06):
@@ -92,19 +123,26 @@ def align(my_tokens, asr, t_lo, t_hi):
 def main():
     spec = json.loads(Path(sys.argv[1]).read_text())
     out = Path("/tmp/agr_" + spec["id"]); out.mkdir(parents=True, exist_ok=True)
-    ensure_models()
-    from kokoro_onnx import Kokoro
-    k = Kokoro(str(MODELDIR / "kokoro-v1.0.onnx"), str(MODELDIR / "voices-v1.0.bin"))
     voce = spec.get("voce", {})
-    nome, vel = voce.get("nome", "im_nicola"), voce.get("velocita", 1.0)
+    motore = voce.get("motore", "kokoro")
+    if motore == "edge":
+        nome, rate = voce.get("nome", "it-IT-DiegoNeural"), voce.get("rate", "+0%")
+    else:
+        ensure_models()
+        from kokoro_onnx import Kokoro
+        k = Kokoro(str(MODELDIR / "kokoro-v1.0.onnx"), str(MODELDIR / "voices-v1.0.bin"))
+        nome, vel = voce.get("nome", "im_nicola"), voce.get("velocita", 1.0)
 
     audio = [np.zeros(int(LEAD * SR), dtype="float32")]
     t = LEAD
     frasi = []
     for fr in spec["frasi"]:
         testo = " ".join(c[0] for c in fr["chunks"])
-        s, sr = k.create(testo, voice=nome, speed=vel, lang="it")
-        assert sr == SR
+        if motore == "edge":
+            s = edge_say(testo, nome, rate)
+        else:
+            s, sr = k.create(testo, voice=nome, speed=vel, lang="it")
+            assert sr == SR
         s = trim(np.asarray(s, dtype="float32"))
         frasi.append({"id": fr["id"], "t0": t, "t1": t + len(s) / SR})
         audio.append(s); t += len(s) / SR

@@ -1,232 +1,233 @@
 {
-  "id": "milbeknock_agronomo",
-  "nome": "Milbeknock",
-  "tag": "Acaricida · insetticida",
-  "sfondo": {
-    "file": "kit/agronomo/foto/serra_pomodoro.jpg",
-    "credito": "Sfondo: Shixart1985 · CC BY 2.0 · Wikimedia Commons"
+ "id": "milbeknock_agronomo",
+ "nome": "Milbeknock",
+ "tag": "Acaricida · insetticida",
+ "sfondo": {
+  "file": "kit/agronomo/foto/serra_pomodoro.jpg",
+  "credito": "Sfondo: Shixart1985 · CC BY 2.0 · Wikimedia Commons"
+ },
+ "bottiglia": "kit/agronomo/foto/milbeknock_cerchio.jpg",
+ "voce": {
+  "motore": "edge",
+  "nome": "it-IT-DiegoNeural",
+  "rate": "+8%"
+ },
+ "frasi": [
+  {
+   "id": "s1",
+   "chunks": [
+    [
+     "Ragnetto rosso ed eriofìde",
+     "Ragnetto rosso ed eriofide"
+    ],
+    [
+     "in serra di pomodoro?",
+     "in serra di pomodoro?"
+    ],
+    [
+     "Ti spiego Milbenòk.",
+     "Ti spiego <em>Milbeknock</em>."
+    ]
+   ]
   },
-  "bottiglia": "kit/agronomo/foto/milbeknock_cerchio.jpg",
-  "voce": {
-    "nome": "im_nicola",
-    "velocita": 1.06
+  {
+   "id": "s2",
+   "chunks": [
+    [
+     "È un insetticida e acaricìda",
+     "È un insetticida e acaricida"
+    ],
+    [
+     "a base di milbemectìna,",
+     "a base di <em>milbemectina</em>,"
+    ],
+    [
+     "indicato in etichetta su uova, larve e adulti.",
+     "indicato in etichetta su <em>uova, larve e adulti</em>."
+    ]
+   ]
   },
-  "frasi": [
-    {
-      "id": "s1",
-      "chunks": [
-        [
-          "Ragnetto rosso ed eriofide",
-          "Ragnetto rosso ed eriofide"
-        ],
-        [
-          "in serra di pomodoro?",
-          "in serra di pomodoro?"
-        ],
-        [
-          "Ti spiego Milbenòk.",
-          "Ti spiego <em>Milbeknock</em>."
-        ]
-      ]
-    },
-    {
-      "id": "s2",
-      "chunks": [
-        [
-          "È un insetticida e acaricida",
-          "È un insetticida e acaricida"
-        ],
-        [
-          "a base di milbemectina,",
-          "a base di <em>milbemectina</em>,"
-        ],
-        [
-          "indicato in etichetta su uova, larve e adulti.",
-          "indicato in etichetta su <em>uova, larve e adulti</em>."
-        ]
-      ]
-    },
-    {
-      "id": "s3",
-      "chunks": [
-        [
-          "Si usa a inizio infestazione,",
-          "Si usa a <em>inizio infestazione</em>,"
-        ],
-        [
-          "non quando la pianta soffre già.",
-          "non quando la pianta soffre già."
-        ]
-      ]
-    },
-    {
-      "id": "s4",
-      "chunks": [
-        [
-          "In serra, su pomodoro:",
-          "In serra, su pomodoro:"
-        ],
-        [
-          "da cento a centottantasette millilitri per ettolitro,",
-          "da <em>100 a 187 ml</em> per ettolitro,"
-        ],
-        [
-          "al massimo un litro e ottocentosettantacinque per ettaro.",
-          "al massimo <em>1,875 litri</em> per ettaro."
-        ]
-      ]
-    },
-    {
-      "id": "s5",
-      "chunks": [
-        [
-          "Massimo due applicazioni,",
-          "Massimo <em>2 applicazioni</em>,"
-        ],
-        [
-          "da sette a quattordici giorni l'una dall'altra.",
-          "da <em>7 a 14 giorni</em> l'una dall'altra."
-        ],
-        [
-          "Carenza: un giorno.",
-          "Carenza: <em>1 giorno</em>."
-        ]
-      ]
-    },
-    {
-      "id": "s6",
-      "chunks": [
-        [
-          "Tratta al mattino presto o al tramonto.",
-          "Tratta al <em>mattino presto</em> o al <em>tramonto</em>."
-        ],
-        [
-          "È pericoloso per le api.",
-          "È <em>pericoloso per le api</em>."
-        ]
-      ]
-    },
-    {
-      "id": "s7",
-      "chunks": [
-        [
-          "Alterna con altri meccanismi d'azione:",
-          "Alterna con altri <em>meccanismi d'azione</em>:"
-        ],
-        [
-          "Milbenòk è IRAC sei.",
-          "Milbeknock è <em>IRAC 6</em>."
-        ]
-      ]
-    },
-    {
-      "id": "s8",
-      "chunks": [
-        [
-          "Passa dal banco Studio quattro, a Vittoria:",
-          "Passa dal banco <em>Studio 4</em>, a Vittoria:"
-        ],
-        [
-          "consulenza gratuita dei nostri tecnici.",
-          "consulenza gratuita dei nostri tecnici."
-        ]
-      ]
-    }
-  ],
-  "chip_bottiglia": [
-    {
-      "da": "s2",
-      "a": "s7",
-      "emoji": "🧪",
-      "titolo": "Milbemectina",
-      "sotto": "1% (9,3 g/L)"
-    },
-    {
-      "da": "s2",
-      "a": "s7",
-      "emoji": "🔄",
-      "titolo": "IRAC 6",
-      "sotto": "meccanismo d'azione"
-    }
-  ],
-  "banner": [
-    {
-      "tipo": "titolo",
-      "da": "s1",
-      "a": "s1",
-      "titolo": "Ragnetto rosso<br>ed eriofide in serra<br><em>di pomodoro?</em>",
-      "pill": "Carenza in serra: 1 giorno"
-    },
-    {
-      "tipo": "foto",
-      "da": "s2",
-      "a": "s2",
-      "file": "kit/agronomo/foto/ragnetto_rosso.jpg",
-      "credito": "Foto: Gilles San Martin · CC BY-SA 2.0 · Wikimedia Commons",
-      "badge": "Ragnetto rosso · circa 0,5 mm",
-      "titolo": "Uova · larve · adulti",
-      "sotto": "Indicato in etichetta"
-    },
-    {
-      "tipo": "card",
-      "da": "s3",
-      "a": "s3",
-      "emoji": "🔎",
-      "titolo": "A inizio infestazione",
-      "sotto": "Non aspettare che la pianta soffra"
-    },
-    {
-      "tipo": "dose",
-      "da": "s4",
-      "a": "s4",
-      "label": "Dose in serra · pomodoro",
-      "badge": "Da etichetta",
-      "pre": "",
-      "grande": "100–187",
-      "unita": "ml/hl",
-      "sotto": "massimo 1,875 L/ha"
-    },
-    {
-      "tipo": "card",
-      "da": "s5",
-      "a": "s5",
-      "emoji": "🔁",
-      "titolo": "Max 2 applicazioni",
-      "sotto": "ogni 7–14 giorni · carenza 1 giorno"
-    },
-    {
-      "tipo": "doppia",
-      "da": "s6",
-      "a": "s6",
-      "righe": [
-        [
-          "🌅",
-          "Mattino presto o tramonto",
-          "sole"
-        ],
-        [
-          "🐝",
-          "Pericoloso per le api",
-          "warn"
-        ]
-      ]
-    },
-    {
-      "tipo": "card",
-      "da": "s7",
-      "a": "s7",
-      "emoji": "♻️",
-      "titolo": "Alterna i meccanismi d'azione",
-      "sotto": "Milbeknock è IRAC 6"
-    },
-    {
-      "tipo": "chiusura",
-      "da": "s8",
-      "a": "s8",
-      "titolo": "Passa dal banco di <em>Studio 4, a Vittoria.</em>",
-      "pill": "💬 Ragnetto o eriofide? Scrivilo nei commenti.",
-      "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino."
-    }
-  ],
-  "didascalia": "Ragnetto rosso ed eriofide in serra di pomodoro? 🕷️\n\nMilbeknock è un insetticida e acaricida a base di milbemectina (1%, 9,3 g/L), concentrato emulsionabile, codice IRAC 6. In etichetta è indicato su uova, larve e adulti: si interviene a inizio infestazione. È pericoloso per le api: non trattare con api in attività o con infestanti in fiore.\n\n💧 Dose (da etichetta)\n• Pomodoro in serra: 100–187 ml/hl, massimo 1,875 L/ha\n• Melanzana e cetriolo in serra: 100–187 ml/hl, massimo 1,875 L/ha\n• Zucchino (campo e serra): 125–250 ml/hl, massimo 1,25 L/ha\n• Massimo 2 applicazioni, a distanza di 7–14 giorni\n• Trattare al mattino presto o al tramonto\n• Intervallo di sicurezza: 1 giorno\n\nIn miscela rispetta la carenza più lunga. Alterna con prodotti di meccanismo d'azione diverso.\n\nChiedi al banco: Studio 4, Vittoria. Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #ragnetto #pomodoro #serra #acaricida\n"
+  {
+   "id": "s3",
+   "chunks": [
+    [
+     "Si usa a inizio infestazione,",
+     "Si usa a <em>inizio infestazione</em>,"
+    ],
+    [
+     "non quando la pianta soffre già.",
+     "non quando la pianta soffre già."
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "chunks": [
+    [
+     "In serra, su pomodoro:",
+     "In serra, su pomodoro:"
+    ],
+    [
+     "da cento a centottantasette millilitri per ettolitro,",
+     "da <em>100 a 187 ml</em> per ettolitro,"
+    ],
+    [
+     "al massimo un litro e ottocentosettantacinque per ettaro.",
+     "al massimo <em>1,875 litri</em> per ettaro."
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "chunks": [
+    [
+     "Massimo due applicazioni,",
+     "Massimo <em>2 applicazioni</em>,"
+    ],
+    [
+     "da sette a quattordici giorni l'una dall'altra.",
+     "da <em>7 a 14 giorni</em> l'una dall'altra."
+    ],
+    [
+     "Carenza: un giorno.",
+     "Carenza: <em>1 giorno</em>."
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "chunks": [
+    [
+     "Tratta al mattino presto o al tramonto.",
+     "Tratta al <em>mattino presto</em> o al <em>tramonto</em>."
+    ],
+    [
+     "È pericoloso per le api.",
+     "È <em>pericoloso per le api</em>."
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "chunks": [
+    [
+     "Alterna con altri meccanismi d'azione:",
+     "Alterna con altri <em>meccanismi d'azione</em>:"
+    ],
+    [
+     "Milbenòk è i erre a ci sei.",
+     "Milbeknock è <em>IRAC 6</em>."
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "chunks": [
+    [
+     "Passa dal banco Studio quattro, a Vittoria:",
+     "Passa dal banco <em>Studio 4</em>, a Vittoria:"
+    ],
+    [
+     "consulenza gratuita dei nostri tecnici.",
+     "consulenza gratuita dei nostri tecnici."
+    ]
+   ]
+  }
+ ],
+ "chip_bottiglia": [
+  {
+   "da": "s2",
+   "a": "s7",
+   "emoji": "🧪",
+   "titolo": "Milbemectina",
+   "sotto": "1% (9,3 g/L)"
+  },
+  {
+   "da": "s2",
+   "a": "s7",
+   "emoji": "🔄",
+   "titolo": "IRAC 6",
+   "sotto": "meccanismo d'azione"
+  }
+ ],
+ "banner": [
+  {
+   "tipo": "titolo",
+   "da": "s1",
+   "a": "s1",
+   "titolo": "Ragnetto rosso<br>ed eriofide in serra<br><em>di pomodoro?</em>",
+   "pill": "Carenza in serra: 1 giorno"
+  },
+  {
+   "tipo": "foto",
+   "da": "s2",
+   "a": "s2",
+   "file": "kit/agronomo/foto/ragnetto_rosso.jpg",
+   "credito": "Foto: Gilles San Martin · CC BY-SA 2.0 · Wikimedia Commons",
+   "badge": "Ragnetto rosso · circa 0,5 mm",
+   "titolo": "Uova · larve · adulti",
+   "sotto": "Indicato in etichetta"
+  },
+  {
+   "tipo": "card",
+   "da": "s3",
+   "a": "s3",
+   "emoji": "🔎",
+   "titolo": "A inizio infestazione",
+   "sotto": "Non aspettare che la pianta soffra"
+  },
+  {
+   "tipo": "dose",
+   "da": "s4",
+   "a": "s4",
+   "label": "Dose in serra · pomodoro",
+   "badge": "Da etichetta",
+   "pre": "",
+   "grande": "100–187",
+   "unita": "ml/hl",
+   "sotto": "massimo 1,875 L/ha"
+  },
+  {
+   "tipo": "card",
+   "da": "s5",
+   "a": "s5",
+   "emoji": "🔁",
+   "titolo": "Max 2 applicazioni",
+   "sotto": "ogni 7–14 giorni · carenza 1 giorno"
+  },
+  {
+   "tipo": "doppia",
+   "da": "s6",
+   "a": "s6",
+   "righe": [
+    [
+     "🌅",
+     "Mattino presto o tramonto",
+     "sole"
+    ],
+    [
+     "🐝",
+     "Pericoloso per le api",
+     "warn"
+    ]
+   ]
+  },
+  {
+   "tipo": "card",
+   "da": "s7",
+   "a": "s7",
+   "emoji": "♻️",
+   "titolo": "Alterna i meccanismi d'azione",
+   "sotto": "Milbeknock è IRAC 6"
+  },
+  {
+   "tipo": "chiusura",
+   "da": "s8",
+   "a": "s8",
+   "titolo": "Passa dal banco di <em>Studio 4, a Vittoria.</em>",
+   "pill": "💬 Ragnetto o eriofide? Scrivilo nei commenti.",
+   "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino."
+  }
+ ],
+ "didascalia": "Ragnetto rosso ed eriofide in serra di pomodoro? 🕷️\n\nMilbeknock è un insetticida e acaricida a base di milbemectina (1%, 9,3 g/L), concentrato emulsionabile, codice IRAC 6. In etichetta è indicato su uova, larve e adulti: si interviene a inizio infestazione. È pericoloso per le api: non trattare con api in attività o con infestanti in fiore.\n\n💧 Dose (da etichetta)\n• Pomodoro in serra: 100–187 ml/hl, massimo 1,875 L/ha\n• Melanzana e cetriolo in serra: 100–187 ml/hl, massimo 1,875 L/ha\n• Zucchino (campo e serra): 125–250 ml/hl, massimo 1,25 L/ha\n• Massimo 2 applicazioni, a distanza di 7–14 giorni\n• Trattare al mattino presto o al tramonto\n• Intervallo di sicurezza: 1 giorno\n\nIn miscela rispetta la carenza più lunga. Alterna con prodotti di meccanismo d'azione diverso.\n\nChiedi al banco: Studio 4, Vittoria. Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #ragnetto #pomodoro #serra #acaricida\n"
 }

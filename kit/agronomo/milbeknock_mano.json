@@ -7,15 +7,16 @@
   "credito": "Sfondo: Giancarlo Dessì · CC BY-SA 3.0 · Wikimedia Commons"
  },
  "voce": {
-  "nome": "im_nicola",
-  "velocita": 1.06
+  "motore": "edge",
+  "nome": "it-IT-DiegoNeural",
+  "rate": "+8%"
  },
  "frasi": [
   {
    "id": "s1",
    "chunks": [
     [
-     "Ragnetto rosso ed eriofide",
+     "Ragnetto rosso ed eriofìde",
      "Ragnetto rosso ed eriofide"
     ],
     [
@@ -32,11 +33,11 @@
    "id": "s2",
    "chunks": [
     [
-     "È un insetticida e acaricida",
+     "È un insetticida e acaricìda",
      "È un insetticida e acaricida"
     ],
     [
-     "a base di milbemectina,",
+     "a base di milbemectìna,",
      "a base di <em>milbemectina</em>,"
     ],
     [
@@ -113,7 +114,7 @@
      "Alterna con altri <em>meccanismi d'azione</em>:"
     ],
     [
-     "Milbenòk è IRAC sei.",
+     "Milbenòk è i erre a ci sei.",
      "Milbeknock è <em>IRAC 6</em>."
     ]
    ]
