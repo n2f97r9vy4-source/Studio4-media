@@ -607,5 +607,26 @@
       "la pagina del produttore e il leaflet del riso riportano boro 0,6%; sul flacone c'è 1%"
     ],
     "foto": "pentac5"
+  },
+  "nova": {
+    "nome": "Nova",
+    "tipo": "concime organico azotato: estratto fluido di lievito con alghe brune (consentito in agricoltura biologica)",
+    "reg": null,
+    "fonte": "etichetta (foto 1/12/2026), come nel Prontuario del banco",
+    "dosi": [
+      "1,5–2 l/1000 m²",
+      "15–20 l/ha"
+    ],
+    "fatti": [
+      "azoto (N) organico 1% (11,3 g/L); carbonio (C) organico di origine biologica 10% (113 g/L); pH 4,5±0,5",
+      "sostanza organica con peso molecolare nominale <50 kDa: 30%",
+      "fertirrigazione, orticole sotto serra: 1,5–2 l/1000 m², 10–20 giorni dopo il trapianto, post-allegagione 1° palco fruttifero, ingrossamento frutto",
+      "colture indeterminate e a ciclo lungo: ripetere periodicamente",
+      "colture stressate: raddoppiare le dosi; terreni sabbiosi: ridurre le dosi e aumentare il numero di trattamenti",
+      "nessuna controindicazione di miscibilità; evitare miscele concentrate con prodotti a reazione fortemente acida; piccoli saggi",
+      "evitare esposizione prolungata alle basse temperature; agitare prima dell'uso",
+      "etichetta: favorisce sviluppo e funzionalità dell'apparato radicale, crescita vegetativa equilibrata, migliora pezzatura e uniformità dei frutti"
+    ],
+    "foto": "nova"
   }
 }

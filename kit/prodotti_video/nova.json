@@ -1,0 +1,75 @@
+{
+ "colore": "giallo",
+ "argomento": "Radici e frutti",
+ "foto": "nova",
+ "prodotti": [
+  "nova"
+ ],
+ "larghezza_foto": 480,
+ "copertina": {
+  "tag": "Dicembre · Pomodoro · Serra",
+  "titolo": "Frutti<br>disuguali?<br><em>Parti dalle<br>radici.</em>",
+  "sotto": "Nova: estratto di lievito con alghe brune, <span>dato in fertirrigazione.</span>",
+  "box": "Dose in serra, cosa porta in 1.000&nbsp;m² e come agisce. Scorri."
+ },
+ "slide": [
+  {
+   "tipo": "dose",
+   "titolo": "Nova:<br><em>la dose giusta.</em>",
+   "foto": "nova",
+   "etichetta": "Orticole sotto serra, in fertirrigazione",
+   "valore": "1,5–2 L/1.000 m²",
+   "nota": "Equivale a 15–20 L/ha. Una tanica da 20 L basta per circa 10.000–13.300 m²",
+   "punti": [
+    "Primo intervento 10–20 giorni dopo il trapianto",
+    "Poi dopo l'allegagione del 1° palco e in ingrossamento frutto",
+    "Colture indeterminate o a ciclo lungo: ripeti periodicamente",
+    "Terreni sabbiosi: meno prodotto per volta, più interventi"
+   ],
+   "fonte": "Dosi da etichetta (come nel Prontuario del banco); m² per tanica calcolati dalla dose."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Come agisce",
+   "titolo": "Cosa fa<br><em>nella pianta.</em>",
+   "voci": [
+    [
+     "🌱",
+     "Sostiene le radici",
+     "L'etichetta dichiara che favorisce sviluppo e funzionalità dell'apparato radicale. In fertirrigazione arriva dove lavorano le radici."
+    ],
+    [
+     "🧬",
+     "Azoto organico di piccole molecole",
+     "Il 30% della sostanza organica ha peso molecolare sotto 50 kDa: molecole piccole, più semplici da assorbire."
+    ],
+    [
+     "🍅",
+     "Frutti più regolari",
+     "L'etichetta dichiara una migliore pezzatura e uniformità dei frutti, con crescita vegetativa equilibrata."
+    ],
+    [
+     "🌊",
+     "Lievito e alghe brune",
+     "Estratto fluido di lievito con alghe brune, ottenuto con acqua e soluzione alcalina. Consentito in agricoltura biologica."
+    ]
+   ],
+   "fonte": "Dall'etichetta; assorbimento delle molecole piccole da nozioni di fisiologia vegetale."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "Cosa porta davvero in 1.000&nbsp;m² di serra?",
+   "grande": "Per intervento: azoto organico 17–23 g e carbonio organico 170–226 g.",
+   "piccolo": "Calcolo dalla composizione in etichetta a 1,5–2 L/1.000&nbsp;m². Pochi grammi di azoto: è uno stimolante, non sostituisce la concimazione.",
+   "punti": [
+    "Azoto organico 1% (11,3 g/L) e carbonio organico 10% (113 g/L)",
+    "Nessuna controindicazione di miscibilità; evita le miscele concentrate con prodotti molto acidi",
+    "In magazzino evita l'esposizione prolungata al freddo"
+   ],
+   "chiusa": "Segui la fase del palco, non il calendario.",
+   "fonte": "Composizione e indicazioni da etichetta; apporti calcolati."
+  }
+ ],
+ "didascalia": "Frutti disuguali? Parti dalle radici. 🍅\n\nNova è un concime organico azotato: estratto fluido di lievito con alghe brune, con azoto organico 1% e carbonio organico 10% (113 g/L). L'etichetta dichiara che favorisce sviluppo e funzionalità delle radici, una crescita equilibrata e una migliore pezzatura e uniformità dei frutti. Il 30% della sostanza organica ha peso molecolare sotto 50 kDa: molecole piccole, più semplici da assorbire (nozioni di fisiologia vegetale).\n\nCosa porta davvero? A 1,5–2 L ogni 1.000 m², per intervento: azoto organico 17–23 g e carbonio organico 170–226 g (calcolo dalla composizione). Pochi grammi di azoto: è uno stimolante, non sostituisce la concimazione.\n\n💧 Dose (orticole sotto serra, in fertirrigazione)\n• 1,5–2 L ogni 1.000 m² (15–20 L/ha)\n• 10–20 giorni dopo il trapianto, dopo l'allegagione del 1° palco e in ingrossamento frutto\n• Colture indeterminate e a ciclo lungo: ripetere periodicamente\n• Colture stressate: l'etichetta prevede di raddoppiare la dose; terreni sabbiosi: meno prodotto e più interventi\n\nNessuna controindicazione di miscibilità: evita le miscele concentrate con prodotti molto acidi e fai un piccolo saggio. Consentito in agricoltura biologica.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #pomodoro #serra #radici #fertirrigazione",
+ "id": "nova"
+}
