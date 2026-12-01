@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Video 'agronomo in serra' 1080x1920: sfondo = serra di pomodoro, voce narrante, sottotitoli e banner sincronizzati.
 Uso:  python3 kit/video_agronomo.py kit/agronomo/<id>.json [--solo T1,T2,...] [--fps 30]
+Se la specifica ha "soggetto" (video girato sul banco + maschere mano/flacone) il fondo e' una foto di serra e al centro
+c'e' la mano che regge il flacone (kit/plate_mano.py); altrimenti il flacone sta nel cerchio sopra lo sfondo.
 1) se mancano, genera voce e tempi con kit/voce_tts.py (Kokoro, voce italiana maschile);
 2) disegna ogni fotogramma con Playwright (render(t) in JS) e li codifica con ffmpeg insieme alla voce.
 Esce reel_tiktok/<id>_tiktok.mp4 (e con --solo scrive i fotogrammi di controllo in /tmp/agr_<id>/s_<t>.jpg)."""
@@ -51,7 +53,34 @@ def banner_html(i, b):
     raise ValueError(t)
 
 
+MANO_CSS = """
+#shade{display:none}
+#name{top:50px;left:56px}#name .n{font-size:46px}#name .g{font-size:19px;margin-top:8px}
+#logo{top:44px;left:812px;padding:11px 14px;border-radius:22px}#logo img{width:176px}
+.bn{top:176px;left:56px;width:968px;border-radius:34px;padding:24px 34px 24px;box-shadow:0 14px 44px rgba(0,0,0,.34)}
+.t{font-size:54px;line-height:1.08;letter-spacing:-1.2px}
+.pillg{font-size:27px;padding:12px 28px;margin-top:16px;border-radius:32px}
+.photo{height:318px;padding:0}
+.photo .badge{left:22px;top:18px;font-size:21px;padding:8px 18px}
+.photo .pt{left:28px;bottom:78px;font-size:48px}
+.photo .ps{left:30px;bottom:40px;font-size:25px}
+.photo .cr{left:28px;bottom:10px;font-size:15px}
+.sc{padding:22px 32px;gap:26px}.sc .ic{width:84px;height:84px;font-size:46px;border-radius:22px}
+.ct{font-size:44px;letter-spacing:-.8px}.cd{font-size:26px;margin-top:5px}
+.dk{padding:24px 36px 26px}.dk .dl{font-size:20px;letter-spacing:2.6px}.dk .db{right:28px;top:20px;font-size:20px;padding:7px 16px}
+.dk .big{font-size:104px;margin-top:14px;letter-spacing:-2.5px}.dk .big small{font-size:44px}.dk .ds{font-size:31px;margin-top:2px}
+.dbl{padding:0}.chipr{padding:17px 30px;font-size:37px;margin-bottom:14px;border-radius:30px;gap:20px}.chipr .ei{font-size:44px}
+.end{padding:22px 34px 20px}.end .lg{width:250px}.t2{font-size:48px;margin-top:12px}.end .pillg{font-size:25px;padding:12px 26px;margin-top:14px}
+.leg{font-size:19px;line-height:1.3;margin-top:14px}
+.chipb{width:300px;padding:14px 18px;gap:12px;border-radius:26px}.ei2{width:46px;height:46px;font-size:26px;border-radius:13px}
+.cbt{font-size:28px}.cbs{font-size:20px}
+.sub{top:1604px;left:30px;width:1020px;height:210px}.sb{font-size:54px;line-height:1.48;padding:5px 24px}
+#cred{left:56px;top:1862px;font-size:17px}
+"""
+
+
 def build_html(sp, tm, dur):
+    mano = "soggetto" in sp
     fr = {f["id"]: f for f in tm["frasi"]}
     bn = sp["banner"]
     tl = []
@@ -63,7 +92,8 @@ def build_html(sp, tm, dur):
     chips = ""
     chip_tl = []
     for i, c in enumerate(sp.get("chip_bottiglia", [])):
-        chips += (f'<div class="chipb" id="cb{i}" style="top:{880 + i * 150}px"><div class="ei2">{esc(c["emoji"])}</div>'
+        pos = f"top:{760 + i * 200}px;left:{22 if i % 2 == 0 else 758}px" if mano else f"top:{880 + i * 150}px"
+        chips += (f'<div class="chipb" id="cb{i}" style="{pos}"><div class="ei2">{esc(c["emoji"])}</div>'
                   f'<div><div class="cbt">{esc(c["titolo"])}</div><div class="cbs">{esc(c["sotto"])}</div></div></div>')
         chip_tl.append([fr[c["da"]]["t0"] + 0.15, fr[c["a"]]["t1"] + 0.06])
     subs, sub_tl = "", []
@@ -75,7 +105,10 @@ def build_html(sp, tm, dur):
                 sub_tl.append([f"s{fi}_{ci}", ch["t0"] - 0.05, nxt - 0.09, 0.07])
             else:
                 sub_tl.append([f"s{fi}_{ci}", ch["t0"] - 0.05, ch["t1"] + 0.22, 0.15])
-    data = json.dumps({"tl": tl, "chip": chip_tl, "sub": sub_tl, "dur": dur}, ensure_ascii=False)
+    data = json.dumps({"tl": tl, "chip": chip_tl, "sub": sub_tl, "dur": dur, "mano": mano}, ensure_ascii=False)
+    css_mano = MANO_CSS if mano else ""
+    bg_html = '<div id="bg"><img id="bgi"></div>' if mano else f'<div id="bg"><img id="bgi" src="{uri(sp["sfondo"]["file"])}"></div>'
+    bott_html = "" if mano else f'<div id="bott" class="abs"><img id="botti" src="{uri(sp["bottiglia"])}"></div>'
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:P;src:url({fp('Poppins-Regular.ttf')});font-weight:400}}
 @font-face{{font-family:P;src:url({fp('Poppins-Medium.ttf')});font-weight:500}}
@@ -133,13 +166,14 @@ background:linear-gradient(180deg,rgba(6,30,14,.62) 0%,rgba(6,30,14,.30) 22%,rgb
 .sb{{font-size:58px;font-weight:700;line-height:1.5;color:#fff;background:rgba(8,34,16,.66);padding:6px 26px;border-radius:26px;-webkit-box-decoration-break:clone;box-decoration-break:clone;text-shadow:0 2px 8px rgba(0,0,0,.45);letter-spacing:-.8px}}
 .sb em{{font-style:normal;color:#ffc062}}
 #cred{{left:60px;top:1570px;font-size:19px;color:rgba(255,255,255,.82);text-shadow:0 1px 6px rgba(0,0,0,.8)}}
+{css_mano}
 </style></head><body>
-<div id="bg"><img id="bgi" src="{uri(sp['sfondo']['file'])}"></div>
+{bg_html}
 <div id="shade"></div>
 <div id="name" class="abs"><div class="n">{esc(sp.get("nome","Prodotto"))}</div><div class="g"><i></i>{esc(sp['tag'])}</div></div>
 <div id="logo" class="abs"><img src="{LOGO.as_uri()}"></div>
 {banners}
-<div id="bott" class="abs"><img id="botti" src="{uri(sp['bottiglia'])}"></div>
+{bott_html}
 {chips}
 {subs}
 <div id="cred" class="abs">{esc(sp['sfondo']['credito'])}</div>
@@ -156,16 +190,17 @@ function ap(el,t,tin,tout,dy,din,dout){{
   const y=(1-ob(pi))*dy - eo(po)*28;
   el.style.transform='translateY('+y.toFixed(1)+'px) scale('+(0.965+0.035*eo(pi)).toFixed(4)+')';
 }}
+function setPlate(u){{const im=$('bgi');im.src=u;return im.decode().then(()=>1).catch(()=>0);}}
 function render(t){{
-  const z=1.03+0.11*(t/D.dur);
-  $('bgi').style.transform='scale('+z.toFixed(4)+') translateX('+(-14*(t/D.dur)).toFixed(1)+'px)';
+  if(!D.mano){{const z=1.03+0.11*(t/D.dur);
+  $('bgi').style.transform='scale('+z.toFixed(4)+') translateX('+(-14*(t/D.dur)).toFixed(1)+'px)';}}
   D.tl.forEach((p,i)=>ap($('b'+i),t,p[0],p[1],-46));
   D.chip.forEach((p,i)=>ap($('cb'+i),t,p[0],p[1],30,.4,.25));
-  // flacone nel cerchio
+  if(!D.mano){{ // flacone nel cerchio
   const pb=cl((t-.35)/.6);
   $('bott').style.opacity=eo(pb).toFixed(3);
   $('bott').style.transform='translateY('+(((1-ob(pb))*60)+Math.sin(t*1.3)*5).toFixed(1)+'px) scale('+(0.9+0.1*eo(pb)).toFixed(4)+')';
-  $('botti').style.transform='scale('+(1.0+0.05*Math.sin(t*0.5)+0.0).toFixed(4)+')';
+  $('botti').style.transform='scale('+(1.0+0.05*Math.sin(t*0.5)+0.0).toFixed(4)+')';}}
   // sottotitoli
   D.sub.forEach(s=>{{
     const el=$(s[0]);
@@ -178,15 +213,48 @@ function render(t){{
 </script></body></html>"""
 
 
+def cv2_imwrite(path, rgb):
+    import cv2
+    cv2.imwrite(path, rgb[..., ::-1], [cv2.IMWRITE_JPEG_QUALITY, 94])
+
+
+def prepara_soggetto(sp, tmp, dur):
+    """Estrae i fotogrammi del video girato sul banco e prepara i soggetti (mano+flacone) ridotti. Ritorna il dict per render_range."""
+    import glob
+    sg = sp["soggetto"]; src = tmp / "src"; spr = tmp / "sprites"
+    masks = REPO / sg["maschere"]
+    n = len(glob.glob(str(masks / "m_*.png")))
+    if not (src / "f_0001.jpg").exists():
+        src.mkdir(exist_ok=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", sg["video"], "-vf", "fps=30,scale=1080:1920:flags=lanczos", "-q:v", "2",
+                        str(src / "f_%04d.jpg")], check=True)
+    spr.mkdir(exist_ok=True)
+    sys.path.insert(0, str(KIT)); import plate_mano as P
+    with Pool(2) as pool: pool.map(P.make_sprite, [(i, str(src), str(masks), str(spr), sg.get("scala", 0.88)) for i in range(1, n + 1)])
+    return {"bg": str(REPO / sp["sfondo"]["file"]), "sprites": str(spr), "plates": str(tmp / "plates"), "n": n, "dur": dur,
+            "dark": sg.get("buio", 0.62)}
+
+
 def render_range(args):
-    htmlp, frames_dir, idx_list, fps, prefix = args
+    htmlp, frames_dir, idx_list, fps, prefix = args[:5]
+    mano = args[5] if len(args) > 5 else None     # dict con i percorsi del soggetto, oppure None
     from playwright.sync_api import sync_playwright
+    if mano:
+        sys.path.insert(0, str(KIT)); import plate_mano as P
+        bg = P.load_bg(mano["bg"], dark=mano.get("dark", 0.62)); (frames_dir_p := Path(mano["plates"])).mkdir(exist_ok=True)
     with sync_playwright() as pw:
         br = pw.chromium.launch()
         pg = br.new_page(viewport={"width": W, "height": H})
         pg.goto(Path(htmlp).as_uri()); pg.wait_for_load_state("load"); pg.evaluate("document.fonts.ready")
         pg.wait_for_timeout(700)
         for i in idx_list:
+            if mano:
+                src = P.pingpong(i, mano["n"])
+                rgb, al = P.load_sprite(mano["sprites"], src)
+                plate = P.compose(P.bg_window(bg, i / fps, mano["dur"]), rgb, al)
+                pf = f"{mano['plates']}/p_{prefix}{i:05d}.jpg"
+                cv2_imwrite(pf, plate)
+                pg.evaluate("u=>setPlate(u)", Path(pf).as_uri())
             pg.evaluate(f"render({i / fps})")
             pg.screenshot(path=f"{frames_dir}/{prefix}{i:05d}.jpg", type="jpeg", quality=92)
         br.close()
@@ -202,16 +270,17 @@ def main():
     tm = json.loads((tmp / "tempi.json").read_text())
     dur = round(tm["durata_audio"] + 0.5, 2)
     hp = tmp / "p.html"; hp.write_text(build_html(sp, tm, dur))
+    mano = prepara_soggetto(sp, tmp, dur) if "soggetto" in sp else None
     if "--solo" in sys.argv:
         ts = [float(x) for x in sys.argv[sys.argv.index("--solo") + 1].split(",")]
         for t in ts:
-            render_range((hp, tmp, [int(round(t * fps))], fps, "s_"))
+            render_range((hp, tmp, [int(round(t * fps))], fps, "s_", mano))
         print("ok", [f"s_{int(round(t * fps)):05d}.jpg" for t in ts]); return
     fdir = tmp / "frames"; shutil.rmtree(fdir, ignore_errors=True); fdir.mkdir()
     n = int(dur * fps)
     idx = list(range(n))
     parts = [idx[k::3] for k in range(3)]
-    with Pool(3) as pool: pool.map(render_range, [(hp, fdir, pt, fps, "f_") for pt in parts])
+    with Pool(3) as pool: pool.map(render_range, [(hp, fdir, pt, fps, "f_", mano) for pt in parts])
     out = REPO / "reel_tiktok" / f"{sp['id']}_tiktok.mp4"
     tmpout = tmp / "out.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(fps), "-i", f"{fdir}/f_%05d.jpg", "-i", str(tmp / "voce.wav"),
