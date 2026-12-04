@@ -15,7 +15,8 @@ Stile: sfondo chiaro sfumato del kit (colore del prodotto da kit/s4kit.py), logo
 Le animazioni dipendono solo dal tempo (JS render(t)); i fotogrammi li fa kit/render_frames.js con il Playwright di Node.
 
 Campi che dipendono da cosa dice Valerio (lasciarli vuoti se non l'ha detto, mai inventarli): prezzo.iva ("+ IVA 4%" accanto al prezzo grande),
-prezzo.iva_perc (aliquota, es. 4: se c'e', sotto "+ IVA 4%" compare il totale IVA inclusa, che lo script calcola da solo da prezzo.ora),
+prezzo.iva_perc (aliquota, es. 4) e prezzo.ivato_testo (es. "IVA inclusa": solo se c'e', sotto "+ IVA 4%" compare il totale IVA inclusa,
+che lo script calcola da solo da prezzo.ora; Valerio il 4/12/2026 ha preferito non mostrarlo e scrivere "Pagamento alla consegna"),
 prezzo.nota (riga piccola nel riquadro del prezzo, es. "prezzi + IVA 4%"), gancio.nastro (scadenza sotto il bollino), chiusura.validita.
 
 REGOLA: prezzi e promozioni si pubblicano solo con l'ok scritto di Valerio. La specifica deve avere il campo "ok_prezzo"
@@ -245,8 +246,8 @@ em{font-style:normal;color:var(--acc)}
 #cta .a{font-size:38px;font-weight:700}
 #cta .b{font-size:76px;font-weight:700;letter-spacing:-1px;line-height:1.1}
 #bancoE{left:60px;top:1166px;width:880px;font-size:38px;font-weight:700;line-height:1.22;letter-spacing:-.5px}
-#spedE{left:60px;top:1228px;width:880px;font-size:34px;font-weight:700;color:var(--muto)}
-#valE{left:60px;top:1290px;width:880px;font-size:28px;font-weight:700;color:var(--pr)}
+#spedE{left:60px;top:1228px;width:880px;font-size:34px;font-weight:700;color:var(--muto);white-space:nowrap}
+#valE{left:60px;top:1290px;width:880px;font-size:28px;font-weight:700;color:var(--pr);white-space:nowrap}
 #legE{left:60px;top:1398px;width:880px;font-size:24px;line-height:1.35;color:var(--muto);border-top:2px solid rgba(45,58,11,.18);padding-top:20px}
 </style></head><body>
 <div class="bgc" id="g0" style="left:-260px;top:1050px;width:760px;height:760px"></div>
@@ -311,7 +312,16 @@ const $=id=>document.getElementById(id);
 function ap(el,t,t0,dur=0.5,dy=36){const u=E((t-t0)/dur);el.style.opacity=u;el.style.transform=`translateY(${(1-u)*dy}px)`;}
 function pop(el,t,t0,dur=0.5){const u=cl((t-t0)/dur);el.style.opacity=cl((t-t0)/0.12);el.style.transform=`scale(${u<=0?0:back(u)})`;}
 const sk=$('sk'), RAP=()=>sk.naturalWidth/sk.naturalHeight;
+// testi lunghi: si stringono quanto basta per stare su una riga sola (misurati a ogni fotogramma, a caratteri caricati)
+function stringi(el,base,maxw){el.style.fontSize=base+'px';const w=el.scrollWidth;if(w>maxw)el.style.fontSize=(base*maxw/w)+'px';}
+function adatta(){
+ const pk=$('perkg'),no=$('nota'); pk.style.fontSize='30px'; no.style.fontSize='27px';
+ const w1=pk.offsetWidth,w2=no.offsetWidth,disp=880-50-44-40;      // riga in fondo al riquadro del prezzo: prezzo al kg a sinistra, nota a destra
+ if(w1+w2>disp){const k=disp/(w1+w2); pk.style.fontSize=(30*k)+'px'; no.style.fontSize=(27*k)+'px';}
+ stringi($('spedE'),34,880); stringi($('valE'),28,880);
+}
 function render(t){
+ adatta();
  const b=T.b,c=T.c,d=T.d,e=T.e;
  // sfondo: i cerchi si spostano piano
  $('g0').style.transform=`translate(${12*Math.sin(t*0.5)}px,${-14*Math.cos(t*0.42)}px)`;
@@ -390,17 +400,18 @@ def build_html(sp):
         for i, (ic, t, x) in enumerate(la["voci"]))
     tags = "".join(f'<div class="tag abs" id="tag{i}"><i></i>{esc(c)}</div>' for i, c in enumerate(sp["capitoli"][:4]))
     iva = esc(pr.get("iva", ""))
-    if iva and pr.get("iva_perc"):   # sotto "+ IVA 4%" il totale IVA inclusa, calcolato qui
+    lunga = len(pr.get("iva", "")) > 6   # "+ IVA 4%" e' piu' larga di "+ IVA": il prezzo grande si stringe un po'
+    if iva and pr.get("iva_perc") and pr.get("ivato_testo"):   # sotto "+ IVA 4%" il totale IVA inclusa, calcolato qui
         iva = (f'<span class="o">{iva}</span><span class="p">{ivato(pr["ora"], pr["iva_perc"])} €</span>'
-               f'<span class="q">{esc(pr.get("ivato_testo", "IVA inclusa"))}</span>')
+               f'<span class="q">{esc(pr["ivato_testo"])}</span>')
     v = {
         "F400": (KIT / "fonts" / "Poppins-Regular.ttf").as_uri(), "F500": (KIT / "fonts" / "Poppins-Medium.ttf").as_uri(),
         "F700": (KIT / "fonts" / "Poppins-Bold.ttf").as_uri(),
         "ACC": a, "DARK": d, "BG1": b1, "BG2": b2, "HL": hl, "PR": ARANCIO, "S4": VERDE,
         "FOTO": foto.as_uri(), "LOGO": LOGO.as_uri(),
         "BOL_A": esc(g["bollino"][0]), "BOL_B": "−" + esc(euro(pr["prima"] - pr["ora"])), "BOL_C": esc(g["bollino"][1]),
-        "BOL_D": esc(g.get("nastro", "")), "P_IVA": iva, "E_PX": "150" if pr.get("iva_perc") else "156" if pr.get("iva") else "176",
-        "B_PX": "200" if pr.get("iva_perc") else "212",
+        "BOL_D": esc(g.get("nastro", "")), "P_IVA": iva, "E_PX": "150" if lunga else "156" if pr.get("iva") else "176",
+        "B_PX": "200" if lunga else "212",
         "G_TITOLO": g["titolo"], "G_PILL": esc(g["pill"]),
         "S_NOME": esc(s["nome"]), "S_SUB": esc(s["sub"]),
         "P_ETI": esc(pr["etichetta"]), "P_PRIMA": esc(euro(pr["prima"])), "P_PRIMA_N": f"{pr['prima']:g}", "P_ORA": esc(euro(pr["ora"])),
