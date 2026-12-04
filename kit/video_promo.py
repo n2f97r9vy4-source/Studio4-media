@@ -14,14 +14,16 @@ Cinque scene, nell'ordine deciso da Valerio (problema, prodotto subito, poi la s
 Stile: sfondo chiaro sfumato del kit (colore del prodotto da kit/s4kit.py), logo del kit, Poppins, arancio Studio 4 per l'offerta.
 Le animazioni dipendono solo dal tempo (JS render(t)); i fotogrammi li fa kit/render_frames.js con il Playwright di Node.
 
-Campi che dipendono da cosa dice Valerio (lasciarli vuoti se non l'ha detto, mai inventarli): prezzo.iva ("+ IVA" accanto al prezzo grande),
-prezzo.nota (riga piccola nel riquadro del prezzo, es. "prezzi più IVA"), gancio.nastro (scadenza sotto il bollino), chiusura.validita.
+Campi che dipendono da cosa dice Valerio (lasciarli vuoti se non l'ha detto, mai inventarli): prezzo.iva ("+ IVA 4%" accanto al prezzo grande),
+prezzo.iva_perc (aliquota, es. 4: se c'e', sotto "+ IVA 4%" compare il totale IVA inclusa, che lo script calcola da solo da prezzo.ora),
+prezzo.nota (riga piccola nel riquadro del prezzo, es. "prezzi + IVA 4%"), gancio.nastro (scadenza sotto il bollino), chiusura.validita.
 
 REGOLA: prezzi e promozioni si pubblicano solo con l'ok scritto di Valerio. La specifica deve avere il campo "ok_prezzo"
 con la richiesta scritta (data e parole); senza, lo script si ferma. Gli altri controlli sono quelli del kit
 (produttori, parole assolute, consigli banali, dosi registrate in kit/prodotti.json, massimo 5 hashtag con #studio4srl).
 """
 import sys, os, json, re, subprocess, shutil, html
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
 KIT = Path(__file__).resolve().parent
@@ -45,6 +47,12 @@ def euro(n):
 
 def num(n):
     return f"{n:g}".replace(".", ",")
+
+
+def ivato(prezzo, perc):
+    """Prezzo IVA inclusa, al centesimo, scritto all'italiana: ivato(164, 4) -> '170,56'."""
+    v = (Decimal(str(prezzo)) * (Decimal(100) + Decimal(str(perc))) / Decimal(100)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    return f"{v:.2f}".replace(".", ",")
 
 
 def c_e(numero, testo):
@@ -107,6 +115,17 @@ def controlla(sp):
         for campo in ("fissa",):
             if sp.get(campo) and not c_e(ora, sp[campo]):
                 err.append(f"'{campo}' non dice il prezzo in offerta ({ora} €)")
+        if pr.get("iva_perc"):
+            # aliquota detta da Valerio: il totale IVA inclusa lo calcola lo script, i testi che ne parlano devono dire lo stesso numero
+            perc, tot = num(pr["iva_perc"]), ivato(pr["ora"], pr["iva_perc"])
+            if not c_e(perc, pr.get("iva", "")):
+                err.append(f"prezzo.iva non dice l'aliquota ({perc}%)")
+            if "iva" not in str(sp.get("ok_prezzo", "")).lower():
+                err.append("'ok_prezzo' non dice chi ha detto l'aliquota IVA (data e parole)")
+            for nome, testo in (("didascalia", dida), ("chiusura.validita", sp["chiusura"].get("validita", "")),
+                                ("fissa", sp.get("fissa", "")), ("prezzo.nota", pr.get("nota", ""))):
+                if re.search(r"iva\s+inclusa|ivat[oi]\b", testo, re.I) and not c_e(tot, testo):
+                    err.append(f"'{nome}' parla di prezzo IVA inclusa ma non dice {tot} € ({ora} € + {perc}%)")
     tag = re.findall(r"#\w+", sp.get("didascalia", ""))
     if len(tag) > 5:
         err.append(f"hashtag: {len(tag)} (TikTok ne accetta al massimo 5)")
@@ -144,8 +163,14 @@ em{font-style:normal;color:var(--acc)}
 #st .d{position:absolute;left:50%;bottom:-34px;transform:translateX(-50%);background:var(--dark);color:#fff;font-size:26px;font-weight:700;
  padding:9px 24px;border-radius:32px;border:5px solid #fff;white-space:nowrap;box-shadow:0 8px 18px rgba(30,40,5,.28)}
 #st .d:empty{display:none}
-.iva{font-size:.3em;letter-spacing:0;margin-left:.1em;font-weight:700;white-space:nowrap}
+.iva{display:inline-block;vertical-align:baseline;font-size:.3em;letter-spacing:0;margin-left:.2em;font-weight:700;white-space:nowrap;line-height:1;text-align:left}
 .iva:empty{display:none}
+.iva .o,.iva .p,.iva .q{display:block}
+.iva .p{font-size:.72em;margin-top:.16em}
+.iva .q{font-size:.5em;font-weight:500;margin-top:.12em}
+#new .iva .p,#new .iva .q{color:#fff}
+#priceE .iva .p{color:var(--dark)}
+#priceE .iva .q{color:var(--muto)}
 /* A gancio */
 #ht{left:60px;top:292px;width:960px;font-size:112px;font-weight:700;line-height:1.04;letter-spacing:-3px}
 #hp{left:60px;top:668px;background:var(--dark);color:#fff;font-weight:700;font-size:34px;padding:20px 38px;border-radius:44px;white-space:nowrap;transform-origin:left center}
@@ -156,7 +181,7 @@ em{font-style:normal;color:var(--acc)}
 #px .l{position:absolute;left:48px;top:38px;font-size:22px;font-weight:700;letter-spacing:3.5px;color:var(--hl);text-transform:uppercase}
 #old{position:absolute;left:50px;top:82px;font-size:64px;font-weight:500;color:rgba(255,255,255,.86);white-space:nowrap}
 #strike{position:absolute;left:-10px;top:50%;height:7px;margin-top:-2px;border-radius:4px;background:var(--pr);transform:rotate(-7deg);transform-origin:left center;width:0}
-#new{position:absolute;left:44px;top:154px;font-size:212px;font-weight:700;line-height:1;letter-spacing:-6px;white-space:nowrap;transform-origin:left 70%}
+#new{position:absolute;left:44px;top:154px;font-size:%%B_PX%%px;font-weight:700;line-height:1;letter-spacing:-6px;white-space:nowrap;transform-origin:left 70%}
 #newn{display:inline-block;text-align:left}
 #save{position:absolute;right:40px;top:86px;background:var(--pr);color:#fff;font-size:34px;font-weight:700;padding:15px 30px;border-radius:44px;white-space:nowrap}
 #perkg{position:absolute;left:50px;top:364px;font-size:30px;font-weight:500;color:var(--hl);white-space:nowrap}
@@ -321,6 +346,7 @@ function render(t){
  $('new').style.transform=`scale(${1+0.09*bump(t,k1-0.05,0.38)})`;
  $('old').style.opacity=E((t-(k0-0.15))/0.3); $('strike').style.width=(E((t-(k0+0.05))/0.4)*112)+'%';
  pop($('save'),t,k1+0.05,0.45);
+ for(const el of document.querySelectorAll('#new .iva .p,#new .iva .q')) el.style.opacity=E((t-(k1+0.3))/0.35);   // il totale IVA inclusa arriva a conto finito
  ap($('perkg'),t,k1+0.5,0.4,16); ap($('nota'),t,k1+0.5,0.4,16);
  // ---- etichetta fissa dell'offerta nelle scene C e D
  const fi=$('fissa'); fi.style.opacity=E((t-(c+0.35))/0.4)*(1-cl((t-(e-0.25))/0.25)); fi.style.transform=`translateY(${(1-E((t-(c+0.35))/0.4))*-14}px)`;
@@ -363,13 +389,18 @@ def build_html(sp):
         f'<div class="card" id="c{i}"><div class="ic">{esc(ic)}</div><div><div class="ct">{t}</div><div class="cd">{esc(x)}</div></div></div>'
         for i, (ic, t, x) in enumerate(la["voci"]))
     tags = "".join(f'<div class="tag abs" id="tag{i}"><i></i>{esc(c)}</div>' for i, c in enumerate(sp["capitoli"][:4]))
+    iva = esc(pr.get("iva", ""))
+    if iva and pr.get("iva_perc"):   # sotto "+ IVA 4%" il totale IVA inclusa, calcolato qui
+        iva = (f'<span class="o">{iva}</span><span class="p">{ivato(pr["ora"], pr["iva_perc"])} €</span>'
+               f'<span class="q">{esc(pr.get("ivato_testo", "IVA inclusa"))}</span>')
     v = {
         "F400": (KIT / "fonts" / "Poppins-Regular.ttf").as_uri(), "F500": (KIT / "fonts" / "Poppins-Medium.ttf").as_uri(),
         "F700": (KIT / "fonts" / "Poppins-Bold.ttf").as_uri(),
         "ACC": a, "DARK": d, "BG1": b1, "BG2": b2, "HL": hl, "PR": ARANCIO, "S4": VERDE,
         "FOTO": foto.as_uri(), "LOGO": LOGO.as_uri(),
         "BOL_A": esc(g["bollino"][0]), "BOL_B": "−" + esc(euro(pr["prima"] - pr["ora"])), "BOL_C": esc(g["bollino"][1]),
-        "BOL_D": esc(g.get("nastro", "")), "P_IVA": esc(pr.get("iva", "")), "E_PX": "156" if pr.get("iva") else "176",
+        "BOL_D": esc(g.get("nastro", "")), "P_IVA": iva, "E_PX": "150" if pr.get("iva_perc") else "156" if pr.get("iva") else "176",
+        "B_PX": "200" if pr.get("iva_perc") else "212",
         "G_TITOLO": g["titolo"], "G_PILL": esc(g["pill"]),
         "S_NOME": esc(s["nome"]), "S_SUB": esc(s["sub"]),
         "P_ETI": esc(pr["etichetta"]), "P_PRIMA": esc(euro(pr["prima"])), "P_PRIMA_N": f"{pr['prima']:g}", "P_ORA": esc(euro(pr["ora"])),
