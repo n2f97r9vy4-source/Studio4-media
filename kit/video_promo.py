@@ -43,6 +43,15 @@ def euro(n):
     return f"{n:g}".replace(".", ",") + " €"
 
 
+def num(n):
+    return f"{n:g}".replace(".", ",")
+
+
+def c_e(numero, testo):
+    """True se nel testo c'e' proprio quel numero (non come pezzo di un numero piu' lungo: 190 non e' in 1.190 ne' in 190,50)."""
+    return re.search(rf"(?<![\d.,]){re.escape(numero)}(?![\d]|[.,]\d)", testo) is not None
+
+
 # ------------------------------------------------------------------ controlli sui testi
 def controlla(sp):
     err = []
@@ -77,6 +86,27 @@ def controlla(sp):
     pr = sp["prezzo"]
     if not pr["prima"] > pr["ora"] > 0:
         err.append("prezzo: 'prima' deve essere maggiore di 'ora'")
+    else:
+        # Se un prezzo viene corretto, nessun numero vecchio deve restare in giro: risparmio, prezzo al kg,
+        # didascalia e richiesta scritta devono dire gli stessi numeri di 'prima' e 'ora'.
+        prima, ora, diff = num(pr["prima"]), num(pr["ora"]), num(pr["prima"] - pr["ora"])
+        if not c_e(diff, pr.get("risparmio", "")):
+            err.append(f"prezzo.risparmio non dice {diff} € (prima {prima} €, ora {ora} €)")
+        if pr.get("kg"):
+            for cosa, n in (("ora", pr["ora"]), ("prima", pr["prima"])):
+                al_kg = f"{n / pr['kg']:.2f}".replace(".", ",")
+                if not c_e(al_kg, pr.get("al_kg", "")):
+                    err.append(f"prezzo.al_kg non dice {al_kg} € al kg (prezzo di {cosa} diviso {num(pr['kg'])} kg)")
+        dida = sp.get("didascalia", "")
+        for cosa, n in (("il prezzo di prima", prima), ("il prezzo in offerta", ora), ("il risparmio", diff)):
+            if dida and not c_e(n, dida):
+                err.append(f"nella didascalia manca {cosa}: {n} €")
+        for cosa, n in (("il prezzo di prima", prima), ("il prezzo in offerta", ora)):
+            if not c_e(n, str(sp.get("ok_prezzo", ""))):
+                err.append(f"'ok_prezzo' non nomina {cosa} ({n} €): la richiesta scritta deve dire gli stessi prezzi del video")
+        for campo in ("fissa",):
+            if sp.get(campo) and not c_e(ora, sp[campo]):
+                err.append(f"'{campo}' non dice il prezzo in offerta ({ora} €)")
     tag = re.findall(r"#\w+", sp.get("didascalia", ""))
     if len(tag) > 5:
         err.append(f"hashtag: {len(tag)} (TikTok ne accetta al massimo 5)")
