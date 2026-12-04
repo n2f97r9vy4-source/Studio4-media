@@ -14,6 +14,9 @@ Cinque scene, nell'ordine deciso da Valerio (problema, prodotto subito, poi la s
 Stile: sfondo chiaro sfumato del kit (colore del prodotto da kit/s4kit.py), logo del kit, Poppins, arancio Studio 4 per l'offerta.
 Le animazioni dipendono solo dal tempo (JS render(t)); i fotogrammi li fa kit/render_frames.js con il Playwright di Node.
 
+Campi che dipendono da cosa dice Valerio (lasciarli vuoti se non l'ha detto, mai inventarli): prezzo.iva ("+ IVA" accanto al prezzo grande),
+prezzo.nota (riga piccola nel riquadro del prezzo, es. "prezzi più IVA"), gancio.nastro (scadenza sotto il bollino), chiusura.validita.
+
 REGOLA: prezzi e promozioni si pubblicano solo con l'ok scritto di Valerio. La specifica deve avere il campo "ok_prezzo"
 con la richiesta scritta (data e parole); senza, lo script si ferma. Gli altri controlli sono quelli del kit
 (produttori, parole assolute, consigli banali, dosi registrate in kit/prodotti.json, massimo 5 hashtag con #studio4srl).
@@ -108,6 +111,11 @@ em{font-style:normal;color:var(--acc)}
 #st .a{font-size:28px;font-weight:700;letter-spacing:5px;margin-top:6px}
 #st .b{font-size:98px;font-weight:700;letter-spacing:-3px;line-height:1.08;white-space:nowrap}
 #st .c{font-size:25px;font-weight:700}
+#st .d{position:absolute;left:50%;bottom:-34px;transform:translateX(-50%);background:var(--dark);color:#fff;font-size:26px;font-weight:700;
+ padding:9px 24px;border-radius:32px;border:5px solid #fff;white-space:nowrap;box-shadow:0 8px 18px rgba(30,40,5,.28)}
+#st .d:empty{display:none}
+.iva{font-size:.3em;letter-spacing:0;margin-left:.1em;font-weight:700;white-space:nowrap}
+.iva:empty{display:none}
 /* A gancio */
 #ht{left:60px;top:292px;width:960px;font-size:112px;font-weight:700;line-height:1.04;letter-spacing:-3px}
 #hp{left:60px;top:668px;background:var(--dark);color:#fff;font-weight:700;font-size:34px;padding:20px 38px;border-radius:44px;white-space:nowrap;transform-origin:left center}
@@ -122,7 +130,7 @@ em{font-style:normal;color:var(--acc)}
 #newn{display:inline-block;text-align:left}
 #save{position:absolute;right:40px;top:86px;background:var(--pr);color:#fff;font-size:34px;font-weight:700;padding:15px 30px;border-radius:44px;white-space:nowrap}
 #perkg{position:absolute;left:50px;top:364px;font-size:30px;font-weight:500;color:var(--hl);white-space:nowrap}
-#nota{position:absolute;right:44px;top:368px;font-size:25px;font-weight:500;color:rgba(255,255,255,.8);white-space:nowrap}
+#nota{position:absolute;right:44px;top:366px;font-size:27px;font-weight:700;color:#fff;white-space:nowrap}
 /* etichetta fissa dell'offerta (scene C e D) */
 #fissa{left:60px;top:236px;background:var(--pr);color:#fff;font-size:28px;font-weight:700;padding:12px 26px;border-radius:40px;white-space:nowrap}
 /* C come lavora */
@@ -173,7 +181,7 @@ em{font-style:normal;color:var(--acc)}
 #lcard img{width:440px}
 #nameE{left:430px;top:512px;font-size:64px;font-weight:700;letter-spacing:-1.5px;white-space:nowrap}
 #subE{left:432px;top:596px;font-size:36px;font-weight:700;color:var(--acc);white-space:nowrap}
-#priceE{left:424px;top:640px;font-size:176px;font-weight:700;letter-spacing:-5px;line-height:1.05;color:var(--pr);white-space:nowrap;transform-origin:left 70%}
+#priceE{left:424px;top:646px;font-size:%%E_PX%%px;font-weight:700;letter-spacing:-5px;line-height:1.05;color:var(--pr);white-space:nowrap;transform-origin:left 70%}
 #insE{left:432px;top:826px;font-size:38px;font-weight:500;color:var(--muto);white-space:nowrap}
 #insE s{position:relative;text-decoration:none;font-weight:700;color:var(--dark);margin-left:6px}
 #insE s:after{content:"";position:absolute;left:-6px;right:-6px;top:52%;height:5px;border-radius:3px;background:var(--pr);transform:rotate(-7deg)}
@@ -192,7 +200,7 @@ em{font-style:normal;color:var(--acc)}
 
 <div id="ci" class="abs"></div>
 <img id="sk" class="abs" src="%%FOTO%%">
-<div id="st" class="abs"><span class="a">%%BOL_A%%</span><span class="b">%%BOL_B%%</span><span class="c">%%BOL_C%%</span></div>
+<div id="st" class="abs"><span class="a">%%BOL_A%%</span><span class="b">%%BOL_B%%</span><span class="c">%%BOL_C%%</span><span class="d">%%BOL_D%%</span></div>
 
 <div id="ht" class="abs">%%G_TITOLO%%</div>
 <div id="hp" class="abs">%%G_PILL%%</div>
@@ -201,7 +209,7 @@ em{font-style:normal;color:var(--acc)}
  <div id="nameB" class="abs">%%S_NOME%%</div><div id="subB" class="abs">%%S_SUB%%</div>
  <div id="px" class="abs"><div class="l">%%P_ETI%%</div>
   <div id="old">%%P_PRIMA%%<i id="strike"></i></div>
-  <div id="new"><span id="newn">%%P_PRIMA_N%%</span> €</div>
+  <div id="new"><span id="newn">%%P_PRIMA_N%%</span> €<span class="iva" style="color:var(--hl)">%%P_IVA%%</span></div>
   <div id="save">%%P_RISP%%</div><div id="perkg">%%P_KG%%</div><div id="nota">%%P_NOTA%%</div>
  </div>
 </div>
@@ -229,7 +237,7 @@ em{font-style:normal;color:var(--acc)}
  <img id="skE" class="abs" src="%%FOTO%%">
  <div id="lcard" class="abs"><img src="%%LOGO%%"></div>
  <div id="nameE" class="abs">%%E_NOME%%</div><div id="subE" class="abs">%%E_SUB%%</div>
- <div id="priceE" class="abs">%%P_ORA%%</div>
+ <div id="priceE" class="abs">%%P_ORA%%<span class="iva">%%P_IVA%%</span></div>
  <div id="insE" class="abs">%%E_INVECE%% <s>%%P_PRIMA%%</s></div>
  <div id="cta" class="abs"><div class="a">%%E_CTA1%%</div><div class="b">%%E_CTA2%%</div></div>
  <div id="bancoE" class="abs">%%E_BANCO%%</div><div id="spedE" class="abs">%%E_SPED%%</div><div id="valE" class="abs">%%E_VAL%%</div>
@@ -268,7 +276,7 @@ function render(t){
  sk.style.height=hS+'px'; sk.style.left=(cxS-wS/2)+'px'; sk.style.top=topS+'px'; sk.style.transform=`translateX(${ox}px)`; sk.style.opacity=vis;
  const dC=L(860,560,m), cyC=L(1312,590,m), ci=$('ci');
  ci.style.width=dC+'px'; ci.style.height=dC+'px'; ci.style.left=(540-dC/2)+'px'; ci.style.top=(cyC-dC/2)+'px'; ci.style.transform=`translateX(${ox}px)`; ci.style.opacity=vis;
- const st=$('st'), sS=L(1,0.62,m)*(1+0.13*bump(t,0.25,0.5)+0.06*bump(t,b+1.0,0.4)), sx=L(815,818,m), sy=L(820,372,m), rot=-8+2.4*Math.sin(t*3.6);
+ const st=$('st'), sS=L(1,0.62,m)*(1+0.13*bump(t,0.25,0.5)+0.06*bump(t,b+1.0,0.4)), sx=L(792,818,m), sy=L(820,372,m), rot=-8+2.4*Math.sin(t*3.6);
  st.style.transform=`translate(${sx-160+ox}px,${sy-160}px) rotate(${rot}deg) scale(${sS})`; st.style.opacity=vis;
  // ---- A gancio: tutto visibile dal primo fotogramma (e' la copertina): problema, nome del prodotto, sacco e bollino
  const ao=1-E((t-(b-0.3))/0.35), ht=$('ht'), hp=$('hp');
@@ -331,6 +339,7 @@ def build_html(sp):
         "ACC": a, "DARK": d, "BG1": b1, "BG2": b2, "HL": hl, "PR": ARANCIO, "S4": VERDE,
         "FOTO": foto.as_uri(), "LOGO": LOGO.as_uri(),
         "BOL_A": esc(g["bollino"][0]), "BOL_B": "−" + esc(euro(pr["prima"] - pr["ora"])), "BOL_C": esc(g["bollino"][1]),
+        "BOL_D": esc(g.get("nastro", "")), "P_IVA": esc(pr.get("iva", "")), "E_PX": "156" if pr.get("iva") else "176",
         "G_TITOLO": g["titolo"], "G_PILL": esc(g["pill"]),
         "S_NOME": esc(s["nome"]), "S_SUB": esc(s["sub"]),
         "P_ETI": esc(pr["etichetta"]), "P_PRIMA": esc(euro(pr["prima"])), "P_PRIMA_N": f"{pr['prima']:g}", "P_ORA": esc(euro(pr["ora"])),
