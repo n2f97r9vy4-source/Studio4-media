@@ -1,0 +1,104 @@
+{
+ "id": "turbo_root",
+ "prodotto": "turbo",
+ "colore": "oliva",
+ "foto": "kit/assets/foto/turbo20.png",
+ "ok_prezzo": "Richiesta scritta in chat del 4/12/2026: video TikTok per la promozione del Turbo Root da 194 € a 164 €, confezione da 20 kg",
+ "note_interne": [
+  "Titoli e dosi letti sull'etichetta del sacco (foto_originali/turbo-root-wg_2026-12-04.jpg) e uguali a kit/prodotti.json.",
+  "Fosforo nel terreno: si muove per diffusione, circa 1/8 di pollice (3 mm) l'anno; terreni freddi e bagnati limitano radici e assorbimento del fosforo (Penn State Extension, 'Managing Phosphorus for Crop Production'). Fonte interna, mai nei post.",
+  "Conti: 164/20 = 8,20 euro al kg (prima 9,70); orticole al suolo 15-20 kg/ha = 1,5-2 kg ogni 1.000 m2, cioe' 12,30-16,40 euro al prezzo in offerta; 20 kg = 1 ettaro a 20 kg/ha.",
+  "Non scritti perche' non comunicati: scadenza dell'offerta e IVA (inclusa o esclusa). Se arrivano, vanno in prezzo.nota e chiusura.validita."
+ ],
+ "tempi": {
+  "b": 2.3,
+  "c": 6.6,
+  "d": 11.4,
+  "e": 16.0,
+  "fine": 19.4
+ },
+ "prezzo": {
+  "prima": 194,
+  "ora": 164,
+  "confezione": "sacco da 20 kg",
+  "etichetta": "In offerta · sacco da 20 kg",
+  "risparmio": "Risparmi 30 €",
+  "al_kg": "8,20 € al kg invece di 9,70 €",
+  "nota": ""
+ },
+ "capitoli": [
+  "Radici e trapianto",
+  "La soluzione · in offerta",
+  "Come lavora",
+  "Quando e quanto"
+ ],
+ "gancio": {
+  "titolo": "Radici ferme<br><em>dopo il<br>trapianto?</em>",
+  "pill": "Turbo Root WG in offerta 👇",
+  "bollino": [
+   "OFFERTA",
+   "sacco da 20 kg"
+  ]
+ },
+ "soluzione": {
+  "nome": "Turbo Root WG",
+  "sub": "Concime organo-minerale NPK 3-16-18"
+ },
+ "fissa": "In offerta: 164 € · sacco da 20 kg",
+ "lavora": {
+  "label": "Lo sapevi?",
+  "grande": "Nel terreno il fosforo si sposta di pochi millimetri l'anno.",
+  "sotto": "È la radice che deve raggiungerlo: per questo va dato prima del trapianto.",
+  "voci": [
+   [
+    "P",
+    "Fosforo (P<sub>2</sub>O<sub>5</sub>) 16%",
+    "Tutto solubile in acqua"
+   ],
+   [
+    "K",
+    "Potassio (K<sub>2</sub>O) 18%",
+    "Con poco azoto: 3%, tutto organico"
+   ],
+   [
+    "🌱",
+    "Estratti umici 29%",
+    "Con ferro, manganese, zinco e molibdeno"
+   ]
+  ],
+  "pill": "Titoli letti sull'etichetta del sacco",
+  "righello": {
+   "mm": 3,
+   "testo": "circa <b>3 mm</b> in un anno"
+  }
+ },
+ "dose": {
+  "label": "Dose da etichetta · orticole",
+  "grande": "15–20 kg/ha",
+  "sotto": "Al suolo, una sola volta, prima del trapianto",
+  "chip": [
+   "💧",
+   "In fertirrigazione: <b>2–4 kg/ha</b>, da 2 a 5 volte"
+  ],
+  "conto": {
+   "label": "Il conto già fatto",
+   "riga1": "1 sacco = 1 ettaro",
+   "sotto1": "alla dose piena, al suolo",
+   "riga2": "Su 1.000 m² di serra",
+   "riga3": "1,5–2 kg di prodotto",
+   "riga4": "circa 12–16 € in offerta"
+  }
+ },
+ "chiusura": {
+  "nome": "Turbo Root WG",
+  "sub": "sacco da 20 kg",
+  "invece": "invece di",
+  "cta1": "💬 Scrivi TURBO su WhatsApp",
+  "cta2": "393 666 4394",
+  "banco": "oppure passa al banco di <em>Studio 4, a Vittoria.</em>",
+  "spedizione": "Spediamo in tutta Italia.",
+  "validita": "",
+  "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino."
+ },
+ "didascalia": "Turbo Root WG in offerta: 164 € il sacco da 20 kg, invece di 194 €. Risparmi 30 € a sacco. 🌱\n\nRadici ferme dopo il trapianto? Il lavoro si fa prima, nel terreno. Turbo Root WG è un concime organo-minerale NPK 3-16-18 con estratti umici al 29%: fosforo (P₂O₅) 16% tutto solubile in acqua, potassio (K₂O) 18%, poco azoto (3%, tutto organico), più ferro, manganese e zinco chelati e molibdeno.\n\n💧 Dose da etichetta (orticole)\n• Al suolo: 15–20 kg/ha, una sola volta prima del trapianto\n• In fertirrigazione: 2–4 kg/ha, da 2 a 5 volte, prima e durante il ciclo\nIl conto già fatto: un sacco copre 1 ettaro alla dose piena. Su 1.000 m² di serra servono 1,5–2 kg, circa 12–16 € con il sacco in offerta.\nNon mescolarlo con nitrato di calcio, rame, zolfo, oli minerali o prodotti acidi.\n\n💡 Lo sapevi? Nel terreno il fosforo si sposta di pochi millimetri l'anno: è la radice che deve raggiungerlo. E col terreno freddo la radice ne assorbe meno, anche dove il fosforo c'è. Per questo si dà al terreno prima del trapianto, in forma solubile: così la radice nuova lo trova vicino.\n\n📌 Salva il video: dose e conto restano a portata di mano.\n\nQuando trapianti? Scrivilo nei commenti e ti diciamo quando darlo.\n\nChiedi al banco: Studio 4, Vittoria. Scrivi TURBO su WhatsApp al 393 666 4394. Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nDosi da etichetta. Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #turboroot #radici #trapianto #vittoria"
+}
