@@ -20,7 +20,9 @@ gancio.titolo_px (112 se manca) e' la grandezza del titolo.
 Campi che dipendono da cosa dice Valerio (lasciarli vuoti se non l'ha detto, mai inventarli): prezzo.iva ("+ IVA 4%" accanto al prezzo grande),
 prezzo.iva_perc (aliquota, es. 4) e prezzo.ivato_testo (es. "IVA inclusa": solo se c'e', sotto "+ IVA 4%" compare il totale IVA inclusa,
 che lo script calcola da solo da prezzo.ora; Valerio il 4/12/2026 ha preferito non mostrarlo e scrivere "Pagamento alla consegna"),
-prezzo.nota (riga piccola nel riquadro del prezzo, es. "prezzi + IVA 4%"), gancio.nastro (scadenza sotto il bollino), chiusura.validita.
+prezzo.nota (riga piccola nel riquadro del prezzo, es. "prezzi + IVA 4%"), gancio.nastro (scadenza sotto il bollino), chiusura.validita,
+prezzo.condizione e chiusura.condizione (a chi e' riservato il prezzo, es. "Prezzo riservato al pagamento contestuale all'acquisto":
+una riga intera in fondo al riquadro del prezzo e una sotto la validita' nell'ultima schermata).
 
 REGOLA: prezzi e promozioni si pubblicano solo con l'ok scritto di Valerio. La specifica deve avere il campo "ok_prezzo"
 con la richiesta scritta (data e parole); senza, lo script si ferma. Gli altri controlli sono quelli del kit
@@ -191,6 +193,13 @@ em{font-style:normal;color:var(--acc)}
 #save{position:absolute;right:40px;top:86px;background:var(--pr);color:#fff;font-size:34px;font-weight:700;padding:15px 30px;border-radius:44px;white-space:nowrap}
 #perkg{position:absolute;left:50px;top:364px;font-size:30px;font-weight:500;color:var(--hl);white-space:nowrap}
 #nota{position:absolute;right:44px;top:366px;font-size:27px;font-weight:700;color:#fff;white-space:nowrap}
+#cond{position:absolute;left:50px;top:384px;font-size:26px;font-weight:700;color:#fff;white-space:nowrap}
+#px.due .l{top:30px}
+#px.due #old{top:74px}
+#px.due #save{top:78px}
+#px.due #new{top:146px}
+#px.due #perkg{top:338px}
+#px.due #nota{top:340px}
 /* etichetta fissa dell'offerta (scene C e D) */
 #fissa{left:60px;top:236px;background:var(--pr);color:#fff;font-size:28px;font-weight:700;padding:12px 26px;border-radius:40px;white-space:nowrap}
 /* C come lavora */
@@ -252,6 +261,7 @@ em{font-style:normal;color:var(--acc)}
 #bancoE{left:60px;top:1166px;width:880px;font-size:38px;font-weight:700;line-height:1.22;letter-spacing:-.5px}
 #spedE{left:60px;top:1228px;width:880px;font-size:34px;font-weight:700;color:var(--muto);white-space:nowrap}
 #valE{left:60px;top:1290px;width:880px;font-size:28px;font-weight:700;color:var(--pr);white-space:nowrap}
+#condE{left:60px;top:1338px;width:880px;font-size:28px;font-weight:700;color:var(--pr);white-space:nowrap}
 #legE{left:60px;top:1398px;width:880px;font-size:24px;line-height:1.35;color:var(--muto);border-top:2px solid rgba(45,58,11,.18);padding-top:20px}
 </style></head><body>
 <div class="bgc" id="g0" style="left:-260px;top:1050px;width:760px;height:760px"></div>
@@ -267,10 +277,10 @@ em{font-style:normal;color:var(--acc)}
 
 <div id="sB" class="scene">
  <div id="nameB" class="abs">%%S_NOME%%</div><div id="subB" class="abs">%%S_SUB%%</div>
- <div id="px" class="abs"><div class="l">%%P_ETI%%</div>
+ <div id="px" class="abs%%P_DUE%%"><div class="l">%%P_ETI%%</div>
   <div id="old">%%P_PRIMA%%<i id="strike"></i></div>
   <div id="new"><span id="newn">%%P_PRIMA_N%%</span> €<span class="iva" style="color:var(--hl)">%%P_IVA%%</span></div>
-  <div id="save">%%P_RISP%%</div><div id="perkg">%%P_KG%%</div><div id="nota">%%P_NOTA%%</div>
+  <div id="save">%%P_RISP%%</div><div id="perkg">%%P_KG%%</div><div id="nota">%%P_NOTA%%</div><div id="cond">%%P_COND%%</div>
  </div>
 </div>
 
@@ -300,7 +310,7 @@ em{font-style:normal;color:var(--acc)}
  <div id="priceE" class="abs">%%P_ORA%%<span class="iva">%%P_IVA%%</span></div>
  <div id="insE" class="abs">%%E_INVECE%% <s>%%P_PRIMA%%</s></div>
  <div id="cta" class="abs"><div class="a">%%E_CTA1%%</div><div class="b">%%E_CTA2%%</div></div>
- <div id="bancoE" class="abs">%%E_BANCO%%</div><div id="spedE" class="abs">%%E_SPED%%</div><div id="valE" class="abs">%%E_VAL%%</div>
+ <div id="bancoE" class="abs">%%E_BANCO%%</div><div id="spedE" class="abs">%%E_SPED%%</div><div id="valE" class="abs">%%E_VAL%%</div><div id="condE" class="abs">%%E_COND%%</div>
  <div id="legE" class="abs">%%E_LEG%%</div>
 </div>
 
@@ -322,7 +332,7 @@ function adatta(){
  const pk=$('perkg'),no=$('nota'); pk.style.fontSize='30px'; no.style.fontSize='27px';
  const w1=pk.offsetWidth,w2=no.offsetWidth,disp=880-50-44-40;      // riga in fondo al riquadro del prezzo: prezzo al kg a sinistra, nota a destra
  if(w1+w2>disp){const k=disp/(w1+w2); pk.style.fontSize=(30*k)+'px'; no.style.fontSize=(27*k)+'px';}
- stringi($('spedE'),34,880); stringi($('valE'),28,880);
+ stringi($('spedE'),34,880); stringi($('valE'),28,880); stringi($('condE'),28,880); stringi($('cond'),26,880-50-44);
 }
 function render(t){
  adatta();
@@ -362,7 +372,7 @@ function render(t){
  $('old').style.opacity=E((t-(k0-0.15))/0.3); $('strike').style.width=(E((t-(k0+0.05))/0.4)*112)+'%';
  pop($('save'),t,k1+0.05,0.45);
  for(const el of document.querySelectorAll('#new .iva .p,#new .iva .q')) el.style.opacity=E((t-(k1+0.3))/0.35);   // il totale IVA inclusa arriva a conto finito
- ap($('perkg'),t,k1+0.5,0.4,16); ap($('nota'),t,k1+0.5,0.4,16);
+ ap($('perkg'),t,k1+0.5,0.4,16); ap($('nota'),t,k1+0.5,0.4,16); ap($('cond'),t,k1+0.62,0.4,16);
  // ---- etichetta fissa dell'offerta nelle scene C e D
  const fi=$('fissa'); fi.style.opacity=E((t-(c+0.35))/0.4)*(1-cl((t-(e-0.25))/0.25)); fi.style.transform=`translateY(${(1-E((t-(c+0.35))/0.4))*-14}px)`;
  // ---- C come lavora
@@ -387,7 +397,7 @@ function render(t){
  ap($('insE'),t,e+0.85,0.4,18);
  const ct=$('cta'), cu=cl((t-(e+1.1))/0.5); ct.style.opacity=cl((t-(e+1.1))/0.12);
  ct.style.transform=`scale(${(t<e+1.1?0:back(cu))*(1+0.035*bump((t-(e+1.9))%1.1,0,0.5)*(t>e+1.9?1:0))})`;
- ap($('bancoE'),t,e+1.4); ap($('spedE'),t,e+1.55); ap($('valE'),t,e+1.6); ap($('legE'),t,e+1.6,0.4,0);
+ ap($('bancoE'),t,e+1.4); ap($('spedE'),t,e+1.55); ap($('valE'),t,e+1.6); ap($('condE'),t,e+1.65); ap($('legE'),t,e+1.6,0.4,0);
 }
 render(0);
 </script></body></html>"""
@@ -421,6 +431,7 @@ def build_html(sp):
         "S_NOME": esc(s["nome"]), "S_SUB": esc(s["sub"]),
         "P_ETI": esc(pr["etichetta"]), "P_PRIMA": esc(euro(pr["prima"])), "P_PRIMA_N": f"{pr['prima']:g}", "P_ORA": esc(euro(pr["ora"])),
         "P_RISP": esc(pr["risparmio"]), "P_KG": esc(pr.get("al_kg", "")), "P_NOTA": esc(pr.get("nota", "")),
+        "P_COND": esc(pr.get("condizione", "")), "P_DUE": " due" if pr.get("condizione") else "", "E_COND": esc(ch.get("condizione", "")),
         "FISSA": esc(sp["fissa"]),
         "L_LABEL": esc(la["label"]), "L_GRANDE": esc(la["grande"]), "L_SOTTO": esc(la["sotto"]), "L_CARDS": cards, "L_PILL": esc(la["pill"]),
         "L_TACCHE": "".join(f'<i class="tk{" g" if i % 5 == 0 else ""}" style="left:{i * 76}px"></i>' for i in range(11)),
