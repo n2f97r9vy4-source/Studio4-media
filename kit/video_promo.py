@@ -14,6 +14,9 @@ Cinque scene, nell'ordine deciso da Valerio (problema, prodotto subito, poi la s
 Stile: sfondo chiaro sfumato del kit (colore del prodotto da kit/s4kit.py), logo del kit, Poppins, arancio Studio 4 per l'offerta.
 Le animazioni dipendono solo dal tempo (JS render(t)); i fotogrammi li fa kit/render_frames.js con il Playwright di Node.
 
+Gancio: gancio.titolo ha tre righe corte con <br> ed <em>; una riga piu' lunga e piu' piccola si scrive dentro <small>...</small>;
+gancio.titolo_px (112 se manca) e' la grandezza del titolo.
+
 Campi che dipendono da cosa dice Valerio (lasciarli vuoti se non l'ha detto, mai inventarli): prezzo.iva ("+ IVA 4%" accanto al prezzo grande),
 prezzo.iva_perc (aliquota, es. 4) e prezzo.ivato_testo (es. "IVA inclusa": solo se c'e', sotto "+ IVA 4%" compare il totale IVA inclusa,
 che lo script calcola da solo da prezzo.ora; Valerio il 4/12/2026 ha preferito non mostrarlo e scrivere "Pagamento alla consegna"),
@@ -173,7 +176,8 @@ em{font-style:normal;color:var(--acc)}
 #priceE .iva .p{color:var(--dark)}
 #priceE .iva .q{color:var(--muto)}
 /* A gancio */
-#ht{left:60px;top:292px;width:960px;font-size:112px;font-weight:700;line-height:1.04;letter-spacing:-3px}
+#ht{left:60px;top:292px;width:960px;font-size:%%G_PX%%px;font-weight:700;line-height:1.04;letter-spacing:-3px}
+#ht small{display:block;font-size:.62em;line-height:1.1;letter-spacing:-1.5px;margin-top:.26em}
 #hp{left:60px;top:668px;background:var(--dark);color:#fff;font-weight:700;font-size:34px;padding:20px 38px;border-radius:44px;white-space:nowrap;transform-origin:left center}
 /* B prodotto e prezzo */
 #nameB{left:0;width:1080px;top:903px;text-align:center;font-size:88px;font-weight:700;letter-spacing:-2px}
@@ -413,7 +417,7 @@ def build_html(sp):
         "BOL_A": esc(g["bollino"][0]), "BOL_B": "−" + esc(euro(pr["prima"] - pr["ora"])), "BOL_C": esc(g["bollino"][1]),
         "BOL_D": esc(g.get("nastro", "")), "P_IVA": iva, "E_PX": "150" if lunga else "156" if pr.get("iva") else "176",
         "B_PX": "200" if lunga else "212",
-        "G_TITOLO": g["titolo"], "G_PILL": esc(g["pill"]),
+        "G_TITOLO": g["titolo"], "G_PX": f'{g.get("titolo_px", 112):g}', "G_PILL": esc(g["pill"]),
         "S_NOME": esc(s["nome"]), "S_SUB": esc(s["sub"]),
         "P_ETI": esc(pr["etichetta"]), "P_PRIMA": esc(euro(pr["prima"])), "P_PRIMA_N": f"{pr['prima']:g}", "P_ORA": esc(euro(pr["ora"])),
         "P_RISP": esc(pr["risparmio"]), "P_KG": esc(pr.get("al_kg", "")), "P_NOTA": esc(pr.get("nota", "")),
