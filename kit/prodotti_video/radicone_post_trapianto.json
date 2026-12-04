@@ -1,0 +1,75 @@
+{
+ "colore": "marrone",
+ "argomento": "Post trapianto",
+ "foto": "radicone_tanica",
+ "prodotti": [
+  "radicone"
+ ],
+ "larghezza_foto": 440,
+ "copertina": {
+  "tag": "Post trapianto · Pomodoro · Serra",
+  "titolo": "Crisi da<br>trapianto?<br><em>Parti dalle<br>radici.</em>",
+  "sotto": "Radic One: primo intervento <span>7&nbsp;giorni dopo il trapianto.</span>",
+  "box": "Quando darlo, quanto e come agisce sulle radici. Scorri."
+ },
+ "slide": [
+  {
+   "tipo": "dose",
+   "titolo": "Radic One sul pomodoro:<br><em>la dose giusta.</em>",
+   "foto": "radicone_tanica",
+   "etichetta": "Pomodoro · da etichetta",
+   "valore": "5–10 L/ha",
+   "nota": "Pari a 0,5&#8288;–&#8288;1&nbsp;L ogni 1.000&nbsp;m². Una tanica da 5&nbsp;L corrisponde a 5.000&#8288;–&#8288;10.000&nbsp;m²",
+   "punti": [
+    "Primo intervento: 7 giorni dopo il trapianto",
+    "Sul pomodoro: 2 interventi",
+    "Intervallo tra i due non indicato: concordalo col tecnico",
+    "Serra e modalità di applicazione non indicate in etichetta"
+   ],
+   "fonte": "Dosi da etichetta (come nel Prontuario del banco); litri per 1.000 m² e m² per tanica calcolati dalla dose."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Come agisce",
+   "titolo": "Cosa fa<br><em>sulle radici.</em>",
+   "voci": [
+    [
+     "🌱",
+     "Ormoni per le radici",
+     "Equilibrio tra auxine e citochinine. Le auxine guidano la formazione di radici nuove; l'etichetta dichiara fino a 2,5 volte la massa radicale."
+    ],
+    [
+     "🩹",
+     "Crisi da trapianto",
+     "Col trapianto parte delle radici si rovina e la pianta assorbe meno. L'etichetta indica un apparato radicale sano come via per superare la crisi."
+    ],
+    [
+     "🔬",
+     "Zinco chelato",
+     "Zinco 0,2% chelato con EDTA. Serve a enzimi, proteine e all'ormone che regola l'allungamento degli internodi."
+    ],
+    [
+     "🌊",
+     "Lievito, alghe e amminoacidi",
+     "Estratto fluido di lievito con alghe brune e amminoacidi vegetali. Consentito in agricoltura biologica."
+    ]
+   ],
+   "fonte": "Dall'etichetta; danno alle radici al trapianto e ruolo delle auxine da nozioni di agronomia e fisiologia vegetale."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "Perché lo zinco<br>è chelato?",
+   "grande": "Chelato EDTA stabile da pH 4 a 9.",
+   "piccolo": "Dall'etichetta. In serra acqua e terreno sono spesso neutri o alcalini (nozione di chimica agraria): il chelato aiuta a tenere lo zinco disponibile. Nel prodotto è lo 0,2%: un apporto da microelemento, non da concime.",
+   "punti": [
+    "Zinco: 0,2% solubile in acqua e 0,2% chelato con EDTA",
+    "Azoto organico 1% e carbonio organico 10%: accompagna la concimazione, non la sostituisce",
+    "Alghe brune e lievito: consentito in agricoltura biologica"
+   ],
+   "chiusa": "Segna la data del trapianto: da lì contano i 7 giorni.",
+   "fonte": "Composizione e indicazioni da etichetta."
+  }
+ ],
+ "didascalia": "Crisi da trapianto? Parti dalle radici. 🌱🍅\n\nCol trapianto parte delle radici si rovina e la pianta assorbe meno acqua e nutrienti (nozioni di agronomia). Radic One è un concime organico azotato: estratto fluido di lievito con alghe brune, amminoacidi vegetali e zinco chelato. L'etichetta dichiara un equilibrio tra auxine e citochinine che favorisce lo sviluppo delle radici (fino a 2,5 volte la massa radicale) e aiuta a superare gelo, carenza idrica e crisi da post trapianto. Le auxine sono gli ormoni che guidano la formazione di radici nuove (fisiologia vegetale).\n\nLo zinco, 0,2% chelato con EDTA, è stabile da pH 4 a 9: in serra acqua e terreno sono spesso neutri o alcalini e il chelato aiuta a tenerlo disponibile (nozioni di chimica agraria). Serve a enzimi, proteine e all'ormone che regola l'allungamento degli internodi.\n\n💧 Dose (da etichetta, pomodoro)\n• 5–10 L/ha, pari a 0,5–1 L ogni 1.000 m² (calcolo dalla dose)\n• Primo intervento 7 giorni dopo il trapianto; 2 interventi in tutto\n• Intervallo tra i due interventi, serra o pieno campo e modalità di applicazione non sono indicati in etichetta: concordali col tecnico\n\nAzoto organico 1% e carbonio organico 10%: accompagna la concimazione, non la sostituisce. Consentito in agricoltura biologica.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #pomodoro #serra #trapianto #radici",
+ "id": "radicone_post_trapianto"
+}

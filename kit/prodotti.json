@@ -628,5 +628,26 @@
       "etichetta: favorisce sviluppo e funzionalità dell'apparato radicale, crescita vegetativa equilibrata, migliora pezzatura e uniformità dei frutti"
     ],
     "foto": "nova"
+  },
+  "radicone": {
+    "nome": "Radic One",
+    "tipo": "concime organico azotato: estratto fluido di lievito con alghe brune, amminoacidi vegetali e zinco chelato EDTA (consentito in agricoltura biologica)",
+    "reg": null,
+    "fonte": "etichetta (foto 1/12/2026 e 4/12/2026), come nel Prontuario del banco",
+    "dosi": [
+      "5–10 l/ha"
+    ],
+    "fatti": [
+      "pomodoro: a 7 gg dal trapianto o 15 gg dopo la semina (2 interventi), 5–10 l/ha; stessa indicazione per melanzana, peperone, melone e anguria, cetriolo e zucchino",
+      "la tabella non distingue serra e pieno campo, non indica la modalità di applicazione né l'intervallo tra i 2 interventi sul pomodoro",
+      "confezione 5 l (a 5–10 l/ha: 0,5–1 l per 1000 m², calcolato; una tanica da 5 l = 5000–10000 m²)",
+      "carbonio (C) organico di origine biologica 10%; azoto (N) organico 1%; pH 5,5; sostanza organica con peso molecolare nominale <50 kDa 30%",
+      "zinco (Zn) solubile in acqua 0,2%; zinco (Zn) chelato con EDTA 0,2%; stabilità della frazione chelata a pH 4–9",
+      "etichetta: equilibrio tra auxine e citochinine e amminoacidi di origine vegetale; sviluppo della massa radicale fino a 2,5 volte",
+      "etichetta: una pianta con apparato radicale sano supera meglio gelo, acqua e crisi da post trapianto; migliora assimilazione dei nutrienti, stato sanitario, attività fisiologica",
+      "etichetta: lo zinco serve per enzimi e proteine e per l'ormone indispensabile allo sviluppo degli internodi",
+      "estratto fluido di lievito contenente alghe brune (acqua o soluzione acida e/o alcalina) con chelato di zinco (EDTA); consentito in agricoltura biologica"
+    ],
+    "foto": "radicone_tanica"
   }
 }
