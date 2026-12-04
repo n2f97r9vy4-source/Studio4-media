@@ -353,7 +353,8 @@ function render(t){
  ap($('px'),t,b+0.6,0.5,46);
  const k0=b+1.35, k1=b+2.15;                    // il prezzo scende da PRIMA a ORA
  const ku=IO((t-k0)/(k1-k0)); $('newn').textContent=Math.round(L(PRIMA,ORA,ku));
- $('new').style.transform=`scale(${1+0.09*bump(t,k1-0.05,0.38)})`;
+ const larg=$('new').offsetWidth, amp=Math.max(0.02,Math.min(0.09,(880-44-16-larg)/larg));   // il colpo non deve far uscire "+ IVA 4%" dal riquadro
+ $('new').style.transform=`scale(${1+amp*bump(t,k1-0.05,0.38)})`;
  $('old').style.opacity=E((t-(k0-0.15))/0.3); $('strike').style.width=(E((t-(k0+0.05))/0.4)*112)+'%';
  pop($('save'),t,k1+0.05,0.45);
  for(const el of document.querySelectorAll('#new .iva .p,#new .iva .q')) el.style.opacity=E((t-(k1+0.3))/0.35);   // il totale IVA inclusa arriva a conto finito
