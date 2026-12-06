@@ -8,7 +8,10 @@ Esce: reel_tiktok/<id>_promo_tiktok.mp4 (muto: la musica la mette Valerio dall'a
 Cinque scene, nell'ordine deciso da Valerio (problema, prodotto subito, poi la soluzione):
   A gancio      problema in 3-5 parole gia' nel primo fotogramma + sacco vero + bollino con il risparmio in euro
   B prodotto    nome, confezione e prezzo che scende (prezzo di prima barrato, prezzo in offerta, risparmio, prezzo al kg)
-  C come lavora un "Lo sapevi?" tecnico e tre titoli d'etichetta
+  C come lavora riquadro scuro che spiega come lavora il prodotto + tre titoli d'etichetta. Il riquadro ha due forme:
+                lavora.passi (da 2 a 4 coppie [titolo, riga]) con lavora.titolo = spiegazione in righe numerate
+                (dal 6/12/2026: Valerio ha fatto togliere il righello, "banner grande e poco utile");
+                senza passi = il vecchio "Lo sapevi?" (label, grande, sotto) con il righello (lavora.righello)
   D dose        dose da etichetta e "conto gia' fatto" (quanto copre un sacco, quanto costa su 1.000 m2)
   E chiusura    prezzo ripetuto nell'ultimo fotogramma, contatto WhatsApp, banco, frase obbligatoria
 Stile: sfondo chiaro sfumato del kit (colore del prodotto da kit/s4kit.py), logo del kit, Poppins, arancio Studio 4 per l'offerta.
@@ -97,6 +100,12 @@ def controlla(sp):
         for d in s4kit.RE_DOSE.findall(s4kit.testo_piatto(testi)):
             if s4kit._norm_dose(d) not in ammesse:
                 err.append(f"dose '{d.strip()}' non registrata in kit/prodotti.json per '{sp['prodotto']}'")
+    passi = sp.get("lavora", {}).get("passi")
+    if passi is not None:
+        if not 2 <= len(passi) <= 4 or any(len(x) != 2 or not all(str(y).strip() for y in x) for x in passi):
+            err.append("lavora.passi: da 2 a 4 coppie [titolo, riga], tutte scritte")
+        if not str(sp["lavora"].get("titolo", "")).strip():
+            err.append("lavora.titolo: con i passi serve il titolo del riquadro")
     pr = sp["prezzo"]
     if not pr["prima"] > pr["ora"] > 0:
         err.append("prezzo: 'prima' deve essere maggiore di 'ora'")
@@ -207,6 +216,15 @@ em{font-style:normal;color:var(--acc)}
 #ls .l,#dz .l{font-size:22px;font-weight:700;letter-spacing:3.5px;color:var(--hl);text-transform:uppercase}
 #ls .big{font-size:58px;font-weight:700;line-height:1.12;letter-spacing:-1.2px;margin-top:14px}
 #ls .s{font-size:31px;font-weight:500;color:#eef4da;margin-top:20px;line-height:1.3}
+#ls.pp{padding:38px 46px 44px}
+#ls .tit{font-size:46px;font-weight:700;line-height:1.1;letter-spacing:-1px;white-space:nowrap}
+#ls em{color:var(--hl)}
+.pr{display:flex;gap:26px;align-items:center;margin-top:28px}
+.pr .n{flex:none;width:66px;height:66px;border-radius:50%;background:var(--hl);color:var(--dark);font-size:35px;font-weight:700;display:flex;
+ align-items:center;justify-content:center}
+.pr .x{flex:1;min-width:0}
+.pr .t{font-size:43px;font-weight:700;line-height:1.12;letter-spacing:-.8px;white-space:nowrap}
+.pr .d{font-size:28px;font-weight:500;color:#eef4da;margin-top:5px;line-height:1.22;white-space:nowrap}
 #rul{position:relative;height:118px;margin-top:32px;width:820px}
 #rbar{position:absolute;left:0;top:46px;width:760px;height:12px;border-radius:6px;background:rgba(255,255,255,.22)}
 #rfill{position:absolute;left:0;top:46px;height:12px;border-radius:6px;background:var(--pr);width:0}
@@ -287,9 +305,7 @@ em{font-style:normal;color:var(--acc)}
 <div id="fissa" class="abs">%%FISSA%%</div>
 
 <div id="sC" class="scene">
- <div id="ls" class="abs"><div class="l">%%L_LABEL%%</div><div class="big">%%L_GRANDE%%</div>
-  <div id="rul"><div id="rbar"></div><div id="rfill"></div>%%L_TACCHE%%<div class="rl" style="left:-7px">0</div><div class="rl" style="left:350px">5 mm</div><div class="rl" style="left:733px">1 cm</div><div id="rdot">P</div><div id="rmm">%%L_RIGHELLO%%</div></div>
-  <div class="s">%%L_SOTTO%%</div></div>
+ %%L_BOX%%
  %%L_CARDS%%
  <div id="pillC" class="abs">%%L_PILL%%</div>
 </div>
@@ -317,7 +333,7 @@ em{font-style:normal;color:var(--acc)}
 %%TAGS%%
 <img id="logo" class="abs" src="%%LOGO%%">
 <script>
-const T=%%TEMPI%%, PRIMA=%%N_PRIMA%%, ORA=%%N_ORA%%, NCARD=%%NCARD%%, MM=%%L_MM%%;
+const T=%%TEMPI%%, PRIMA=%%N_PRIMA%%, ORA=%%N_ORA%%, NCARD=%%NCARD%%, MM=%%L_MM%%, NP=%%NPASSI%%;
 const E=x=>x<0?0:x>1?1:1-Math.pow(1-x,3), L=(a,b,u)=>a+(b-a)*u, cl=x=>Math.max(0,Math.min(1,x));
 const IO=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
 const back=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
@@ -328,7 +344,12 @@ function pop(el,t,t0,dur=0.5){const u=cl((t-t0)/dur);el.style.opacity=cl((t-t0)/
 const sk=$('sk'), RAP=()=>sk.naturalWidth/sk.naturalHeight;
 // testi lunghi: si stringono quanto basta per stare su una riga sola (misurati a ogni fotogramma, a caratteri caricati)
 function stringi(el,base,maxw){el.style.fontSize=base+'px';const w=el.scrollWidth;if(w>maxw)el.style.fontSize=(base*maxw/w)+'px';}
+// righe sorelle (titoli o righe piccole dei passi): se una non sta, si stringono tutte uguali
+function uguali(sel,base){const els=[...document.querySelectorAll(sel)];let k=1;
+ for(const el of els){el.style.fontSize=base+'px';const w=el.scrollWidth,m=el.clientWidth;if(w>m)k=Math.min(k,m/w);}
+ if(k<1)for(const el of els)el.style.fontSize=(base*k*0.995)+'px';}
 function adatta(){
+ uguali('#ls .tit',46); uguali('.pr .t',43); uguali('.pr .d',28);
  const pk=$('perkg'),no=$('nota'); pk.style.fontSize='30px'; no.style.fontSize='27px';
  const w1=pk.offsetWidth,w2=no.offsetWidth,disp=880-50-44-40;      // riga in fondo al riquadro del prezzo: prezzo al kg a sinistra, nota a destra
  if(w1+w2>disp){const k=disp/(w1+w2); pk.style.fontSize=(30*k)+'px'; no.style.fontSize=(27*k)+'px';}
@@ -378,11 +399,14 @@ function render(t){
  // ---- C come lavora
  const sC=$('sC'), ci_=E((t-c)/0.55), co=E((t-(d-0.05))/0.5);
  sC.style.opacity=(t<c||t>d+0.55)?0:1; sC.style.transform=`translateX(${(1-ci_)*1200-co*1250}px)`;
- const ru=IO((t-(c+0.6))/2.4)*MM*76;            // il fosforo sul righello: avanza piano e si ferma dopo pochi millimetri
- $('rdot').style.left=(ru-25)+'px'; $('rfill').style.width=ru+'px'; ap($('rmm'),t,c+2.7,0.4,10);
+ if($('rdot')){const ru=IO((t-(c+0.6))/2.4)*MM*76;   // vecchio righello: il fosforo avanza piano e si ferma dopo pochi millimetri
+  $('rdot').style.left=(ru-25)+'px'; $('rfill').style.width=ru+'px'; ap($('rmm'),t,c+2.7,0.4,10);}
+ for(let i=0;i<NP;i++){const el=$('p'+i), t0=c+0.7+i*0.7;   // righe numerate: una ogni 0,7 s, il numero 'scatta'
+  ap(el,t,t0,0.45,26); el.firstChild.style.transform=`scale(${t<t0+0.08?0:back((t-(t0+0.08))/0.45)})`;}
+ const tc=NP?c+0.7+NP*0.7+0.1:c+1.2, sc=NP?0.3:0.4;   // le schede dei titoli arrivano dopo le righe
  const y0=$('ls').offsetTop+$('ls').offsetHeight+26;
- for(let i=0;i<NCARD;i++){const el=$('c'+i); el.style.top=(y0+i*168)+'px'; ap(el,t,c+1.2+i*0.4);}
- const pc=$('pillC'); pc.style.top=(y0+NCARD*168+10)+'px'; ap(pc,t,c+1.2+NCARD*0.4+0.1);
+ for(let i=0;i<NCARD;i++){const el=$('c'+i); el.style.top=(y0+i*168)+'px'; ap(el,t,tc+i*sc);}
+ const pc=$('pillC'); pc.style.top=(y0+NCARD*168+10)+'px'; ap(pc,t,tc+NCARD*sc+0.1);
  // ---- D dose e conto
  const sD=$('sD'), di=E((t-d)/0.55), dox=E((t-(e-0.3))/0.35);
  sD.style.opacity=(t<d||t>e+0.1)?0:(1-dox); sD.style.transform=`translate(${(1-di)*1200}px,${dox*50}px)`;
@@ -401,6 +425,20 @@ function render(t){
 }
 render(0);
 </script></body></html>"""
+
+
+def box_lavora(la):
+    """Riquadro scuro della scena C. Con 'passi': titolo e righe numerate [titolo, riga]. Senza: il "Lo sapevi?" con il righello."""
+    if la.get("passi"):
+        righe = "".join(
+            f'<div class="pr" id="p{i}"><div class="n">{i + 1}</div><div class="x"><div class="t">{t}</div><div class="d">{d}</div></div></div>'
+            for i, (t, d) in enumerate(la["passi"]))
+        return f'<div id="ls" class="abs pp"><div class="tit">{la["titolo"]}</div>{righe}</div>'
+    tacche = "".join(f'<i class="tk{" g" if i % 5 == 0 else ""}" style="left:{i * 76}px"></i>' for i in range(11))
+    return (f'<div id="ls" class="abs"><div class="l">{esc(la["label"])}</div><div class="big">{esc(la["grande"])}</div>'
+            f'<div id="rul"><div id="rbar"></div><div id="rfill"></div>{tacche}<div class="rl" style="left:-7px">0</div>'
+            f'<div class="rl" style="left:350px">5 mm</div><div class="rl" style="left:733px">1 cm</div><div id="rdot">P</div>'
+            f'<div id="rmm">{la["righello"]["testo"]}</div></div><div class="s">{esc(la["sotto"])}</div></div>')
 
 
 def build_html(sp):
@@ -433,9 +471,8 @@ def build_html(sp):
         "P_RISP": esc(pr["risparmio"]), "P_KG": esc(pr.get("al_kg", "")), "P_NOTA": esc(pr.get("nota", "")),
         "P_COND": esc(pr.get("condizione", "")), "P_DUE": " due" if pr.get("condizione") else "", "E_COND": esc(ch.get("condizione", "")),
         "FISSA": esc(sp["fissa"]),
-        "L_LABEL": esc(la["label"]), "L_GRANDE": esc(la["grande"]), "L_SOTTO": esc(la["sotto"]), "L_CARDS": cards, "L_PILL": esc(la["pill"]),
-        "L_TACCHE": "".join(f'<i class="tk{" g" if i % 5 == 0 else ""}" style="left:{i * 76}px"></i>' for i in range(11)),
-        "L_RIGHELLO": la["righello"]["testo"], "L_MM": f'{la["righello"]["mm"]:g}',
+        "L_BOX": box_lavora(la), "L_CARDS": cards, "L_PILL": esc(la["pill"]),
+        "L_MM": f'{la.get("righello", {}).get("mm", 0):g}', "NPASSI": str(len(la.get("passi", []))),
         "D_LABEL": esc(do["label"]), "D_GRANDE": esc(do["grande"]), "D_SOTTO": esc(do["sotto"]), "D_CHIP_I": esc(do["chip"][0]), "D_CHIP_T": do["chip"][1],
         "C_LABEL": esc(co["label"]), "C_R1": esc(co["riga1"]), "C_S1": esc(co["sotto1"]), "C_R2": esc(co["riga2"]), "C_R3": esc(co["riga3"]),
         "C_R4": esc(co["riga4"]),
