@@ -404,15 +404,18 @@
     "foto": "nop"
   },
   "mkp": {
-    "nome": "MKP 0-52-34",
-    "tipo": "fosfato monopotassico",
-    "reg": null,
-    "fonte": "etichetta",
+    "nome": "Hortipray MKP (fosfato monopotassico)",
+    "tipo": "concime PK idrosolubile 0-52-34",
     "dosi": [],
     "fatti": [
-      "zero azoto"
+      "P2O5 52%, K2O 34%",
+      "pH 4,5 (soluzione 1%), EC 0,7 mS/cm a 1 g/L",
+      "effetto tampone sul pH",
+      "non miscelare con calcio né magnesio concentrato: vasca B"
     ],
-    "foto": "mkp"
+    "foto": "hortipray_mkp",
+    "reg": null,
+    "fonte": "scheda tecnica del produttore (Hortipray MKP) e Prontuario del banco"
   },
   "map": {
     "nome": "MAP 12-61-0",
@@ -649,5 +652,21 @@
       "estratto fluido di lievito contenente alghe brune (acqua o soluzione acida e/o alcalina) con chelato di zinco (EDTA); consentito in agricoltura biologica"
     ],
     "foto": "radicone_tanica"
+  },
+  "pekacid": {
+    "nome": "PeKacid",
+    "tipo": "concime PK idrosolubile acido 0-60-20",
+    "dosi": [
+      "10–15 kg ogni 100 l (soluzione madre)"
+    ],
+    "fatti": [
+      "P2O5 60%, K2O 20%",
+      "pH 2,2 (soluzione 1%), EC 1,3 mS/cm a 1 g/L",
+      "miscibile con calcio e magnesio senza precipitati",
+      "0,24 g/L neutralizzano 1 meq/L di bicarbonati"
+    ],
+    "foto": "pekacid",
+    "reg": null,
+    "fonte": "scheda tecnica del produttore (PeKacid), come nel Prontuario del banco"
   }
 }
