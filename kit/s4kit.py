@@ -170,7 +170,7 @@ def sl_abbinamento(s):
 def sl_confronto(s):
     cols = ""
     for c in s["colonne"]:
-        img = (f'<div style="height:300px;display:flex;justify-content:center;align-items:flex-end">'
+        img = (f'<div style="height:{s.get("altezza_foto", 300)}px;display:flex;justify-content:center;align-items:flex-end">'
                f'<img class="sh" src="{_foto(c["foto"])}" style="max-height:100%;max-width:100%"></div>') if c.get("foto") else ""
         rows = "".join(f'<div style="font-size:26px;font-weight:600;line-height:1.28;padding:10px 0;border-top:2px solid rgba(0,0,0,.08)">{r}</div>' for r in c["righe"])
         cols += (f'<div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:14px">{img}'
@@ -204,7 +204,7 @@ def html_carosello(u):
             if i != 0:
                 raise ValueError("la copertina deve essere la prima slide")
             if s.get("foto"):
-                media = f'<div class="cvmedia"><img class="sh" src="{_foto(s["foto"])}"></div>'
+                media = (f'<div class="cvmedia" style="width:{s.get("larghezza_foto", 420)}px"><img class="sh" src="{_foto(s["foto"])}"></div>')
             elif s.get("emoji"):
                 media = f'<div class="cvmedia" style="width:300px"><span style="font-size:230px;line-height:1">{s["emoji"]}</span></div>'
             else:

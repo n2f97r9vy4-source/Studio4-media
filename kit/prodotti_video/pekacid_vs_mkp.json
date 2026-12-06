@@ -7,12 +7,13 @@
   "pekacid",
   "mkp"
  ],
- "larghezza_foto": 460,
+ "larghezza_foto": 560,
  "copertina": {
   "tag": "Fertirrigazione · Fosforo e potassio",
   "titolo": "PeKacid<br>o MKP?<br><em>Non sono<br>uguali.</em>",
   "sotto": "Stessi elementi, <span>lavoro diverso nell'acqua.</span>",
-  "box": "Quando usare l'uno e quando l'altro, spiegato da agronomo. Scorri."
+  "box": "Quando usare l'uno e quando l'altro, spiegato da agronomo. Scorri.",
+  "larghezza_media": 500
  },
  "slide": [
   {
@@ -41,8 +42,8 @@
      ]
     }
    ],
-   "chiusa": "Fosforo e potassio: 3 a 1 nel PeKacid, circa 1,5 a 1 nell'MKP.",
-   "fonte": "Schede tecniche dei produttori e Prontuario del banco; rapporti calcolati."
+   "fonte": "Schede tecniche dei produttori e Prontuario del banco; rapporti calcolati.",
+   "altezza_foto": 460
   },
   {
    "tipo": "schede",
