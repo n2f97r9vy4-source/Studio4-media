@@ -37,7 +37,7 @@ resto = {"tipo": "carosello", "colore": u["colore"], "argomento": u["argomento"]
                     "box": c.get("box", "x"), "foto": u["foto"], "larghezza_foto": c.get("larghezza_media", 420)}] + u["slide"]}
 html_resto = K.html_carosello(resto)
 K.TMP.mkdir(exist_ok=True)
-files = [OUT / f'{u["id"]}_{i}.jpg' for i in range(1, 5)]
+files = [OUT / f'{u["id"]}_{i}.jpg' for i in range(1, len(u["slide"]) + 2)]
 with sync_playwright() as pw:
     b = pw.chromium.launch(); p = b.new_page(viewport={"width": 1080, "height": 1350})
     if not STD:
@@ -51,7 +51,7 @@ with sync_playwright() as pw:
           z.style.zoom=1; let f=100; h.style.fontSize=f+'px';
           while ((h.scrollWidth>b.clientWidth+1 || b.scrollHeight>b.clientHeight+1) && f>56) { f--; h.style.fontSize=f+'px'; }
           return f; }"""))
-    for i in (range(0, 4) if STD else range(1, 4)):
+    for i in (range(0, len(files)) if STD else range(1, len(files))):
         p.locator(".s").nth(i).screenshot(path=str(K.TMP / "s.png")); Image.open(K.TMP / "s.png").convert("RGB").save(files[i], quality=92)
     b.close()
 e, a = K.controlla_testi({**resto, "prodotti": u["prodotti"], "didascalia": u["didascalia"], "tipo": "carosello", "slide": u["slide"]}, json.loads((K.KIT / "prodotti.json").read_text(encoding="utf-8")))

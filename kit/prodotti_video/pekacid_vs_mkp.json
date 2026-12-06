@@ -76,17 +76,46 @@
   },
   {
    "tipo": "sapevi",
-   "titolo": "Quanto PeKacid per l'acqua dura?",
-   "grande": "0,24 g/L neutralizzano 1 meq/L di bicarbonati.",
-   "piccolo": "Dalla scheda tecnica: si calcola sull'analisi dell'acqua, lasciando circa 1 meq/L di bicarbonati come riserva.",
+   "titolo": "Perché il pH è così diverso?",
+   "grande": "PeKacid è MKP con acido fosforico in più.",
+   "piccolo": "Per questo all'1% ha pH 2,2 contro 4,5 dell'MKP (schede tecniche): l'acido libero è ciò che lavora sull'acqua dura.",
    "punti": [
-    "Esempio della scheda: acqua con 5,8 meq/L, circa 1,15 g/L, pH da 7 a 5,6",
-    "Soluzione madre: 10–15 kg di PeKacid in 100 L d'acqua",
-    "L'MKP non abbassa il pH così: lo tiene stabile"
+    "Conducibilità a 1 g/L: 1,3 mS/cm il PeKacid, 0,7 mS/cm l'MKP",
+    "Fosforo e potassio: 3 a 1 nel PeKacid, circa 1,5 a 1 nell'MKP",
+    "MKP: acidifica molto meno, ma tampona e tiene stabile il pH"
    ],
-   "chiusa": "Prima di scegliere, guarda l'analisi della tua acqua.",
-   "fonte": "Scheda tecnica PeKacid, come nel Prontuario del banco."
+   "chiusa": "Stessa base, funzioni diverse: acido da una parte, nutrizione dall'altra.",
+   "fonte": "Schede tecniche dei produttori; rapporti calcolati dalle percentuali."
+  },
+  {
+   "tipo": "schede",
+   "tag": "In pratica",
+   "titolo": "Come si usano<br><em>in serra.</em>",
+   "voci": [
+    [
+     "📏",
+     "PeKacid: parti dall'analisi dell'acqua",
+     "0,24 g/L neutralizzano 1 meq/L di bicarbonati: lascia circa 1 meq/L di riserva. Soluzione madre: 10–15 kg in 100 L (scheda tecnica)."
+    ],
+    [
+     "🧪",
+     "MKP: nella vasca senza calcio",
+     "Mai con il calcio o il magnesio concentrato; il nitrato di calcio va in un'altra vasca (scheda produttore e Prontuario)."
+    ],
+    [
+     "🍅",
+     "Allegagione e ingrossamento: più potassio",
+     "Qui l'MKP porta il 34% di K₂O contro il 20% del PeKacid (nota agronomica)."
+    ],
+    [
+     "🧽",
+     "PeKacid anche per l'impianto",
+     "La scheda indica che scioglie il calcare nei gocciolatori: utile contro le occlusioni."
+    ]
+   ],
+   "chiusa": "Acqua prima, fase della coltura dopo.",
+   "fonte": "Schede tecniche e Prontuario del banco; scelte da nozioni di agronomia."
   }
  ],
- "didascalia": "PeKacid o MKP? Non sono uguali. 💧\n\nFertirrigazione con fosforo e potassio: PeKacid (0-60-20) e MKP, fosfato monopotassico (0-52-34), portano gli stessi due elementi, ma nell'acqua lavorano in modo diverso.\n\n🔬 La differenza\n• PeKacid è fosfato monopotassico unito ad acido fosforico: in soluzione all'1% ha pH 2,2 (scheda tecnica). Abbassa il pH e neutralizza i bicarbonati\n• L'MKP in soluzione all'1% ha pH 4,5 e conducibilità bassa (0,7 mS/cm a 1 g/L, scheda tecnica): non acidifica, fa da tampone e tiene stabile il pH\n• Fosforo e potassio: 3 a 1 nel PeKacid, circa 1,5 a 1 nell'MKP (calcolo dalle percentuali)\n\n🌱 Quando usare quale (nota agronomica)\n• Acqua dura, ricca di bicarbonati, o gocciolatori che si sporcano di calcare: PeKacid\n• Una vasca sola con il calcio: PeKacid, che si miscela con calcio e magnesio senza precipitati (scheda tecnica)\n• Due vasche e acqua già a posto: MKP, che va nella vasca senza calcio né magnesio concentrato\n• Fogliare o quando serve più potassio: MKP\n\n💡 Lo sapevi? Secondo la scheda tecnica, 0,24 g/L di PeKacid neutralizzano 1 meq/L di bicarbonati. Esempio della scheda: acqua con 5,8 meq/L, circa 1,15 g/L nella soluzione finale, pH da 7 a 5,6. Si calcola sempre sull'analisi dell'acqua, lasciando circa 1 meq/L di bicarbonati come riserva.\n\n💧 Soluzione madre di PeKacid: 10–15 kg in 100 L d'acqua (scheda tecnica).\n\nNon sai quale serve alla tua acqua? Passa al banco di Studio 4, a Vittoria, e dì «ti ho visto su Instagram». Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\n#studio4srl #agricoltura #fertirrigazione #coltivazioneinserra #vittoria"
+ "didascalia": "PeKacid o MKP? Non sono uguali. 💧\n\nFertirrigazione con fosforo e potassio: PeKacid (0-60-20) e MKP, fosfato monopotassico (0-52-34), portano gli stessi due elementi, ma nell'acqua lavorano in modo diverso.\n\n🔬 Tecnicamente\n• PeKacid è fosfato monopotassico con acido fosforico in più: all'1% ha pH 2,2 e conducibilità 1,3 mS/cm a 1 g/L (scheda tecnica). Abbassa il pH e neutralizza i bicarbonati\n• L'MKP all'1% ha pH 4,5 e conducibilità 0,7 mS/cm a 1 g/L (scheda tecnica): acidifica molto meno, ma fa da tampone e tiene stabile il pH\n• Fosforo e potassio: 3 a 1 nel PeKacid, circa 1,5 a 1 nell'MKP (calcolo dalle percentuali)\n\n🌱 Quando usare quale (nota agronomica)\n• Acqua dura, ricca di bicarbonati, o gocciolatori sporchi di calcare: PeKacid, che scioglie il calcare (scheda tecnica)\n• Una vasca sola con il calcio: PeKacid, che si miscela con calcio e magnesio senza precipitati (scheda tecnica)\n• Due vasche e acqua già a posto: MKP, nella vasca senza calcio né magnesio concentrato\n• Fogliare, o quando serve più potassio (allegagione, ingrossamento): MKP\n\n📏 In pratica: per il PeKacid parti dall'analisi dell'acqua. Secondo la scheda tecnica, 0,24 g/L neutralizzano 1 meq/L di bicarbonati: lascia circa 1 meq/L di riserva. Esempio: acqua con 5,8 meq/L, circa 1,15 g/L, pH da 7 a 5,6. Soluzione madre: 10–15 kg in 100 L d'acqua.\n\nNon sai quale serve alla tua acqua? Passa al banco di Studio 4, a Vittoria, e dì «ti ho visto su Instagram». Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\n#studio4srl #agricoltura #fertirrigazione #coltivazioneinserra #vittoria"
 }

@@ -2,20 +2,18 @@ PeKacid o MKP? Non sono uguali. 💧
 
 Fertirrigazione con fosforo e potassio: PeKacid (0-60-20) e MKP, fosfato monopotassico (0-52-34), portano gli stessi due elementi, ma nell'acqua lavorano in modo diverso.
 
-🔬 La differenza
-• PeKacid è fosfato monopotassico unito ad acido fosforico: in soluzione all'1% ha pH 2,2 (scheda tecnica). Abbassa il pH e neutralizza i bicarbonati
-• L'MKP in soluzione all'1% ha pH 4,5 e conducibilità bassa (0,7 mS/cm a 1 g/L, scheda tecnica): non acidifica, fa da tampone e tiene stabile il pH
+🔬 Tecnicamente
+• PeKacid è fosfato monopotassico con acido fosforico in più: all'1% ha pH 2,2 e conducibilità 1,3 mS/cm a 1 g/L (scheda tecnica). Abbassa il pH e neutralizza i bicarbonati
+• L'MKP all'1% ha pH 4,5 e conducibilità 0,7 mS/cm a 1 g/L (scheda tecnica): acidifica molto meno, ma fa da tampone e tiene stabile il pH
 • Fosforo e potassio: 3 a 1 nel PeKacid, circa 1,5 a 1 nell'MKP (calcolo dalle percentuali)
 
 🌱 Quando usare quale (nota agronomica)
-• Acqua dura, ricca di bicarbonati, o gocciolatori che si sporcano di calcare: PeKacid
+• Acqua dura, ricca di bicarbonati, o gocciolatori sporchi di calcare: PeKacid, che scioglie il calcare (scheda tecnica)
 • Una vasca sola con il calcio: PeKacid, che si miscela con calcio e magnesio senza precipitati (scheda tecnica)
-• Due vasche e acqua già a posto: MKP, che va nella vasca senza calcio né magnesio concentrato
-• Fogliare o quando serve più potassio: MKP
+• Due vasche e acqua già a posto: MKP, nella vasca senza calcio né magnesio concentrato
+• Fogliare, o quando serve più potassio (allegagione, ingrossamento): MKP
 
-💡 Lo sapevi? Secondo la scheda tecnica, 0,24 g/L di PeKacid neutralizzano 1 meq/L di bicarbonati. Esempio della scheda: acqua con 5,8 meq/L, circa 1,15 g/L nella soluzione finale, pH da 7 a 5,6. Si calcola sempre sull'analisi dell'acqua, lasciando circa 1 meq/L di bicarbonati come riserva.
-
-💧 Soluzione madre di PeKacid: 10–15 kg in 100 L d'acqua (scheda tecnica).
+📏 In pratica: per il PeKacid parti dall'analisi dell'acqua. Secondo la scheda tecnica, 0,24 g/L neutralizzano 1 meq/L di bicarbonati: lascia circa 1 meq/L di riserva. Esempio: acqua con 5,8 meq/L, circa 1,15 g/L, pH da 7 a 5,6. Soluzione madre: 10–15 kg in 100 L d'acqua.
 
 Non sai quale serve alla tua acqua? Passa al banco di Studio 4, a Vittoria, e dì «ti ho visto su Instagram». Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.
 
