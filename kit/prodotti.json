@@ -548,15 +548,19 @@
     "nome": "Protamin Cu 62",
     "tipo": "concime organico azotato con rame",
     "reg": null,
-    "fonte": "etichetta",
+    "fonte": "etichetta (foto della tanica del 28/11/2026)",
     "dosi": [
       "1–1,5 l/ha",
-      "1 l/ha"
+      "1 l/ha",
+      "1–2 l/ha"
     ],
     "fatti": [
       "serra fertirrigazione 1–1,5 l/1000 m²",
       "Cu 6,2%, N org 3%",
-      "evitare la piena fioritura"
+      "evitare la piena fioritura",
+      "fogliare, pomodoro da industria: durante tutto il ciclo, 4–5 interventi, 1–2 L/ha (etichetta sulla tanica, foto 28/11/2026); nel video TikTok del 30/11 c'era 1–1,5 l/ha ogni 7–10 giorni, che sull'etichetta non c'è",
+      "fogliare, altre colture in etichetta: olivo 2–2,5, vite 1–2, cereali 2–2,5, carota 1, carciofo 1, melo e pero 1–2, nocciolo 1,5–2 L/ha",
+      "N organico 3% (40,2 g/L), Cu solubile 6,2% (83,1 g/L), C organico 10%; carniccio fluido in sospensione con rame; consentito in agricoltura biologica"
     ],
     "foto": "protamin"
   },
@@ -668,5 +672,43 @@
     "foto": "pekacid",
     "reg": null,
     "fonte": "scheda tecnica del produttore (PeKacid), come nel Prontuario del banco"
+  },
+  "spraydunger": {
+    "nome": "Spray Dünger Global HD",
+    "tipo": "fitoregolatore (NAA + gibberellina)",
+    "reg": "10439",
+    "fonte": "etichetta (D.D. 05/12/2024, valida dal 28/06/2026; riletta il 7/12/2026)",
+    "dosi": [
+      "0,75–1 l/ha"
+    ],
+    "fatti": [
+      "NAA 0,89% (10,8 g/l), acido gibberellico 0,45% (5,4 g/l)",
+      "pomodoro e melanzana solo in serra: 2–3 applicazioni in manichetta (1 settimana prima della fioritura, in fioritura, a ingrossamento frutto); fogliare 75–100 ml/hl una sola applicazione",
+      "in manichetta volumi d'acqua di almeno 10.000–15.000 l/ha",
+      "carenza 14 giorni su pomodoro, melanzana e fragola; si applica da solo",
+      "avvertenze: intervenire su piante in buono stato fisiologico (nutrizionale, sanitario); fogliare nelle ore più fresche, tra 15 e 25 °C",
+      "etichetta 2026: PERICOLO, H319 e H360Df (non scritto nei post)"
+    ],
+    "foto": "spraydunger"
+  },
+  "oikos": {
+    "nome": "Oikos",
+    "tipo": "insetticida-nematocida (azadiractina A)",
+    "reg": "10305",
+    "fonte": "etichetta (D.D. 12/06/2026, valida dall'8/09/2026; riletta il 7/12/2026)",
+    "dosi": [
+      "100–150 ml/hl",
+      "1–1,5 l/ha",
+      "1,5 l/ha"
+    ],
+    "fatti": [
+      "azadiractina A 2,4% (26 g/l), concentrato emulsionabile; azione sistemica, anche per assorbimento radicale",
+      "spray su pomodoro, melanzana e peperone (pieno campo e serra): afidi, aleurodidi, dorifora, minatori fogliari, nottue, tripidi, Tuta absoluta; 100–150 ml/hl, 1–1,5 l/ha, ogni 7–10 giorni, massimo 5 l'anno",
+      "fertirrigazione 1,5 l/ha ogni 10–15 giorni dal trapianto, massimo 5: insetti solo in serra, nematodi in pieno campo e in serra",
+      "carenza: 0 giorni su pomodoro e melanzana con uso spray in serra; 3 giorni sulle altre colture e in fertirrigazione (fragola, drupacee, agrumi e ortaggi a foglia hanno intervalli propri)",
+      "acidificare l'acqua a pH 4,5–6; applicare la miscela subito; trattare nelle ore fresche e poco luminose",
+      "Supabase prodotti: autorizzazione in scadenza il 31/01/2027"
+    ],
+    "foto": "oikos"
   }
 }

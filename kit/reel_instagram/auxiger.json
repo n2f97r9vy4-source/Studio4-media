@@ -1,0 +1,71 @@
+{
+ "id": "auxiger",
+ "tipo": "pagine",
+ "origine": "TikTok del 24/11/2026 (reel_tiktok/caroselli_nuovi_prodotti/caroselli.json, ramo claude/project-thread-cbzycg): stesse pagine e stessi tempi, senza 'Scorri'",
+ "colore": "arancio",
+ "argomento": "Allegagione",
+ "prodotti": [
+  "auxiger"
+ ],
+ "tempi": {
+  "pagine": [
+   3,
+   4.5,
+   4.5,
+   5
+  ],
+  "cambio": 0.4,
+  "transizione": "slideleft"
+ },
+ "slide": [
+  {
+   "tipo": "copertina",
+   "tag": "Allegante · fitoregolatore",
+   "titolo": "Inverno in serra: <em>i fiori non legano?</em>",
+   "sotto": "Con le notti fredde il fiore si apre ma il frutto non parte. Serve <span>un segnale in più.</span>",
+   "foto": "auxiger",
+   "box": "Cosa fa Auxiger LG nelle settimane fredde."
+  },
+  {
+   "tipo": "dose",
+   "tag": "La scheda",
+   "titolo": "Auxiger LG",
+   "foto": "auxiger",
+   "etichetta": "Dose da etichetta",
+   "valore": "50–70 ml/hl",
+   "nota": "Fogliare, a ogni fioritura · carenza 7 giorni",
+   "punti": [
+    "Due auxine: NAA e NAD",
+    "Fa legare, ingrossa i frutti e anticipa la maturazione",
+    "Pomodoro, melanzana, peperone, zucchino",
+    "Si impiega da solo, senza miscele"
+   ],
+   "fonte": "Da etichetta."
+  },
+  {
+   "tipo": "elenco",
+   "tag": "Il consiglio",
+   "titolo": "3 usi che <em>pochi conoscono.</em>",
+   "punti": [
+    "Pomodoro da mensa: trattato sul grappolo appena formato, a fiori ancora chiusi, anticipa e uniforma la fioritura",
+    "Zucchino: parti dalla dose più bassa e sali trattamento dopo trattamento, ogni 8–10 giorni",
+    "Gelata in arrivo? Si tratta entro 24 ore prima o dopo, nelle ore più calde"
+   ],
+   "chiusa": "Passa al banco di Studio 4: ti aiutiamo a scegliere il momento giusto.",
+   "fonte": "Da etichetta."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "Un frutto può crescere anche senza semi.",
+   "grande": "Si chiama partenocarpia: l'auxina fa partire il frutto anche se il fiore non è stato fecondato.",
+   "piccolo": "In etichetta: stimola sia i frutti senza semi sia quelli a seme normale.",
+   "punti": [
+    "Di solito il segnale per crescere lo danno i semi appena formati",
+    "Col freddo il polline è scarso e i bombi lavorano poco: quel segnale manca",
+    "L'allegante lo dà al posto loro, nelle settimane difficili"
+   ],
+   "fonte": "Etichetta e nozioni di fisiologia."
+  }
+ ],
+ "didascalia": "Inverno in serra: i fiori non legano? ❄️🌼\n\nCon le notti fredde il polline è scarso e i bombi lavorano poco: il fiore si apre ma il frutto non parte (nozioni di fisiologia). Auxiger LG è un fitoregolatore con due auxine, NAA e NAD: dà alla pianta il segnale che di solito arriva dai semi appena formati.\n\n🔬 Cosa fa (da etichetta)\n• Stimola l'allegagione, l'ingrossamento dei frutti e anticipa la maturazione\n• Stimola sia la fruttificazione senza semi (partenocarpica) sia i frutti a seme normale\n\n💧 Dose (da etichetta)\n• Pomodoro, melanzana, peperone e zucchino, per via fogliare: 50–70 ml/hl a ogni fioritura\n• Carenza 7 giorni\n• Si impiega da solo\n\n💡 Lo sapevi?\n• Pomodoro da mensa: trattato sul grappolo appena formato, a fiori ancora chiusi, anticipa e uniforma la fioritura\n• Zucchino: si parte dalla dose più bassa e si sale trattamento dopo trattamento, ogni 8–10 giorni\n• Gelata: si tratta entro 24 ore prima o dopo, nelle ore più calde\n\nHai un dubbio sull'allegagione? Passa al banco di Studio 4, a Vittoria, e dì «ti ho visto su Instagram». Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #agricoltura #agricolturaitaliana #allegagione #vittoria"
+}
