@@ -1,11 +1,11 @@
 {
  "colore": "marrone",
  "argomento": "Suolo",
- "foto": "turbo",
+ "foto": "turbo20",
  "prodotti": [
   "turbo"
  ],
- "larghezza_foto": 470,
+ "larghezza_foto": 440,
  "copertina": {
   "tag": "Trapianto · Serra · Suolo",
   "titolo": "Il trapianto<br>si gioca<br><em>sotto terra.</em>",
@@ -18,7 +18,7 @@
    "tipo": "dose",
    "tag": "Dose da etichetta",
    "titolo": "Turbo Root WG:<br><em>cosa dice l'etichetta.</em>",
-   "foto": "turbo",
+   "foto": "turbo20",
    "etichetta": "Orticole, al suolo",
    "valore": "15–20 kg/ha",
    "nota": "Cioè 1,5–2 kg ogni 1.000 m², una volta prima del trapianto",
@@ -29,7 +29,7 @@
     "Microgranulo che si scioglie senza schiuma (produttore)"
    ],
    "fonte": "Dosi dall'etichetta; kg per 1.000 m² calcolati; formulazione dal produttore.",
-   "larghezza_foto": 400
+   "larghezza_foto": 380
   },
   {
    "tipo": "schede",
