@@ -1,0 +1,58 @@
+{
+ "colore": "arancio",
+ "argomento": "Difesa",
+ "foto": "decis",
+ "prodotti": ["decis"],
+ "larghezza_foto": 330,
+ "copertina": {
+  "tag": "Dicembre · Serra · Insetti",
+  "titolo": "Mosca bianca,<br>afidi e tripidi?<br><em>Contatto e<br>ingestione.</em>",
+  "sotto": "Decis Evo: deltametrina 25 g/L, <span>gruppo 3 IRAC.</span>",
+  "box": "Dosi in serra, passaggi e carenza. Scorri."
+ },
+ "slide": [
+  {
+   "tipo": "dose",
+   "tag": "Dose da etichetta",
+   "titolo": "Decis Evo:<br><em>cosa dice l'etichetta.</em>",
+   "foto": "decis",
+   "etichetta": "Pomodoro in serra",
+   "valore": "0,3–0,5 l/ha",
+   "nota": "Cioè 30–50 ml ogni 1.000 m², in 1.000–1.500 l di acqua per ettaro",
+   "punti": [
+    "Massimo 3 applicazioni a distanza di 7 giorni",
+    "Peperone, melanzana, zucchino: 0,5–0,7 l/ha, massimo 4 applicazioni ogni 7 giorni",
+    "Carenza 3 giorni",
+    "Intervenire alla comparsa del parassita"
+   ],
+   "fonte": "Dosi, intervalli e carenza da etichetta e Prontuario; ml per 1.000 m² calcolati dalla dose."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Come agisce",
+   "titolo": "Cosa fa<br><em>all'insetto.</em>",
+   "voci": [
+    ["⚡", "Iperstimola i nervi", "L'etichetta indica che la deltametrina blocca la trasmissione nervosa iperstimolando le terminazioni dei neuroni."],
+    ["🌿", "Contatto e ingestione", "Agisce se l'insetto tocca la vegetazione trattata o ne mangia. L'etichetta dichiara rapida azione iniziale e ampio spettro."],
+    ["🐛", "Cosa colpisce in serra", "Afidi, mosche bianche, tripidi, nottue e dorifora tra i bersagli elencati per le solanacee in serra (etichetta)."],
+    ["🔄", "Gruppo 3 IRAC", "Appartiene ai piretroidi: alternare con gruppi diversi aiuta a non selezionare resistenze (nozione di gestione delle resistenze)."]
+   ],
+   "fonte": "Meccanismo e bersagli da etichetta; alternanza dei gruppi da nozioni di gestione delle resistenze."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "In serra i passaggi cambiano con la coltura.",
+   "grande": "Pomodoro: massimo 3 passaggi. Peperone, melanzana e zucchino: massimo 4.",
+   "piccolo": "Sempre a 7 giorni di distanza e con carenza di 3 giorni: prima di raccogliere, conta i giorni.",
+   "punti": [
+    "Peperone e melanzana hanno una dose più alta del pomodoro: 0,5–0,7 contro 0,3–0,5 l/ha",
+    "Non trattare durante la fioritura (etichetta)",
+    "L'etichetta lo indica nocivo per api e insetti utili"
+   ],
+   "chiusa": "Con bombi o ausiliari in serra, chiedi al tecnico prima di intervenire.",
+   "fonte": "Passaggi, intervalli, carenza e avvertenze da etichetta e Prontuario."
+  }
+ ],
+ "didascalia": "Mosca bianca, afidi e tripidi in serra? Decis Evo agisce per contatto e ingestione. 🐛\n\nÈ un insetticida a base di deltametrina (25 g/L), gruppo 3 IRAC. L'etichetta indica che la deltametrina blocca la trasmissione nervosa iperstimolando le terminazioni dei neuroni, con ampio spettro e rapida azione iniziale.\n\n💧 Dosi in serra (da etichetta)\n• Pomodoro: 0,3–0,5 l/ha, massimo 3 applicazioni a distanza di 7 giorni\n• Peperone, melanzana, zucchino: 0,5–0,7 l/ha, massimo 4 applicazioni a distanza di 7 giorni\n• Carenza 3 giorni; intervenire alla comparsa del parassita\n• In 1.000–1.500 l di acqua per ettaro: 30–50 ml ogni 1.000 m² sul pomodoro (calcolo dalla dose)\n\n⚠️ L'etichetta lo indica nocivo per api e insetti utili e vieta di trattare durante la fioritura. Con bombi o ausiliari in serra, chiedi al tecnico prima di intervenire.\n\n💡 Alterna con gruppi IRAC diversi per non selezionare resistenze (nozione di gestione delle resistenze).\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #serra #moscabianca #insetticida #vittoria",
+ "id": "decis_serra"
+}

@@ -668,5 +668,23 @@
     "foto": "pekacid",
     "reg": null,
     "fonte": "scheda tecnica del produttore (PeKacid), come nel Prontuario del banco"
+  },
+  "decis": {
+    "nome": "Decis Evo",
+    "tipo": "insetticida (deltametrina 25 g/L, IRAC 3)",
+    "reg": "15059",
+    "fonte": "etichetta (foto 7/12/2026) e Prontuario",
+    "dosi": [
+      "0,3–0,5 l/ha",
+      "0,5–0,7 l/ha"
+    ],
+    "fatti": [
+      "pomodoro in serra 0,3–0,5 l/ha, massimo 3 applicazioni ogni 7 giorni",
+      "peperone, melanzana, zucchino in serra 0,5–0,7 l/ha, massimo 4 applicazioni ogni 7 giorni",
+      "carenza 3 giorni",
+      "1000–1500 l di acqua/ha in serra",
+      "nocivo per api e insetti utili, non trattare in fioritura"
+    ],
+    "foto": "decis"
   }
 }
