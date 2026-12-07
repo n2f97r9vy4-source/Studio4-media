@@ -548,19 +548,22 @@
     "nome": "Protamin Cu 62",
     "tipo": "concime organico azotato con rame",
     "reg": null,
-    "fonte": "etichetta (foto della tanica del 28/11/2026)",
+    "fonte": "etichetta (foto della tanica del 28/11/2026 e primo piano dell'etichetta del 7/12/2026: foto_originali/protamin-cu62_2026-12-07_etichetta.jpg)",
     "dosi": [
-      "1–1,5 l/ha",
       "1 l/ha",
-      "1–2 l/ha"
+      "1–2 l/ha",
+      "2–2,5 l/ha",
+      "1,5–2 l/ha",
+      "10–15 l/ha"
     ],
     "fatti": [
-      "serra fertirrigazione 1–1,5 l/1000 m²",
-      "Cu 6,2%, N org 3%",
-      "evitare la piena fioritura",
-      "fogliare, pomodoro da industria: durante tutto il ciclo, 4–5 interventi, 1–2 L/ha (etichetta sulla tanica, foto 28/11/2026); nel video TikTok del 30/11 c'era 1–1,5 l/ha ogni 7–10 giorni, che sull'etichetta non c'è",
-      "fogliare, altre colture in etichetta: olivo 2–2,5, vite 1–2, cereali 2–2,5, carota 1, carciofo 1, melo e pero 1–2, nocciolo 1,5–2 L/ha",
-      "N organico 3% (40,2 g/L), Cu solubile 6,2% (83,1 g/L), C organico 10%; carniccio fluido in sospensione con rame; consentito in agricoltura biologica"
+      "fertirrigazione, colture in serra: durante tutto il ciclo, secondo necessità, 1–1,5 L/1000 m²",
+      "fertirrigazione, frutticole, vite da tavola e da vino, actinidia, orticole ed industriali: durante tutto il ciclo, secondo necessità, 10–15 L/ha",
+      "fogliare, pomodoro da industria: durante tutto il ciclo, 4–5 interventi, 1–2 L/ha (l'etichetta non dà un intervallo in giorni e per le colture in serra indica solo la fertirrigazione)",
+      "fogliare, altre colture in etichetta: olivo dalla ripresa vegetativa alla raccolta 3–4 interventi 2–2,5; vite dalla ripresa vegetativa all'invaiatura 1–2; cereali a fine accestimento/inizio levata e in spigatura 2–2,5; carota e carciofo durante il ciclo in abbinamento alla difesa 1; melo e pero da post fioritura a preraccolta 1–2; nocciolo dalle prime foglie aperte 1,5–2; fruttiviticoltura in post raccolta 1–2 interventi 2–2,5 L/ha",
+      "evitare i trattamenti in piena fioritura; dosi calcolate per volume d'acqua normale; miscibile con altri formulati tranne oli minerali ed emulsioni (fare un piccolo saggio); agitare prima dell'uso",
+      "N organico 3% (40,2 g/L), N organico solubile 3%, Cu solubile in acqua 6,2% (83,1 g/L), C organico di origine biologica 10% (134 g/L); carniccio fluido in sospensione con rame (solfato di rame); consentito in agricoltura biologica; in etichetta: nutre e rinforza la pianta, previene e cura le carenze di rame",
+      "correzione del 7/12/2026: il video TikTok del 30/11 diceva 'Pomodoro per foglia: 1–1,5 l/ha, 4–5 interventi ogni 7–10 giorni', che sull'etichetta non c'è; Valerio ha mandato la foto dell'etichetta e la scheda kit/prodotti_video/protamin.json ora riporta il dato dell'etichetta"
     ],
     "foto": "protamin"
   },

@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
 """Video TikTok di un prodotto nello stile approvato (Enervin, 28/11/2026).
 Uso: python3 kit/video_prodotto.py kit/prodotti_video/<id>.json
+Senza il modulo Python "playwright" usa node kit/pagine_node.js (serve NODE_PATH=$(npm root -g) se node non trova playwright).
 Pagine: 1 copertina laterale con il problema in grande, 2 dosi, 3 a cosa serve, 4 lo sapevi.
 Scrive settimane/2026-11-30/img/<id>_1..4.jpg, reel_tiktok/<id>_tiktok.mp4, kit/prodotti_video/<id>_didascalia.txt"""
 import sys, json, subprocess
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import s4kit as K
-from playwright.sync_api import sync_playwright
+try:
+    from playwright.sync_api import sync_playwright
+except ImportError:   # dove c'è solo il Playwright di Node le pagine le fotografa kit/pagine_node.js
+    sync_playwright = None
 from PIL import Image
 u = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
 OUT = K.REPO / "settimane" / "2026-11-30" / "img"; OUT.mkdir(parents=True, exist_ok=True)
@@ -38,24 +42,44 @@ resto = {"tipo": "carosello", "colore": u["colore"], "argomento": u["argomento"]
 html_resto = K.html_carosello(resto)
 K.TMP.mkdir(exist_ok=True)
 files = [OUT / f'{u["id"]}_{i}.jpg' for i in range(1, len(u["slide"]) + 2)]
-with sync_playwright() as pw:
-    b = pw.chromium.launch(); p = b.new_page(viewport={"width": 1080, "height": 1350})
-    if not STD:
-        f = K.TMP / "cov.html"; f.write_text(html_cover, encoding="utf-8"); p.goto(f.as_uri()); p.wait_for_timeout(700); p.evaluate(FIT)
-        print("copertina, dimensioni righe:", p.evaluate("()=>[...document.querySelectorAll('.l')].map(e=>e.style.fontSize)"))
-        p.locator(".s").screenshot(path=str(K.TMP / "s.png")); Image.open(K.TMP / "s.png").convert("RGB").save(files[0], quality=92)
-    f = K.TMP / "resto.html"; f.write_text(html_resto, encoding="utf-8"); p.goto(f.as_uri()); p.wait_for_timeout(600)
-    fits = p.evaluate(K.JS_FIT); print("adattamento pagine:", fits)
-    if STD:  # copertina: solo il titolo si adatta (max 100px), il sottotitolo resta a 40px come negli altri post
-        print("titolo copertina px:", p.evaluate("""() => { const b=document.querySelector('.cvtxt'), z=b.querySelector('.zz'), h=z.querySelector('h1');
+JS_TITOLO = """() => { const b=document.querySelector('.cvtxt'), z=b.querySelector('.zz'), h=z.querySelector('h1');
           z.style.zoom=1; let f=100; h.style.fontSize=f+'px';
           while ((h.scrollWidth>b.clientWidth+1 || b.scrollHeight>b.clientHeight+1) && f>56) { f--; h.style.fontSize=f+'px'; }
-          return f; }"""))
-    for i in (range(0, len(files)) if STD else range(1, len(files))):
-        p.locator(".s").nth(i).screenshot(path=str(K.TMP / "s.png")); Image.open(K.TMP / "s.png").convert("RGB").save(files[i], quality=92)
-    b.close()
+          return f; }"""
+JS_RIGHE = "()=>[...document.querySelectorAll('.l')].map(e=>e.style.fontSize)"
+if sync_playwright:
+    with sync_playwright() as pw:
+        b = pw.chromium.launch(); p = b.new_page(viewport={"width": 1080, "height": 1350})
+        if not STD:
+            f = K.TMP / "cov.html"; f.write_text(html_cover, encoding="utf-8"); p.goto(f.as_uri()); p.wait_for_timeout(700); p.evaluate(FIT)
+            print("copertina, dimensioni righe:", p.evaluate(JS_RIGHE))
+            p.locator(".s").screenshot(path=str(K.TMP / "s.png")); Image.open(K.TMP / "s.png").convert("RGB").save(files[0], quality=92)
+        f = K.TMP / "resto.html"; f.write_text(html_resto, encoding="utf-8"); p.goto(f.as_uri()); p.wait_for_timeout(600)
+        fits = p.evaluate(K.JS_FIT); print("adattamento pagine:", fits)
+        if STD:  # copertina: solo il titolo si adatta (max 100px), il sottotitolo resta a 40px come negli altri post
+            print("titolo copertina px:", p.evaluate(JS_TITOLO))
+        for i in (range(0, len(files)) if STD else range(1, len(files))):
+            p.locator(".s").nth(i).screenshot(path=str(K.TMP / "s.png")); Image.open(K.TMP / "s.png").convert("RGB").save(files[i], quality=92)
+        b.close()
+else:   # stessi passi, fatti dal Playwright di Node
+    passi = []
+    if not STD:
+        (K.TMP / "cov.html").write_text(html_cover, encoding="utf-8")
+        passi.append({"html": str(K.TMP / "cov.html"), "attesa_ms": 700, "js": [FIT, JS_RIGHE], "foto": [{"selettore": ".s", "n": 0, "uscita": str(K.TMP / "s0.png")}]})
+    (K.TMP / "resto.html").write_text(html_resto, encoding="utf-8")
+    quali = list(range(0, len(files)) if STD else range(1, len(files)))
+    passi.append({"html": str(K.TMP / "resto.html"), "attesa_ms": 600, "js": [K.JS_FIT] + ([JS_TITOLO] if STD else []),
+                  "foto": [{"selettore": ".s", "n": i, "uscita": str(K.TMP / f"s{i}.png")} for i in quali]})
+    (K.TMP / "lavoro.json").write_text(json.dumps({"larghezza": 1080, "altezza": 1350, "passi": passi}), encoding="utf-8")
+    r = json.loads(subprocess.run(["node", str(K.KIT / "pagine_node.js"), str(K.TMP / "lavoro.json")], check=True, capture_output=True, text=True).stdout)["risultati"]
+    if not STD: print("copertina, dimensioni righe:", r[0][1])
+    print("adattamento pagine:", r[-1][0])
+    if STD: print("titolo copertina px:", r[-1][1])
+    for i in ([0] if not STD else []) + quali:
+        Image.open(K.TMP / f"s{i}.png").convert("RGB").save(files[i], quality=92)
 e, a = K.controlla_testi({**resto, "prodotti": u["prodotti"], "didascalia": u["didascalia"], "tipo": "carosello", "slide": u["slide"]}, json.loads((K.KIT / "prodotti.json").read_text(encoding="utf-8")))
 print("controlli:", [x for x in e if "storia" not in x and "campo" not in x], a)
 (K.KIT / "prodotti_video" / f'{u["id"]}_didascalia.txt').write_text(K.didascalia_finale(u["didascalia"]), encoding="utf-8")
+Path("/tmp/ref").mkdir(exist_ok=True)
 subprocess.run(["bash", str(K.KIT / "mkvid.sh"), str(K.REPO / "reel_tiktok" / f'{u["id"]}_tiktok.mp4')] + [str(x) for x in files], check=True)
 print("video:", K.REPO / "reel_tiktok" / f'{u["id"]}_tiktok.mp4')
