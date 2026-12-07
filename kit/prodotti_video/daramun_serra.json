@@ -27,7 +27,7 @@
     "Massimo 6 trattamenti all'anno",
     "Carenza 3 giorni"
    ],
-   "fonte": "Dose, intervalli e carenza da etichetta e Prontuario; ml per 1.000 m² calcolati dalla dose."
+   "fonte": "Dose, intervalli e carenza da etichetta; ml per 1.000 m² calcolati dalla dose."
   },
   {
    "tipo": "schede",
@@ -37,12 +37,12 @@
     [
      "🧬",
      "Gruppo FRAC 21",
-     "Il ciazofamid blocca la respirazione dell'oomicete della peronospora nei mitocondri (nozione di fitopatologia)."
+     "Il ciazofamid blocca la respirazione dell'oomicete della peronospora nei mitocondri."
     ],
     [
      "🛡️",
      "Si mette prima",
-     "L'etichetta lo indica per uso preventivo: la protezione si costruisce prima che l'infezione parta (nozione di fitopatologia)."
+     "Va usato in via preventiva: la protezione si costruisce prima che l'infezione parta."
     ],
     [
      "💧",
@@ -52,10 +52,10 @@
     [
      "🔄",
      "Si miscela",
-     "Dal Prontuario risulta compatibile con rame, zolfo e altri fungicidi, secondo le prove del produttore."
+     "Risulta compatibile con rame, zolfo e altri fungicidi, secondo le prove del produttore."
     ]
    ],
-   "fonte": "Resistenza al dilavamento dal flacone; compatibilità dal Prontuario; meccanismo da nozioni di fitopatologia."
+   "fonte": "Resistenza al dilavamento dal flacone; compatibilità secondo le prove del produttore."
   },
   {
    "tipo": "sapevi",
@@ -63,14 +63,14 @@
    "grande": "Sei passaggi a 7–10 giorni coprono da 6 a 8 settimane circa.",
    "piccolo": "Calcolo dall'etichetta: massimo 6 trattamenti l'anno, ogni 7–10 giorni.",
    "punti": [
-    "La peronospora spinge con umidità alta e foglie bagnate a lungo (nozione di fitopatologia)",
+    "La peronospora spinge con umidità alta e foglie bagnate a lungo",
     "Alterna con altri gruppi FRAC per non selezionare resistenze",
     "Segna la data dell'ultimo passaggio: la carenza è di 3 giorni"
    ],
    "chiusa": "Conta i trattamenti già fatti nell'anno: il sesto è l'ultimo.",
-   "fonte": "Intervalli, numero massimo e carenza da etichetta e Prontuario; calcolo della copertura; nozioni di fitopatologia."
+   "fonte": "Intervalli, numero massimo e carenza da etichetta; copertura calcolata dagli intervalli."
   }
  ],
- "didascalia": "Peronospora del pomodoro in serra? Si gioca prima, non dopo. 🍅\n\nDaramun è un fungicida antiperonosporico a base di ciazofamid (9,5%). Il ciazofamid blocca la respirazione dell'oomicete nei mitocondri (nozione di fitopatologia) e l'etichetta lo indica per l'uso preventivo, da prefioritura a maturazione. Sul flacone trovi anche l'elevata resistenza al dilavamento, con un agente bagnante integrato.\n\n💧 Dose su pomodoro, campo e serra (da etichetta)\n• 0,8 l/ha in 400–1.000 l di acqua (80 ml ogni 1.000 m², calcolo dalla dose)\n• Ogni 7–10 giorni, massimo 6 trattamenti all'anno\n• Carenza 3 giorni\n\n💡 Sei passaggi a 7–10 giorni coprono da 6 a 8 settimane: conta i trattamenti già fatti nell'anno prima di ripartire, e alterna con altri gruppi FRAC per non selezionare resistenze.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #peronospora #pomodoro #serra #vittoria",
+ "didascalia": "Peronospora del pomodoro in serra? Si gioca prima, non dopo. 🍅\n\nDaramun è un fungicida antiperonosporico a base di ciazofamid (9,5%). Il ciazofamid blocca la respirazione dell'oomicete nei mitocondri e l'etichetta lo indica per l'uso preventivo, da prefioritura a maturazione. Sul flacone trovi anche l'elevata resistenza al dilavamento, con un agente bagnante integrato.\n\n💧 Dose su pomodoro, campo e serra (da etichetta)\n• 0,8 l/ha in 400–1.000 l di acqua (80 ml ogni 1.000 m², calcolo dalla dose)\n• Ogni 7–10 giorni, massimo 6 trattamenti all'anno\n• Carenza 3 giorni\n\n💡 Sei passaggi a 7–10 giorni coprono da 6 a 8 settimane: conta i trattamenti già fatti nell'anno prima di ripartire, e alterna con altri gruppi FRAC per non selezionare resistenze.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #peronospora #pomodoro #serra #vittoria",
  "id": "daramun_serra"
 }
