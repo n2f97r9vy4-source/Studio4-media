@@ -26,6 +26,9 @@ che lo script calcola da solo da prezzo.ora; Valerio il 4/12/2026 ha preferito n
 prezzo.nota (riga piccola nel riquadro del prezzo, es. "prezzi + IVA 4%"), gancio.nastro (scadenza sotto il bollino), chiusura.validita,
 prezzo.condizione e chiusura.condizione (a chi e' riservato il prezzo, es. "Prezzo riservato al pagamento contestuale all'acquisto":
 una riga intera in fondo al riquadro del prezzo e una sotto la validita' nell'ultima schermata).
+prezzo.iva_inclusa (true se Valerio ha detto che i prezzi sono IVA inclusa, come il 7/12/2026: "Turbo root 164 ivato (scontato) 197 ivato prezzo
+normale"): prezzo.iva diventa "IVA inclusa", non si mette iva_perc, i prezzi di prima e ora sono quelli ivati e in nessun testo compare piu' "+ IVA"
+o "piu' IVA"; fissa, chiusura.validita, dose.conto.riga4 e didascalia dicono "IVA inclusa".
 
 REGOLA: prezzi e promozioni si pubblicano solo con l'ok scritto di Valerio. La specifica deve avere il campo "ok_prezzo"
 con la richiesta scritta (data e parole); senza, lo script si ferma. Gli altri controlli sono quelli del kit
@@ -62,6 +65,18 @@ def ivato(prezzo, perc):
     """Prezzo IVA inclusa, al centesimo, scritto all'italiana: ivato(164, 4) -> '170,56'."""
     v = (Decimal(str(prezzo)) * (Decimal(100) + Decimal(str(perc))) / Decimal(100)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
     return f"{v:.2f}".replace(".", ",")
+
+
+RE_PIU_IVA = re.compile(r"(?:\+|\bpiù\b|\bpiu\b)\s*iva\b", re.I)   # "+ IVA", "più IVA": prezzi al netto, vietati quando i prezzi sono IVA inclusa
+
+
+def iva_html(pr):
+    """Etichetta accanto al prezzo grande: "IVA inclusa" va su due righe (IVA sopra, inclusa sotto) per stare nel riquadro; "+ IVA 4%" resta su una."""
+    t = pr.get("iva", "")
+    if pr.get("iva_inclusa") and " " in t:
+        a, b = t.split(" ", 1)
+        return f'<span class="o">{esc(a)}</span><span class="o">{esc(b)}</span>'
+    return esc(t)
 
 
 def c_e(numero, testo):
@@ -141,6 +156,21 @@ def controlla(sp):
                                 ("fissa", sp.get("fissa", "")), ("prezzo.nota", pr.get("nota", ""))):
                 if re.search(r"iva\s+inclusa|ivat[oi]\b", testo, re.I) and not c_e(tot, testo):
                     err.append(f"'{nome}' parla di prezzo IVA inclusa ma non dice {tot} € ({ora} € + {perc}%)")
+        if pr.get("iva_inclusa"):
+            # prezzi gia' IVA inclusa (Valerio, 7/12/2026): niente "+ IVA" o "piu' IVA" in giro, e dove c'e' un prezzo si dice "IVA inclusa"
+            if pr.get("iva_perc"):
+                err.append("prezzo: 'iva_inclusa' e 'iva_perc' insieme non vanno: o i prezzi sono IVA inclusa o sono piu' IVA")
+            if not re.search(r"iva\s+inclusa", pr.get("iva", ""), re.I):
+                err.append("prezzo.iva deve dire 'IVA inclusa' (i prezzi sono IVA inclusa)")
+            if not re.search(r"ivat[oi]\b|iva\s+inclusa", str(sp.get("ok_prezzo", "")), re.I):
+                err.append("'ok_prezzo' non dice che i prezzi sono IVA inclusa (data e parole di Valerio)")
+            m_iva = RE_PIU_IVA.search(low)
+            if m_iva:
+                err.append(f"nel testo c'e' '{m_iva.group(0)}' ma i prezzi sono IVA inclusa")
+            for nome, testo in (("didascalia", dida), ("chiusura.validita", sp["chiusura"].get("validita", "")), ("fissa", sp.get("fissa", "")),
+                                ("dose.conto.riga4", sp["dose"]["conto"].get("riga4", ""))):
+                if testo and not re.search(r"iva\s+inclusa", testo, re.I):
+                    err.append(f"'{nome}' non dice 'IVA inclusa'")
     tag = re.findall(r"#\w+", sp.get("didascalia", ""))
     if len(tag) > 5:
         err.append(f"hashtag: {len(tag)} (TikTok ne accetta al massimo 5)")
@@ -457,6 +487,8 @@ def build_html(sp):
     if iva and pr.get("iva_perc") and pr.get("ivato_testo"):   # sotto "+ IVA 4%" il totale IVA inclusa, calcolato qui
         iva = (f'<span class="o">{iva}</span><span class="p">{ivato(pr["ora"], pr["iva_perc"])} €</span>'
                f'<span class="q">{esc(pr["ivato_testo"])}</span>')
+    elif iva and pr.get("iva_inclusa"):   # prezzi gia' IVA inclusa: "IVA" sopra e "inclusa" sotto, a destra del prezzo
+        iva = iva_html(pr)
     v = {
         "F400": (KIT / "fonts" / "Poppins-Regular.ttf").as_uri(), "F500": (KIT / "fonts" / "Poppins-Medium.ttf").as_uri(),
         "F700": (KIT / "fonts" / "Poppins-Bold.ttf").as_uri(),

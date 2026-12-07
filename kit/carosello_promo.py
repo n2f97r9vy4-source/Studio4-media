@@ -92,6 +92,17 @@ def controlla_meta(sp):
             err.append(f"meta.didascalia: manca {cosa}: {n} €")
     if pr.get("iva_perc") and not re.search(rf"iva\s+(al\s+)?{re.escape(num(pr['iva_perc']))}\s*%", dida, re.I):
         err.append(f"meta.didascalia: non dice l'IVA al {num(pr['iva_perc'])}%")
+    if pr.get("iva_inclusa"):
+        # prezzi IVA inclusa (Valerio, 7/12/2026): nessun "+ IVA" o "piu' IVA" nei testi del post, e dove c'e' un prezzo si dice "IVA inclusa"
+        m_iva = vp.RE_PIU_IVA.search(low)
+        if m_iva:
+            err.append(f"meta: '{m_iva.group(0)}' nel testo ma i prezzi sono IVA inclusa")
+        if not re.search(r"iva\s+inclusa", dida, re.I):
+            err.append("meta.didascalia: non dice 'IVA inclusa'")
+        for s in slide:
+            t = s4kit.testo_piatto(s)
+            if s.get("tipo") == "dose" and "€" in t and not re.search(r"iva\s+inclusa", t, re.I):
+                err.append("meta.slide: la slide della dose parla di euro ma non dice 'IVA inclusa'")
     for campo in ("condizione",):
         if ch.get(campo) and ch[campo] not in dida:
             err.append(f"meta.didascalia: manca la condizione dell'offerta ('{ch[campo]}')")
@@ -127,6 +138,7 @@ CSS_PROMO = """
 .el{display:inline-flex;width:66px;height:66px;border-radius:18px;background:var(--hl);color:var(--dark);font-style:normal;font-weight:700;font-size:32px;
  align-items:center;justify-content:center;letter-spacing:-.5px}
 .iva{display:inline-block;font-size:.3em;letter-spacing:0;margin-left:.2em;font-weight:700;white-space:nowrap;line-height:1}
+.iva .o{display:block;text-align:left}
 /* 1 · copertina con l'offerta */
 .pt{left:80px;top:146px;width:920px;font-size:86px;font-weight:700;line-height:1.04;letter-spacing:-2.8px}
 .pt small{display:block;font-size:.62em;line-height:1.1;letter-spacing:-1.4px;margin-top:.24em}
@@ -218,7 +230,7 @@ def html_carosello(sp):
     cv, slide = m["copertina"], m["slide"]
     tot = len(slide) + 2
     var, foto = _vars(sp), _foto(sp)
-    iva = f'<span class="iva">{esc(pr["iva"])}</span>' if pr.get("iva") else ""
+    iva = f'<span class="iva">{vp.iva_html(pr)}</span>' if pr.get("iva") else ""
     out = []
     # 1 · copertina con l'offerta
     voci = "".join(f'<div data-maxw="540"><b>✓</b>{v}</div>' for v in cv.get("voci", []))
@@ -278,6 +290,7 @@ h1 small{display:block;font-size:.62em;line-height:1.1;letter-spacing:-1.4px;mar
 .box .lab{position:absolute;left:42px;top:30px;font-size:25px;font-weight:700;color:var(--pr);letter-spacing:2px;text-transform:uppercase;white-space:nowrap}
 .box .big{position:absolute;left:38px;top:66px;font-size:140px;font-weight:700;line-height:1.05;letter-spacing:-4.5px;white-space:nowrap}
 .box .big .iva{display:inline-block;font-size:.3em;letter-spacing:0;margin-left:.2em;font-weight:700;color:var(--ac);line-height:1}
+.box .big .iva .o{display:block;text-align:left}
 .box .old{position:absolute;right:44px;top:92px;text-align:right;font-size:30px;font-weight:500;line-height:1.25;opacity:.85}
 .box .old s{position:relative;display:block;text-decoration:none;font-size:50px;font-weight:700}
 .box .old s:after{content:"";position:absolute;left:-8px;right:-8px;top:52%;height:6px;border-radius:3px;background:var(--pr);transform:rotate(-7deg)}
@@ -304,7 +317,7 @@ def html_storia(sp):
     m, pr, g = sp["meta"], sp["prezzo"], sp["gancio"]
     st = m["storia"]
     a, d, _, _, hl = s4kit._pal(sp.get("colore", "studio4"))
-    iva = f'<span class="iva">{esc(pr["iva"])}</span>' if pr.get("iva") else ""
+    iva = f'<span class="iva">{vp.iva_html(pr)}</span>' if pr.get("iva") else ""
     cond = f'<div class="sm" data-maxw="856">{esc(pr["condizione"])}</div>' if pr.get("condizione") else ""
     return (f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{CSS_STORIA_PROMO}</style></head>"
             f'<body style="background:linear-gradient(170deg,{a},{d});--ac:{a};--dk:{d};--hl:{hl};--pr:{vp.ARANCIO};--s4:{vp.VERDE}">'
