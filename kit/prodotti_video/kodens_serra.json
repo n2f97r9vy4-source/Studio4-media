@@ -1,0 +1,76 @@
+{
+ "colore": "verde",
+ "argomento": "Microelementi",
+ "foto": "kodens",
+ "prodotti": [
+  "kodens"
+ ],
+ "larghezza_foto": 290,
+ "copertina": {
+  "tag": "Dicembre · Ortaggi · Serra",
+  "titolo": "Freddo e stress<br>in serra?<br><em>Rame complessato<br>e boro.</em>",
+  "sotto": "Kodens Cu 12-6: rame 12%, <span>boro 0,3% e zolfo (SO₃ 6%).</span>",
+  "box": "Dose, cosa porta in 1.000 m² e cautele. Scorri."
+ },
+ "slide": [
+  {
+   "tipo": "dose",
+   "tag": "Dose da etichetta",
+   "titolo": "Kodens Cu 12-6:<br><em>cosa dice l'etichetta.</em>",
+   "foto": "kodens",
+   "etichetta": "Applicazione fogliare",
+   "valore": "1–1,5 kg/ha",
+   "nota": "Cioè 100–150 g ogni 1.000 m², nelle ore più fresche (soprattutto in serra)",
+   "punti": [
+    "Non trattare in fioritura né su colture sensibili al rame",
+    "Inserire lentamente in acqua, agitando bene",
+    "Se possibile, togli i filtri: aiuta il biofilm",
+    "Soluzione con pH prossimo alla neutralità"
+   ],
+   "fonte": "Dose e avvertenze da etichetta; g per 1.000 m² calcolati dalla dose."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Come agisce",
+   "titolo": "Cosa fa<br><em>sulla foglia.</em>",
+   "voci": [
+    [
+     "🧪",
+     "Rame complessato",
+     "Rame 12% complessato con acido gluconico: per l'etichetta, assorbimento rapido e veloce traslocazione."
+    ],
+    [
+     "🌿",
+     "Boro e zolfo",
+     "Il boro lavora sulla lignificazione dei tessuti e sul fusto, lo zolfo sulla resistenza alle malattie (indicazioni dell'etichetta)."
+    ],
+    [
+     "🛡️",
+     "Induttore di resistenza",
+     "L'uso ripetuto stimola, secondo l'etichetta, la produzione di metaboliti secondari: la pianta si difende da sé."
+    ],
+    [
+     "🧴",
+     "Biofilm sulla foglia",
+     "Forma una pellicola traspirante e biodegradabile che, per l'etichetta, rende l'azione più persistente."
+    ]
+   ],
+   "fonte": "Tutto dall'etichetta del prodotto."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "Cosa porta davvero in 1.000 m² di serra?",
+   "grande": "Per passaggio: 12–18 g di rame e 0,3–0,5 g di boro.",
+   "piccolo": "Calcolo dalla composizione in etichetta (Cu 12%, B 0,3%) a 100–150 g ogni 1.000 m².",
+   "punti": [
+    "È un concime, non un fitofarmaco: non sostituisce un trattamento registrato contro una malattia",
+    "L'azione elicitoria arriva con l'uso sistematico, non con un passaggio solo (etichetta)",
+    "Non trattare in fioritura né su colture sensibili al rame (etichetta)"
+   ],
+   "chiusa": "Conservalo tra 4 e 35 °C, lontano dal sole diretto.",
+   "fonte": "Composizione, dosi e avvertenze da etichetta; apporti calcolati."
+  }
+ ],
+ "didascalia": "Freddo e stress in serra? Il rame arriva sulla foglia complessato. 🌿\n\nKodens Cu 12-6 è un concime di microelementi: rame 12% complessato con acido gluconico, boro 0,3% e zolfo (SO₃ 6%). L'etichetta indica assorbimento rapido e veloce traslocazione del rame, e un effetto elicitorio con l'uso sistematico: la pianta produce metaboliti secondari che ne aumentano la resistenza naturale.\n\nCosa porta davvero? A 100–150 g ogni 1.000 m², per passaggio: 12–18 g di rame e 0,3–0,5 g di boro (calcolo dalla composizione).\n\n💧 Dose (da etichetta)\n• Applicazione fogliare 1–1,5 kg/ha, nelle ore più fresche, soprattutto in serra\n• Inserire lentamente in acqua agitando bene; se possibile togliere i filtri per formare il biofilm\n• Non trattare in fioritura né su colture sensibili al rame\n\n⚠️ È un concime, non un fitofarmaco: non sostituisce un trattamento registrato contro una malattia.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #microelementi #ortaggi #serra #vittoria",
+ "id": "kodens_serra"
+}

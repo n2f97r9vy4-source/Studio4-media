@@ -1,0 +1,76 @@
+{
+ "colore": "indaco",
+ "argomento": "Difesa",
+ "foto": "daramun",
+ "prodotti": [
+  "daramun"
+ ],
+ "larghezza_foto": 320,
+ "copertina": {
+  "tag": "Dicembre · Pomodoro · Serra",
+  "titolo": "Peronospora<br>del pomodoro?<br><em>Si agisce<br>in prevenzione.</em>",
+  "sotto": "Daramun: ciazofamid 9,5%, <span>carenza 3 giorni.</span>",
+  "box": "Dose, come agisce e quanti passaggi. Scorri."
+ },
+ "slide": [
+  {
+   "tipo": "dose",
+   "tag": "Dose da etichetta",
+   "titolo": "Daramun:<br><em>cosa dice l'etichetta.</em>",
+   "foto": "daramun",
+   "etichetta": "Pomodoro, campo e serra",
+   "valore": "0,8 l/ha",
+   "nota": "Cioè 80 ml ogni 1.000 m², in 400–1.000 l di acqua per ettaro",
+   "punti": [
+    "In via preventiva, da prefioritura a maturazione",
+    "Ogni 7–10 giorni",
+    "Massimo 6 trattamenti all'anno",
+    "Carenza 3 giorni"
+   ],
+   "fonte": "Dose, intervalli e carenza da etichetta e Prontuario; ml per 1.000 m² calcolati dalla dose."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Come agisce",
+   "titolo": "Cosa fa<br><em>al fungo.</em>",
+   "voci": [
+    [
+     "🧬",
+     "Gruppo FRAC 21",
+     "Il ciazofamid blocca la respirazione dell'oomicete della peronospora nei mitocondri (nozione di fitopatologia)."
+    ],
+    [
+     "🛡️",
+     "Si mette prima",
+     "L'etichetta lo indica per uso preventivo: la protezione si costruisce prima che l'infezione parta (nozione di fitopatologia)."
+    ],
+    [
+     "💧",
+     "Resiste al dilavamento",
+     "Sul flacone: elevata resistenza al dilavamento, con un agente bagnante integrato (super wetting agent)."
+    ],
+    [
+     "🔄",
+     "Si miscela",
+     "Dal Prontuario risulta compatibile con rame, zolfo e altri fungicidi, secondo le prove del produttore."
+    ]
+   ],
+   "fonte": "Resistenza al dilavamento dal flacone; compatibilità dal Prontuario; meccanismo da nozioni di fitopatologia."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "Con 6 trattamenti l'anno, conta il calendario.",
+   "grande": "Sei passaggi a 7–10 giorni coprono da 6 a 8 settimane circa.",
+   "piccolo": "Calcolo dall'etichetta: massimo 6 trattamenti l'anno, ogni 7–10 giorni.",
+   "punti": [
+    "La peronospora spinge con umidità alta e foglie bagnate a lungo (nozione di fitopatologia)",
+    "Alterna con altri gruppi FRAC per non selezionare resistenze",
+    "Segna la data dell'ultimo passaggio: la carenza è di 3 giorni"
+   ],
+   "chiusa": "Conta i trattamenti già fatti nell'anno: il sesto è l'ultimo.",
+   "fonte": "Intervalli, numero massimo e carenza da etichetta e Prontuario; calcolo della copertura; nozioni di fitopatologia."
+  }
+ ],
+ "didascalia": "Peronospora del pomodoro in serra? Si gioca prima, non dopo. 🍅\n\nDaramun è un fungicida antiperonosporico a base di ciazofamid (9,5%). Il ciazofamid blocca la respirazione dell'oomicete nei mitocondri (nozione di fitopatologia) e l'etichetta lo indica per l'uso preventivo, da prefioritura a maturazione. Sul flacone trovi anche l'elevata resistenza al dilavamento, con un agente bagnante integrato.\n\n💧 Dose su pomodoro, campo e serra (da etichetta)\n• 0,8 l/ha in 400–1.000 l di acqua (80 ml ogni 1.000 m², calcolo dalla dose)\n• Ogni 7–10 giorni, massimo 6 trattamenti all'anno\n• Carenza 3 giorni\n\n💡 Sei passaggi a 7–10 giorni coprono da 6 a 8 settimane: conta i trattamenti già fatti nell'anno prima di ripartire, e alterna con altri gruppi FRAC per non selezionare resistenze.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #peronospora #pomodoro #serra #vittoria",
+ "id": "daramun_serra"
+}

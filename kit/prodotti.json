@@ -686,5 +686,37 @@
       "nocivo per api e insetti utili, non trattare in fioritura"
     ],
     "foto": "decis"
+  },
+  "daramun": {
+    "nome": "Daramun",
+    "tipo": "fungicida antiperonosporico (ciazofamid 9,5%)",
+    "reg": "16946",
+    "fonte": "Prontuario (etichetta autorizzata 07/05/2026) e foto 7/12/2026",
+    "dosi": [
+      "0,8 l/ha"
+    ],
+    "fatti": [
+      "pomodoro in campo e serra 0,8 l/ha in 400–1000 l di acqua",
+      "in via preventiva da prefioritura a maturazione",
+      "ogni 7–10 giorni, massimo 6 trattamenti all'anno",
+      "carenza 3 giorni",
+      "autorizzato fino al 31/07/2037"
+    ],
+    "foto": "daramun"
+  },
+  "kodens": {
+    "nome": "Kodens Cu 12-6",
+    "tipo": "concime: microelementi (rame 12% complessato, boro 0,3%, SO3 6%)",
+    "reg": "",
+    "fonte": "etichetta (foto 7/12/2026) e scheda tecnica",
+    "dosi": [
+      "1–1,5 kg/ha"
+    ],
+    "fatti": [
+      "applicazione fogliare 1–1,5 kg/ha",
+      "nelle ore più fresche, principalmente in serra",
+      "non trattare in fioritura né su colture sensibili al rame"
+    ],
+    "foto": "kodens"
   }
 }
