@@ -34,7 +34,7 @@ html_cover = f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{css}</st
 STD = "titolo" in c   # copertina standard come gli altri post (Valerio 28/11 11:17)
 resto = {"tipo": "carosello", "colore": u["colore"], "argomento": u["argomento"],
          "slide": [{"tipo": "copertina", "tag": c.get("tag"), "titolo": c.get("titolo", "x"), "sotto": c.get("sotto", "x"),
-                    "box": c.get("box", "x"), "foto": u["foto"], "larghezza_foto": c.get("larghezza_media", 420)}] + u["slide"]}
+                    "box": c.get("box", "x"), "foto": None if c.get("emoji") else u["foto"], "emoji": c.get("emoji"), "larghezza_foto": c.get("larghezza_media", 420)}] + u["slide"]}
 html_resto = K.html_carosello(resto)
 K.TMP.mkdir(exist_ok=True)
 files = [OUT / f'{u["id"]}_{i}.jpg' for i in range(1, len(u["slide"]) + 2)]

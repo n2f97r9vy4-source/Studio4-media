@@ -5,74 +5,123 @@
  "prodotti": [
   "turbo"
  ],
- "larghezza_foto": 440,
+ "larghezza_foto": 330,
  "copertina": {
-  "tag": "Trapianto · Serra · Suolo",
-  "titolo": "Il trapianto<br>si gioca<br><em>sotto terra.</em>",
-  "sotto": "Turbo Root WG: NPK 3-16-18, <span>umici 29% e aminoacidi liberi 22%.</span>",
-  "box": "Dose, cosa fa nel suolo e cosa porta davvero. Scorri.",
-  "larghezza_media": 470
+  "tag": "Suolo · Serra · Trapianto",
+  "titolo": "Acidi umici:<br><em>cosa fanno<br>davvero?</em>",
+  "sotto": "Il terreno non è solo un <span>contenitore di concime.</span>",
+  "box": "Cosa sono, cosa fanno nel suolo e come li porti. Scorri.",
+  "emoji": "🌱"
  },
  "slide": [
   {
-   "tipo": "dose",
-   "tag": "Dose da etichetta",
-   "titolo": "Turbo Root WG:<br><em>cosa dice l'etichetta.</em>",
-   "foto": "turbo20",
-   "etichetta": "Orticole, al suolo",
-   "valore": "15–20 kg/ha",
-   "nota": "Cioè 1,5–2 kg ogni 1.000 m², una volta prima del trapianto",
-   "punti": [
-    "Fertirrigazione: 2–4 kg/ha, 2–5 volte prima e durante il ciclo",
-    "Oppure 10 kg/ha in più passaggi, ogni 2 settimane",
-    "Con qualsiasi sistema di irrigazione",
-    "Microgranulo che si scioglie senza schiuma (produttore)"
+   "tipo": "schede",
+   "tag": "Cosa sono",
+   "titolo": "Umici e fulvici:<br><em>non sono uguali.</em>",
+   "voci": [
+    [
+     "🪨",
+     "Vengono dalla leonardite",
+     "È materia organica fossile, molto umificata: la fonte da cui si estraggono quasi tutti."
+    ],
+    [
+     "🟤",
+     "Acidi umici",
+     "Molecole grandi: restano nel terreno e lavorano su struttura e ritenzione dei nutrienti."
+    ],
+    [
+     "🟡",
+     "Acidi fulvici",
+     "Molecole piccole e solubili: si muovono con l'acqua e portano i microelementi verso la radice."
+    ]
    ],
-   "fonte": "Dosi dall'etichetta; kg per 1.000 m² calcolati; formulazione dal produttore.",
-   "larghezza_foto": 380
+   "fonte": ""
   },
   {
    "tipo": "schede",
-   "tag": "Come agisce",
-   "titolo": "Cosa fa<br><em>nel suolo.</em>",
+   "tag": "Cosa fanno",
+   "titolo": "Cosa fanno<br><em>nel terreno.</em>",
+   "voci": [
+    [
+     "🧲",
+     "Trattengono i nutrienti",
+     "Alzano la capacità di scambio cationico: potassio, calcio e magnesio restano vicino alla radice invece di andare via con l'acqua."
+    ],
+    [
+     "🔗",
+     "Tengono i microelementi",
+     "Chelano ferro, zinco e manganese e li mantengono assimilabili anche nei terreni calcarei."
+    ],
+    [
+     "🧱",
+     "Migliorano la struttura",
+     "Aggregati più stabili: più aria e più acqua disponibile per le radici."
+    ],
+    [
+     "🦠",
+     "Nutrono la vita del suolo",
+     "Danno carbonio ai microrganismi della rizosfera."
+    ]
+   ],
+   "chiusa": "Nei terreni sabbiosi, che trattengono poco, è lì che contano di più.",
+   "fonte": ""
+  },
+  {
+   "tipo": "schede",
+   "tag": "Turbo Root WG",
+   "titolo": "Turbo Root WG:<br><em>come funziona.</em>",
    "voci": [
     [
      "🟤",
      "Estratti umici 29%",
-     "Acidi umici 14% e fulvici 15%: migliorano la struttura e la capacità di scambio cationico, trattengono i nutrienti vicino alla radice."
+     "Umici 14% e fulvici 15%: lavorano sul terreno, come hai visto."
     ],
     [
      "🧬",
      "Aminoacidi liberi 22%",
-     "Per il produttore stimolano la crescita delle radici e riducono lo stress da trapianto."
+     "Lavorano sulla pianta: per il produttore spingono le radici e riducono lo stress da trapianto."
     ],
     [
      "🌱",
-     "Fosforo e potassio alti",
-     "P₂O₅ 16% e K₂O 18%: servono a radici e fusto proprio nella fase di avvio."
+     "Fosforo 16% e potassio 18%",
+     "Quello che serve a radici e fusto nella fase di avvio."
     ],
     [
      "🧪",
      "Microelementi chelati",
-     "Ferro EDDHA, manganese e zinco EDTA, molibdeno per sfruttare meglio l'azoto."
+     "Ferro EDDHA, manganese e zinco EDTA, molibdeno."
     ]
    ],
-   "fonte": "Composizione da etichetta e scheda del produttore; funzioni dichiarate dal produttore."
+   "fonte": "Composizione da etichetta e scheda del produttore."
   },
   {
-   "tipo": "sapevi",
-   "titolo": "Cosa porta davvero in 1.000 m²?",
-   "grande": "Con 2 kg: 580 g di estratti umici, 440 g di aminoacidi liberi, 320 g di P₂O₅ e 360 g di K₂O.",
-   "piccolo": "Calcolo dalla composizione dichiarata, alla dose di 20 kg/ha.",
+   "tipo": "dose",
+   "tag": "Dose da etichetta",
+   "titolo": "Quanto<br><em>e quando.</em>",
+   "foto": "turbo20",
+   "larghezza_foto": 330,
+   "etichetta": "Orticole, al suolo",
+   "valore": "15–20 kg/ha",
+   "nota": "Cioè 1,5–2 kg ogni 1.000 m², una volta prima del trapianto",
    "punti": [
-    "Su lattuga iceberg, in prove del produttore: +18% di peso medio del cespo e +7% di diametro",
-    "Mai in vasca con nitrato di calcio, rame, zolfo, prodotti acidi o oli minerali",
-    "Irrita gravemente gli occhi: occhiali durante la preparazione"
+    "In fertirrigazione: 2–4 kg/ha, 2–5 volte prima e durante il ciclo",
+    "Non in vasca con nitrato di calcio, rame, zolfo, prodotti acidi o oli"
    ],
-   "chiusa": "Il momento giusto è prima del trapianto, non quando la pianta è già ferma.",
-   "fonte": "Apporti calcolati dalla composizione; prova del produttore (Murcia, 2019); avvertenze da etichetta."
+   "fonte": "Dosi e miscele da etichetta; kg per 1.000 m² calcolati."
+  },
+  {
+   "tipo": "offerta",
+   "titolo": "In offerta<br><em>al banco.</em>",
+   "foto": "turbo20",
+   "larghezza_foto": 380,
+   "confezione": "Turbo Root WG · sacco da 20 kg",
+   "prima": "197 €",
+   "ora": "164 €",
+   "nota_prezzo": "IVA inclusa",
+   "condizioni": "Solo con pagamento immediato, all'acquisto o alla consegna. Fino a esaurimento scorte.",
+   "fonte": ""
   }
  ],
- "didascalia": "Il trapianto si gioca sotto terra. 🌱\n\nTurbo Root WG è un concime organo-minerale NPK 3-16-18 con estratti umici al 29% (acidi umici 14% e fulvici 15%) e aminoacidi liberi al 22%, più microelementi chelati: ferro EDDHA, manganese e zinco EDTA, molibdeno.\n\nGli umici lavorano sul suolo: struttura, capacità di scambio cationico, nutrienti trattenuti vicino alla radice. Gli aminoacidi lavorano sulla pianta: per il produttore stimolano le radici e riducono lo stress da trapianto. Fosforo e potassio alti danno il resto all'avvio.\n\n💧 Dose sulle orticole (da etichetta)\n• Al suolo: 15–20 kg/ha una volta prima del trapianto (1,5–2 kg ogni 1.000 m²)\n• In fertirrigazione: 2–4 kg/ha, 2–5 volte prima e durante il ciclo\n\n💡 Con 2 kg su 1.000 m² porti 580 g di estratti umici e 440 g di aminoacidi liberi (calcolo dalla composizione). Su lattuga iceberg, in prove del produttore, +18% di peso medio del cespo.\n\n⚠️ Non in vasca con nitrato di calcio, rame, zolfo, prodotti acidi o oli minerali.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #trapianto #radici #serra #vittoria",
+ "didascalia": "Acidi umici: cosa fanno davvero nel terreno? 🟤\n\nUmici e fulvici non sono la stessa cosa. Gli umici sono molecole grandi che restano nel suolo: alzano la capacità di scambio cationico, così potassio, calcio e magnesio restano vicino alla radice invece di andare via con l'acqua, e rendono la struttura più stabile. I fulvici sono piccoli e solubili: si muovono con l'acqua e portano ferro, zinco e manganese verso la radice. Nei terreni sabbiosi, che trattengono poco, è lì che fanno la differenza.\n\nTurbo Root WG mette insieme estratti umici al 29% (umici 14%, fulvici 15%), aminoacidi liberi al 22%, fosforo 16% e potassio 18%, con microelementi chelati.\n\n💧 Orticole (da etichetta): 15–20 kg/ha al suolo prima del trapianto, oppure 2–4 kg/ha in fertirrigazione, 2–5 volte.\n⚠️ Non in vasca con nitrato di calcio, rame, zolfo, prodotti acidi o oli.\n\n🏷️ In offerta al banco: sacco da 20 kg a 164 € invece di 197 € (IVA inclusa). Solo con pagamento immediato, all'acquisto o alla consegna, fino a esaurimento scorte.\n\nChiedi al banco: Studio 4, Vittoria.\n\n#studio4srl #acidiumici #suolo #serra #vittoria",
  "id": "turbo_root"
 }

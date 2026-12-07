@@ -185,10 +185,22 @@ def sl_scala(s):
         f'<span style="font-size:34px;font-weight:800;min-width:170px">{a}</span><span style="font-size:29px;font-weight:600;line-height:1.2">{b}</span></div>'
         for c, a, b in s["righe"]) + _chiusa(s.get("chiusa"))
 
+def sl_offerta(s):
+    return (f'<h2>{s["titolo"]}</h2><div style="display:flex;gap:34px;align-items:center;flex:1;min-height:0">'
+            f'<div style="flex:none;width:{s.get("larghezza_foto", 430)}px;height:100%;display:flex;justify-content:center;align-items:center">'
+            f'<img class="sh" src="{_foto(s["foto"])}" style="max-height:min(100%,860px);max-width:100%"></div>'
+            f'<div style="flex:1;display:flex;flex-direction:column;gap:22px">'
+            f'<div style="background:#fff;border-radius:40px;padding:34px 30px;text-align:center;box-shadow:0 14px 36px rgba(0,0,0,.14)">'
+            f'<div style="font-size:30px;font-weight:700;color:var(--dark)">{s.get("confezione","")}</div>'
+            f'<div style="font-size:58px;font-weight:700;color:#9a9a9a;text-decoration:line-through;text-decoration-color:#E0502B;text-decoration-thickness:5px;margin-top:10px">{s["prima"]}</div>'
+            f'<div style="font-size:104px;font-weight:800;color:#E0502B;line-height:1.05;white-space:nowrap">{s["ora"]}</div>'
+            f'<div style="font-size:22px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dark);margin-top:6px">{s.get("nota_prezzo","")}</div></div>'
+            f'<div style="font-size:27px;font-weight:600;line-height:1.35;color:var(--dark);padding:0 8px">{s.get("condizioni","")}</div></div></div>')
+
 SLIDE = {"dose": sl_dose, "grande": sl_grande, "elenco": sl_elenco, "schede": sl_schede, "sapevi": sl_sapevi,
-         "passi": sl_passi, "abbinamento": sl_abbinamento, "confronto": sl_confronto, "scala": sl_scala}
+         "passi": sl_passi, "abbinamento": sl_abbinamento, "confronto": sl_confronto, "scala": sl_scala, "offerta": sl_offerta}
 TAG_DEFAULT = {"dose": "La dose giusta", "grande": "Il dato", "elenco": "In pratica", "schede": "In pratica", "sapevi": "Lo sapevi?",
-               "passi": "Passo per passo", "abbinamento": "Con chi lo abbini", "confronto": "A confronto", "scala": "La guida"}
+               "passi": "Passo per passo", "abbinamento": "Con chi lo abbini", "confronto": "A confronto", "scala": "La guida", "offerta": "Offerta al banco"}
 
 def _vars(colore):
     a, d, b1, b2, _ = _pal(colore)
