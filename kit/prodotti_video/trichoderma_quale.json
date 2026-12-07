@@ -1,0 +1,122 @@
+{
+ "colore": "verde",
+ "argomento": "Biologico",
+ "foto": "trichoderma_tris",
+ "prodotti": [
+  "t34",
+  "mittex",
+  "hisense_trp"
+ ],
+ "larghezza_foto": 430,
+ "copertina": {
+  "tag": "Serra · Radici · Biologico",
+  "titolo": "Trichoderma sì.<br><em>Ma quale?</em>",
+  "sotto": "Stesso nome in tre prodotti: <span>un fungicida, un inoculo e un filtrato.</span>",
+  "box": "Cosa c'è dentro davvero e quando usarli. Scorri.",
+  "larghezza_media": 430
+ },
+ "slide": [
+  {
+   "tipo": "confronto",
+   "tag": "Cosa c'è dentro",
+   "titolo": "Stesso nome,<br><em>tre cose diverse.</em>",
+   "altezza_foto": 250,
+   "colonne": [
+    {
+     "nome": "T34 Biocontrol",
+     "foto": "t34",
+     "righe": [
+      "Fungicida registrato",
+      "<i>T. asperellum</i> T34 vivo",
+      "1 miliardo di UFC per grammo",
+      "Nel substrato e alla radice"
+     ]
+    },
+    {
+     "nome": "HiSense TRP",
+     "foto": "hisense_trp",
+     "righe": [
+      "Inoculo di micorrize",
+      "Glomus, 7 Bacillus e 2 Trichoderma",
+      "Il Trichoderma è una parte",
+      "Al suolo e in fertirrigazione"
+     ]
+    },
+    {
+     "nome": "Mittex",
+     "foto": "mittex",
+     "righe": [
+      "Biostimolante non microbico",
+      "Filtrato di fermentazione di Trichoderma",
+      "Nessun fungo vivo",
+      "Sulla foglia"
+     ]
+    }
+   ],
+   "fonte": "Composizioni dalle etichette dei tre prodotti."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Come agisce",
+   "titolo": "Tre modi<br><em>di lavorare.</em>",
+   "voci": [
+    [
+     "🛡️",
+     "T34: occupa il posto del patogeno",
+     "Colonizza substrato e radici e sottrae spazio e nutrienti a Pythium, il fungo dei marciumi del colletto: solanacee e cucurbitacee in serra."
+    ],
+    [
+     "🌱",
+     "HiSense TRP: allarga la radice",
+     "Micorrize e batteri della rizosfera lavorano sull'apparato radicale per migliorare l'assorbimento dei nutrienti."
+    ],
+    [
+     "🍃",
+     "Mittex: dà un segnale alla pianta",
+     "I composti del filtrato entrano dalla foglia e attivano fotosintesi, equilibrio ormonale e antiossidanti."
+    ]
+   ],
+   "chiusa": "Proteggere, colonizzare o stimolare: prima scegli lo scopo.",
+   "fonte": "Modi d'azione dalle etichette dei tre prodotti."
+  },
+  {
+   "tipo": "passi",
+   "tag": "In un ciclo di serra",
+   "titolo": "Quando<br><em>usare quale.</em>",
+   "passi": [
+    [
+     "Vivaio e substrato",
+     "T34 Biocontrol",
+     "10 g/m³ di substrato prima di semina o trapianto, o 10 g ogni 1.000 vasi da 1 l al trapianto."
+    ],
+    [
+     "Trapianto",
+     "HiSense TRP",
+     "1–2 kg/ha al suolo prima del trapianto, poi 1–2 kg/ha in fertirrigazione, anche in più volte."
+    ],
+    [
+     "Sviluppo e fioritura",
+     "Mittex",
+     "1 kg/ha sulla foglia: primo passaggio a inizio fioritura, il secondo dopo 10 giorni."
+    ]
+   ],
+   "box": "Un esempio, non una ricetta: il tecnico lo adatta alla tua serra.",
+   "fonte": "Dosi ed epoche dalle etichette dei tre prodotti."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "Le UFC raccontano il prodotto.",
+   "grande": "T34: 1 miliardo di UFC di Trichoderma per grammo. HiSense TRP: 15.000.",
+   "piccolo": "HiSense TRP però porta 600 miliardi di UFC di batteri per grammo, più le micorrize. Dati dalle etichette.",
+   "punti": [
+    "T34 è un fungo vivo: in frigo a 4 °C e botte pulita, senza tracce di altri fitofarmaci",
+    "Niente rame con HiSense TRP e Mittex: lo dicono le etichette",
+    "Mittex: niente rame, fungicidi o fungistatici nei giorni prima del trattamento"
+   ],
+   "chiusa": "Il nome sul sacco non basta: conta cosa c'è dentro.",
+   "fonte": "UFC, conservazione e miscele dalle etichette; 600 miliardi = 6×10¹¹, 15.000 = 1,5×10⁴."
+  }
+ ],
+ "didascalia": "Trichoderma sì, ma quale? 🍄\n\nAl banco arrivano tre prodotti che hanno il Trichoderma in etichetta, ma dentro c'è tutt'altro.\n\n🛡️ T34 Biocontrol è un fungicida registrato: Trichoderma asperellum T34 vivo, 1 miliardo di UFC per grammo. Colonizza substrato e radici e toglie spazio e nutrienti a Pythium, il fungo dei marciumi del colletto (solanacee e cucurbitacee in serra). Si mette nel substrato: 10 g/m³ prima di semina o trapianto.\n\n🌱 HiSense TRP è un inoculo di micorrize: Glomus, batteri della rizosfera (Bacillus) e due Trichoderma. Lavora sulla radice per l'assorbimento dei nutrienti: 1–2 kg/ha al suolo o in fertirrigazione.\n\n🍃 Mittex non contiene funghi vivi: è il filtrato della fermentazione del Trichoderma. Entra dalla foglia e attiva fotosintesi e antiossidanti: 1 kg/ha, due passaggi a 10 giorni.\n\n💡 Prima di scegliere, chiediti cosa ti serve: proteggere la radice, colonizzare il suolo o stimolare la pianta. E occhio al rame: con HiSense TRP e Mittex le etichette non lo vogliono.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #trichoderma #serra #biologico #vittoria",
+ "id": "trichoderma_quale"
+}

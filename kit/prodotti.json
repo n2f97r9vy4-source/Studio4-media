@@ -718,5 +718,51 @@
       "non trattare in fioritura né su colture sensibili al rame"
     ],
     "foto": "kodens"
+  },
+  "t34": {
+    "nome": "T34 Biocontrol",
+    "tipo": "fungicida biologico (Trichoderma asperellum T34, 1×10⁹ UFC/g)",
+    "reg": "16734",
+    "fonte": "etichetta autorizzata (D.D. 27/5/2024), foto 7/12/2026",
+    "dosi": [
+      "10 g/m³ di substrato",
+      "10 g ogni 1.000 vasi da 1 l"
+    ],
+    "fatti": [
+      "solanacee e cucurbitacee in serra contro Pythium (marciumi del colletto e delle radici)",
+      "fungo vivo: conservare a 4 °C",
+      "attrezzatura pulita, senza tracce di altri fitofarmaci"
+    ],
+    "foto": "t34"
+  },
+  "mittex": {
+    "nome": "Procrop Mittex",
+    "tipo": "biostimolante non microbico (filtrato di fermentazione di Trichoderma e destrosio)",
+    "reg": "",
+    "fonte": "etichetta (foto del banco)",
+    "dosi": [
+      "1 kg/ha"
+    ],
+    "fatti": [
+      "ortive: fogliare, 2 applicazioni a 10 giorni dall'inizio del massimo sviluppo vegetativo/fioritura",
+      "non miscelare con rame, fungicidi o fungistatici nei giorni precedenti"
+    ],
+    "foto": "mittex"
+  },
+  "hisense_trp": {
+    "nome": "HiSense TRP",
+    "tipo": "inoculo di funghi micorrizici (Glomus spp. 1%, batteri della rizosfera 6×10¹¹ UFC/g, Trichoderma harzianum e koningii 1,5×10⁴ UFC/g)",
+    "reg": "",
+    "fonte": "etichetta (foto del banco)",
+    "dosi": [
+      "1–2 kg/ha",
+      "1 kg/ha"
+    ],
+    "fatti": [
+      "al suolo prima di semina o trapianto 1–2 kg/ha",
+      "orticole in fertirrigazione 1–2 kg/ha, anche in più applicazioni",
+      "non associare a rame, oli minerali, calcio o prodotti alcalini"
+    ],
+    "foto": "hisense_trp"
   }
 }
