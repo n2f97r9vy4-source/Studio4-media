@@ -20,11 +20,11 @@
  "slide": [
   {
    "tipo": "copertina",
-   "tag": "Fioritura · allegante",
-   "titolo": "Il fiore c'è, <em>il frutto no?</em>",
-   "sotto": "Spray Dünger Global HD: <span>auxina e gibberellina</span> per fioritura e allegagione di pomodoro e melanzana.",
+   "tag": "Fitoregolatore · serra",
+   "titolo": "Auxina e gibberellina <em>per fiori che legano.</em>",
+   "sotto": "Spray Dünger Global HD: <span>NAA 0,89% e acido gibberellico 0,45%</span> per fioritura, allegagione e pezzatura.",
    "foto": "spraydunger",
-   "box": "Cosa fa, dose da etichetta e quando darlo."
+   "box": "Cos'è, cosa contiene e cosa fa."
   },
   {
    "tipo": "dose",
@@ -33,7 +33,7 @@
    "foto": "spraydunger",
    "etichetta": "Dose da etichetta · pomodoro e melanzana",
    "valore": "0,75–1 l/ha",
-   "nota": "In manichetta, solo in serra · carenza 14 giorni",
+   "nota": "Solo in serra · carenza 14 giorni",
    "punti": [
     "Un'auxina (NAA) + gibberellina",
     "Più fiori e migliore allegagione",
@@ -63,7 +63,7 @@
      "Sostiene pezzatura e uniformità."
     ]
    ],
-   "box": "In manichetta con volumi d'acqua abbondanti. Per via fogliare l'etichetta prevede un solo trattamento.",
+   "box": "Per via fogliare l'etichetta prevede un solo trattamento, nelle ore fresche.",
    "fonte": "Da etichetta."
   },
   {
@@ -80,5 +80,5 @@
    "fonte": "Etichetta e nozioni di fisiologia."
   }
  ],
- "didascalia": "Il fiore c'è, il frutto no? 🍅🍆\n\nSpray Dünger Global HD è un fitoregolatore con un'auxina (NAA) e gibberellina: in etichetta migliora fioritura, allegagione, pezzatura e colore della buccia di pomodoro e melanzana in serra.\n\n💧 Dose (da etichetta)\n• Pomodoro e melanzana, solo in serra: 0,75–1 l/ha in manichetta, con volumi d'acqua abbondanti\n• 2–3 interventi: una settimana prima della fioritura, in fioritura e all'ingrossamento del frutto\n• Per via fogliare l'etichetta prevede un solo trattamento\n• Carenza 14 giorni. Si applica da solo\n\n💡 Lo sapevi? Un ormone non nutre: dà un segnale. L'etichetta consiglia di intervenire su piante in buono stato nutrizionale e sanitario e, per via fogliare, di trattare nelle ore più fresche, tra 15 e 25 °C.\n\nPomodoro o melanzana che non legano? Passa al banco di Studio 4, a Vittoria, e dì «ti ho visto su Instagram». Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #agricoltura #agricolturaitaliana #allegagione #vittoria"
+ "didascalia": "Auxina e gibberellina per fiori che legano. 🍅🍆\n\nSpray Dünger Global HD è un fitoregolatore con auxina (NAA 0,89%) e acido gibberellico (0,45%). In etichetta, su pomodoro e melanzana in serra, migliora fioritura, allegagione, pezzatura e colore della buccia.\n\n🔬 Cosa fa\n• L'auxina aiuta il fiore a trasformarsi in frutto\n• La gibberellina sostiene la crescita del frutto (nozioni di fisiologia)\n• Un ormone non nutre: dà un segnale\n\n💧 Dose (da etichetta)\n• Pomodoro e melanzana, solo in serra: 0,75–1 l/ha in manichetta\n• 2–3 interventi: una settimana prima della fioritura, in fioritura e all'ingrossamento del frutto\n• Per via fogliare l'etichetta prevede un solo trattamento\n• Carenza 14 giorni. Si applica da solo\n\n💡 Lo sapevi? Un ormone non nutre: dà un segnale. L'etichetta consiglia di intervenire su piante in buono stato nutrizionale e sanitario e, per via fogliare, di trattare nelle ore più fresche, tra 15 e 25 °C.\n\nPomodoro o melanzana che non legano? Passa al banco di Studio 4, a Vittoria, e dì «ti ho visto su Instagram». Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #agricoltura #agricolturaitaliana #allegagione #vittoria"
 }
