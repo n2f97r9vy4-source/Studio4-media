@@ -207,10 +207,12 @@
     "nome": "Turbo Root WG",
     "tipo": "concime NPK 3-16-18 con acidi umici 29%",
     "reg": null,
-    "fonte": "etichetta",
+    "fonte": "etichetta (foto del Prontuario) e dati del produttore",
     "dosi": [
       "15–20 kg/ha",
-      "2–4 kg/ha"
+      "20 kg/ha",
+      "2–4 kg/ha",
+      "10 kg/ha"
     ],
     "fatti": [
       "orticole al suolo 15–20 kg/ha una volta prima del trapianto",

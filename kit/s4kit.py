@@ -118,9 +118,10 @@ def _chiusa(t):
 
 def sl_dose(s):
     cks = _punti(s.get("punti", []))
+    lw = s.get("larghezza_foto", 330)
     return (f'<h2>{s["titolo"]}</h2><div style="display:flex;gap:26px;align-items:center;flex:1;min-height:0">'
-            f'<div style="flex:none;width:330px;height:100%;display:flex;justify-content:center;align-items:center">'
-            f'<img class="sh" src="{_foto(s["foto"])}" style="max-height:min(100%,780px);max-width:330px"></div>'
+            f'<div style="flex:none;width:{lw}px;height:100%;display:flex;justify-content:center;align-items:center">'
+            f'<img class="sh" src="{_foto(s["foto"])}" style="max-height:min(100%,{s.get("altezza_max", 780)}px);max-width:{lw}px"></div>'
             f'<div style="flex:1;display:flex;flex-direction:column;gap:14px">'
             f'<div class="card scuro" style="padding:26px 30px;border-radius:32px">'
             f'<div style="font-size:22px;font-weight:700;letter-spacing:2px;opacity:.75;text-transform:uppercase">{s["etichetta"]}</div>'

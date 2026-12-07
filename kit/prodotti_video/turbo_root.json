@@ -1,0 +1,78 @@
+{
+ "colore": "marrone",
+ "argomento": "Suolo",
+ "foto": "turbo",
+ "prodotti": [
+  "turbo"
+ ],
+ "larghezza_foto": 470,
+ "copertina": {
+  "tag": "Trapianto · Serra · Suolo",
+  "titolo": "Il trapianto<br>si gioca<br><em>sotto terra.</em>",
+  "sotto": "Turbo Root WG: NPK 3-16-18, <span>umici 29% e aminoacidi liberi 22%.</span>",
+  "box": "Dose, cosa fa nel suolo e cosa porta davvero. Scorri.",
+  "larghezza_media": 470
+ },
+ "slide": [
+  {
+   "tipo": "dose",
+   "tag": "Dose da etichetta",
+   "titolo": "Turbo Root WG:<br><em>cosa dice l'etichetta.</em>",
+   "foto": "turbo",
+   "etichetta": "Orticole, al suolo",
+   "valore": "15–20 kg/ha",
+   "nota": "Cioè 1,5–2 kg ogni 1.000 m², una volta prima del trapianto",
+   "punti": [
+    "Fertirrigazione: 2–4 kg/ha, 2–5 volte prima e durante il ciclo",
+    "Oppure 10 kg/ha in più passaggi, ogni 2 settimane",
+    "Con qualsiasi sistema di irrigazione",
+    "Microgranulo che si scioglie senza schiuma (produttore)"
+   ],
+   "fonte": "Dosi dall'etichetta; kg per 1.000 m² calcolati; formulazione dal produttore.",
+   "larghezza_foto": 400
+  },
+  {
+   "tipo": "schede",
+   "tag": "Come agisce",
+   "titolo": "Cosa fa<br><em>nel suolo.</em>",
+   "voci": [
+    [
+     "🟤",
+     "Estratti umici 29%",
+     "Acidi umici 14% e fulvici 15%: migliorano la struttura e la capacità di scambio cationico, trattengono i nutrienti vicino alla radice."
+    ],
+    [
+     "🧬",
+     "Aminoacidi liberi 22%",
+     "Per il produttore stimolano la crescita delle radici e riducono lo stress da trapianto."
+    ],
+    [
+     "🌱",
+     "Fosforo e potassio alti",
+     "P₂O₅ 16% e K₂O 18%: servono a radici e fusto proprio nella fase di avvio."
+    ],
+    [
+     "🧪",
+     "Microelementi chelati",
+     "Ferro EDDHA, manganese e zinco EDTA, molibdeno per sfruttare meglio l'azoto."
+    ]
+   ],
+   "fonte": "Composizione da etichetta e scheda del produttore; funzioni dichiarate dal produttore."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "Cosa porta davvero in 1.000 m²?",
+   "grande": "Con 2 kg: 580 g di estratti umici, 440 g di aminoacidi liberi, 320 g di P₂O₅ e 360 g di K₂O.",
+   "piccolo": "Calcolo dalla composizione dichiarata, alla dose di 20 kg/ha.",
+   "punti": [
+    "Su lattuga iceberg, in prove del produttore: +18% di peso medio del cespo e +7% di diametro",
+    "Mai in vasca con nitrato di calcio, rame, zolfo, prodotti acidi o oli minerali",
+    "Irrita gravemente gli occhi: occhiali durante la preparazione"
+   ],
+   "chiusa": "Il momento giusto è prima del trapianto, non quando la pianta è già ferma.",
+   "fonte": "Apporti calcolati dalla composizione; prova del produttore (Murcia, 2019); avvertenze da etichetta."
+  }
+ ],
+ "didascalia": "Il trapianto si gioca sotto terra. 🌱\n\nTurbo Root WG è un concime organo-minerale NPK 3-16-18 con estratti umici al 29% (acidi umici 14% e fulvici 15%) e aminoacidi liberi al 22%, più microelementi chelati: ferro EDDHA, manganese e zinco EDTA, molibdeno.\n\nGli umici lavorano sul suolo: struttura, capacità di scambio cationico, nutrienti trattenuti vicino alla radice. Gli aminoacidi lavorano sulla pianta: per il produttore stimolano le radici e riducono lo stress da trapianto. Fosforo e potassio alti danno il resto all'avvio.\n\n💧 Dose sulle orticole (da etichetta)\n• Al suolo: 15–20 kg/ha una volta prima del trapianto (1,5–2 kg ogni 1.000 m²)\n• In fertirrigazione: 2–4 kg/ha, 2–5 volte prima e durante il ciclo\n\n💡 Con 2 kg su 1.000 m² porti 580 g di estratti umici e 440 g di aminoacidi liberi (calcolo dalla composizione). Su lattuga iceberg, in prove del produttore, +18% di peso medio del cespo.\n\n⚠️ Non in vasca con nitrato di calcio, rame, zolfo, prodotti acidi o oli minerali.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #trapianto #radici #serra #vittoria",
+ "id": "turbo_root"
+}

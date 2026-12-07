@@ -7,20 +7,20 @@
   "mittex",
   "hisense_trp"
  ],
- "larghezza_foto": 430,
+ "larghezza_foto": 500,
  "copertina": {
   "tag": "Serra · Radici · Biologico",
   "titolo": "Trichoderma sì.<br><em>Ma quale?</em>",
   "sotto": "Stesso nome in tre prodotti: <span>un fungicida, un inoculo e un filtrato.</span>",
   "box": "Cosa c'è dentro davvero e quando usarli. Scorri.",
-  "larghezza_media": 430
+  "larghezza_media": 500
  },
  "slide": [
   {
    "tipo": "confronto",
    "tag": "Cosa c'è dentro",
    "titolo": "Stesso nome,<br><em>tre cose diverse.</em>",
-   "altezza_foto": 250,
+   "altezza_foto": 380,
    "colonne": [
     {
      "nome": "T34 Biocontrol",
