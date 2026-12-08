@@ -7,39 +7,65 @@
   "protamin_cu",
   "cubico"
  ],
- "larghezza_foto": 590,
+ "larghezza_foto": 520,
  "copertina": {
   "tag": "Serra · Foglia · Nutrizione",
-  "titolo": "È tutto rame?<br><em>Sì. Ma non<br>è lo stesso.</em>",
-  "sotto": "Tre concimi al rame: <span>cosa cambia davvero.</span>",
-  "box": "Cosa c'è dentro, come lavora e quanto se ne usa. Scorri.",
-  "larghezza_media": 590
+  "titolo": "È tutto rame?<br><em>Non è lo stesso.</em>",
+  "sotto": "Kodens, Protamin e Cubico: <span>spiegati semplice.</span>",
+  "box": "Quanto rame porti e quale scegliere. Scorri.",
+  "sopra": true
  },
  "slide": [
   {
+   "tipo": "schede",
+   "tag": "Prima di tutto",
+   "titolo": "Perché il rame<br><em>si lega a qualcosa.</em>",
+   "voci": [
+    [
+     "🌿",
+     "Alla pianta serve",
+     "Lavora negli enzimi della fotosintesi e aiuta a fare tessuti più robusti. Ne basta poco."
+    ],
+    [
+     "⚡",
+     "Da solo è troppo reattivo",
+     "Il rame libero reagisce subito: con l'acqua dura si blocca, sulla foglia giovane può bruciare."
+    ],
+    [
+     "🔗",
+     "Il legante è il suo “guscio”",
+     "Decide quanto entra in fretta, quanto è delicato sulla foglia e se può andare anche alla radice."
+    ]
+   ],
+   "chiusa": "Stesso rame, guscio diverso: per questo i tre prodotti non sono uguali.",
+   "fonte": ""
+  },
+  {
    "tipo": "confronto",
    "tag": "Cosa c'è dentro",
-   "titolo": "Tre rami,<br><em>tre leganti.</em>",
-   "altezza_foto": 340,
+   "titolo": "Tre rami,<br><em>tre gusci.</em>",
+   "altezza_foto": 330,
    "colonne": [
     {
-     "nome": "Kodens Cu 12-6",
+     "nome": "Kodens",
      "foto": "kodens",
      "righe": [
-      "Polvere solubile",
-      "Rame 12% legato all'acido gluconico",
-      "Con boro 0,3% e zolfo",
-      "Sulla foglia"
+      "Polvere da sciogliere",
+      "Il più carico: 12% di rame",
+      "Guscio: acido gluconico",
+      "Entra dalla foglia",
+      "In più: boro e zolfo"
      ]
     },
     {
-     "nome": "Protamin Cu 62",
+     "nome": "Protamin",
      "foto": "protamin",
      "righe": [
-      "Liquido in sospensione",
-      "Rame 6,2% legato alle proteine",
-      "Con azoto organico 3%",
-      "Foglia o fertirrigazione"
+      "Liquido",
+      "Rame 6,2%",
+      "Guscio: proteine",
+      "Foglia o fertirrigazione",
+      "In più: azoto organico 3%"
      ]
     },
     {
@@ -47,9 +73,10 @@
      "foto": "cubico",
      "righe": [
       "Liquido",
-      "Rame tutto complessato",
-      "Acido gluconico e acidi poliidrossicarbossilici",
-      "Foglia o radice"
+      "Rame tutto legato",
+      "Guscio: gluconico e acidi organici",
+      "Foglia o radice",
+      "In più: si miscela con molti fitosanitari"
      ]
     }
    ],
@@ -57,65 +84,65 @@
   },
   {
    "tipo": "schede",
-   "tag": "Come lavora",
-   "titolo": "Il legante<br><em>fa la differenza.</em>",
-   "voci": [
-    [
-     "🍬",
-     "Gluconato: entra e si muove",
-     "Kodens e Cubico: il rame legato a un derivato dello zucchero viene assorbito in fretta e si sposta nella pianta, secondo i produttori."
-    ],
-    [
-     "🧬",
-     "Proteine: rame che viaggia",
-     "Protamin: il rame legato al carniccio fluido ha azione veicolante e porta azoto organico e carbonio organico al 10%."
-    ],
-    [
-     "🛡️",
-     "E il rame dei fungicidi?",
-     "Solfato, ossicloruro e idrossido restano sulla foglia come barriera contro le spore: è un altro lavoro."
-    ]
-   ],
-   "chiusa": "Nutrire la pianta o fermare la malattia: sono due mestieri diversi.",
-   "fonte": "Caratteristiche dalle etichette e dalle schede dei produttori."
-  },
-  {
-   "tipo": "schede",
-   "tag": "Dosi da etichetta",
-   "titolo": "Quanto<br><em>se ne usa.</em>",
+   "tag": "Calcolo dalle etichette",
+   "titolo": "Quanto rame<br><em>porti davvero.</em>",
    "voci": [
     [
      "🧂",
      "Kodens Cu 12-6",
-     "Fogliare 1–1,5 kg/ha, nelle ore fresche. Mai in fioritura né su colture sensibili al rame."
+     "1–1,5 kg/ha sulla foglia: 120–180 g di rame per ettaro a passaggio."
     ],
     [
      "💧",
      "Protamin Cu 62",
-     "In serra, in fertirrigazione: 1–1,5 l ogni 1.000 m², secondo necessità."
+     "In serra 1–1,5 l ogni 1.000 m² in fertirrigazione: circa 0,8–1,2 kg di rame per ettaro."
     ],
     [
      "🍃",
      "Cubico",
-     "Orticole: 2–3 l/ha sulla foglia (0,3–0,5 l/hl) oppure alla radice."
+     "2–3 l/ha sulla foglia (0,3–0,5 l/hl) o alla radice: la scheda non dichiara la percentuale di rame."
     ]
    ],
-   "fonte": "Dosi da etichette, Prontuario e scheda del produttore."
+   "chiusa": "Sulla foglia ne basta poco; dalla radice serve di più, perché una parte resta nel terreno.",
+   "fonte": "Dosi da etichette e scheda; rame per ettaro calcolato (Kodens 12%, Protamin 83,1 g/l)."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Quale scegliere",
+   "titolo": "Se ti serve…<br><em>scegli questo.</em>",
+   "voci": [
+    [
+     "🧂",
+     "Rame sulla foglia, concentrato",
+     "Kodens Cu 12-6: poca dose, entra in fretta, porta anche boro. Ore fresche, mai in fioritura."
+    ],
+    [
+     "💧",
+     "Rame dalla radice, con azoto",
+     "Protamin Cu 62: va in fertirrigazione e porta anche azoto organico e carbonio."
+    ],
+    [
+     "🍃",
+     "Un liquido da mettere in vasca",
+     "Cubico: si miscela con fertilizzanti, biostimolanti e molti fitosanitari. Mai con prodotti molto acidi o alcalini."
+    ]
+   ],
+   "fonte": "Impieghi e avvertenze da etichette, Prontuario e scheda del produttore."
   },
   {
    "tipo": "sapevi",
    "titolo": "Concime al rame o fungicida al rame?",
-   "grande": "Questi tre nutrono: non sono registrati per curare peronospora o batteriosi.",
+   "grande": "Questi tre nutrono la pianta: non sono registrati per curare peronospora o batteriosi.",
    "piccolo": "Per la difesa serve un fungicida registrato, come King 360 HP (rame da solfato tribasico 24%).",
    "punti": [
-    "Il limite di 28 kg di rame per ettaro in 7 anni riguarda i fungicidi rameici (Reg. UE 2018/1981)",
-    "Cubico: niente prodotti fortemente acidi o alcalini nella stessa vasca",
-    "Kodens: ore fresche, mai in fioritura"
+    "Il fungicida resta sulla foglia come barriera contro le spore: è un altro lavoro",
+    "Per i fungicidi rameici il limite è 28 kg di rame per ettaro in 7 anni (Reg. UE 2018/1981)",
+    "Rame e fioritura non vanno d'accordo: leggi sempre l'epoca in etichetta"
    ],
-   "chiusa": "Prima di scegliere, chiediti: devo nutrire o devo difendere?",
+   "chiusa": "Prima chiediti: devo nutrire o devo difendere?",
    "fonte": "Etichette e Prontuario; Regolamento di esecuzione (UE) 2018/1981."
   }
  ],
- "didascalia": "È tutto rame? Sì. Ma non è lo stesso. 🟠\n\nKodens Cu 12-6, Protamin Cu 62 e Cubico portano tutti rame alla pianta, ma con un legante diverso, e il legante cambia il lavoro.\n\n🧂 Kodens Cu 12-6: polvere solubile, rame 12% legato all'acido gluconico, con boro e zolfo. Sulla foglia, 1–1,5 kg/ha, nelle ore fresche e mai in fioritura.\n🧬 Protamin Cu 62: rame 6,2% legato alle proteine del carniccio fluido, con azoto organico 3%. In serra in fertirrigazione, 1–1,5 l ogni 1.000 m².\n🍃 Cubico: rame tutto complessato con acido gluconico e acidi poliidrossicarbossilici. 2–3 l/ha, sulla foglia o alla radice.\n\n💡 Sono concimi: nutrono, non sono registrati per curare peronospora o batteriosi. Per la difesa serve un fungicida rameico registrato, come King 360 HP, e per quelli vale il limite di 28 kg di rame per ettaro in 7 anni.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #rame #serra #nutrizione #vittoria",
+ "didascalia": "È tutto rame? Sì. Ma non è lo stesso. 🟠\n\nIl rame da solo è troppo reattivo: con l'acqua dura si blocca e sulla foglia giovane può bruciare. Per questo nei concimi è sempre legato a qualcosa, una specie di guscio, e il guscio decide quanto entra in fretta, quanto è delicato e se può andare anche alla radice.\n\n🧂 Kodens Cu 12-6: polvere, il più carico (rame 12%), legato all'acido gluconico, con boro e zolfo. Sulla foglia 1–1,5 kg/ha: 120–180 g di rame per ettaro a passaggio. Ore fresche, mai in fioritura.\n💧 Protamin Cu 62: liquido, rame 6,2% legato alle proteine, con azoto organico 3%. In serra in fertirrigazione 1–1,5 l ogni 1.000 m²: circa 0,8–1,2 kg di rame per ettaro.\n🍃 Cubico: liquido, rame tutto legato con acido gluconico e acidi organici. 2–3 l/ha sulla foglia o alla radice; si miscela con fertilizzanti, biostimolanti e molti fitosanitari.\n\n💡 Sono concimi: nutrono, non sono registrati per curare peronospora o batteriosi. Per la difesa serve un fungicida rameico registrato, come King 360 HP.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #rame #serra #nutrizione #vittoria",
  "id": "rame_confronto"
 }

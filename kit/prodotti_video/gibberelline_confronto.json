@@ -9,12 +9,36 @@
  "larghezza_foto": 440,
  "copertina": {
   "tag": "Fioritura · Serra · Pezzatura",
-  "titolo": "Gibberelline:<br><em>allegare e<br>far crescere.</em>",
-  "sotto": "Spray Dünger Global HD e Fengib: <span>stessa idea, due strade.</span>",
-  "box": "Cosa c'è dentro, come lavora e come si usa. Scorri.",
-  "larghezza_media": 440
+  "titolo": "Allega e ingrossa:<br><em>due prodotti.</em>",
+  "sotto": "Spray Dünger e Fengib: <span>spiegati semplice.</span>",
+  "box": "Come lavorano e come si usano. Scorri.",
+  "sopra": true
  },
  "slide": [
+  {
+   "tipo": "schede",
+   "tag": "Prima di tutto",
+   "titolo": "Due ormoni,<br><em>due lavori.</em>",
+   "voci": [
+    [
+     "🔑",
+     "L'auxina accende",
+     "Dà al fiore il segnale per diventare frutto: è l'allegagione."
+    ],
+    [
+     "📏",
+     "La gibberellina fa crescere",
+     "Allunga e moltiplica le cellule del frutto appena allegato: da qui arriva la pezzatura."
+    ],
+    [
+     "🤝",
+     "Insieme si completano",
+     "Una fa partire il frutto, l'altra lo fa ingrossare: per questo i due prodotti le hanno entrambe."
+    ]
+   ],
+   "chiusa": "Non sono concimi: sono segnali, e contano dose e momento.",
+   "fonte": ""
+  },
   {
    "tipo": "confronto",
    "tag": "Cosa c'è dentro",
@@ -22,11 +46,12 @@
    "altezza_foto": 380,
    "colonne": [
     {
-     "nome": "Spray Dünger Global HD",
+     "nome": "Spray Dünger",
      "foto": "spraydunger",
      "righe": [
       "Gibberellina 0,15% e NAA 0,3%",
-      "Solo in serra, in manichetta",
+      "Solo in serra",
+      "Con l'acqua della manichetta",
       "Pomodoro e melanzana",
       "Carenza 14 giorni"
      ]
@@ -36,37 +61,14 @@
      "foto": "fengib",
      "righe": [
       "Gibberellina 0,5% e MCPA 1%",
-      "Sulla foglia, solo sui grappoli fiorali",
+      "Sulla foglia",
+      "Solo sui grappoli fiorali",
       "Pomodoro, melanzana e peperone",
       "Carenza 20 giorni"
      ]
     }
    ],
    "fonte": "Composizioni, impieghi e carenze dalle etichette autorizzate."
-  },
-  {
-   "tipo": "schede",
-   "tag": "Come agisce",
-   "titolo": "Due ormoni,<br><em>due lavori.</em>",
-   "voci": [
-    [
-     "🌸",
-     "L'auxina fa allegare",
-     "NAA in Spray Dünger, MCPA in Fengib: danno al fiore il segnale per diventare frutto."
-    ],
-    [
-     "📏",
-     "La gibberellina fa crescere",
-     "Allunga e moltiplica le cellule del frutto appena allegato: è da qui che arriva la pezzatura."
-    ],
-    [
-     "💧",
-     "Dalla radice o sul grappolo",
-     "Spray Dünger arriva con l'acqua della manichetta; Fengib si spruzza solo sui grappoli fiorali."
-    ]
-   ],
-   "chiusa": "Insieme lavorano meglio: uno allega, l'altro fa ingrossare.",
-   "fonte": "Impieghi dalle etichette autorizzate."
   },
   {
    "tipo": "schede",
@@ -86,10 +88,61 @@
     [
      "🍆",
      "Fengib su melanzana e peperone",
-     "30–50 ml/hl a inizio fioritura, poi un secondo passaggio dopo 10 giorni. Nelle ore fresche."
+     "30–50 ml/hl a inizio fioritura, poi un secondo passaggio dopo 10 giorni."
     ]
    ],
    "fonte": "Dosi dalle etichette autorizzate."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Quale scegliere",
+   "titolo": "Se tratti…<br><em>scegli questo.</em>",
+   "voci": [
+    [
+     "💧",
+     "Con la manichetta",
+     "Spray Dünger: arriva a tutte le piante con l'acqua, senza entrare in serra con la pompa."
+    ],
+    [
+     "🎯",
+     "Con la pompa, fiore per fiore",
+     "Fengib: lo metti dove serve, sul grappolo, nel momento giusto della fioritura."
+    ],
+    [
+     "📅",
+     "Vicino alla raccolta",
+     "Guarda la carenza: 14 giorni Spray Dünger, 20 giorni Fengib."
+    ]
+   ],
+   "fonte": "Impieghi e carenze dalle etichette autorizzate."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Errori da evitare",
+   "titolo": "Dove si<br><em>sbaglia.</em>",
+   "voci": [
+    [
+     "🚫",
+     "Mescolare Spray Dünger",
+     "Per etichetta si usa da solo, sia in manichetta sia sulla foglia."
+    ],
+    [
+     "🧪",
+     "Fengib con i prodotti sbagliati",
+     "Niente fosetil-alluminio e niente aminoacidi nella stessa vasca; sì a un bagnante."
+    ],
+    [
+     "🌡️",
+     "Trattare col caldo",
+     "Ore fresche: per Spray Dünger l'etichetta indica tra 15 e 25 °C."
+    ],
+    [
+     "💦",
+     "Poca acqua in manichetta",
+     "Spray Dünger vuole almeno 10.000–15.000 l per ettaro, per arrivare uniforme a tutte le piante."
+    ]
+   ],
+   "fonte": "Avvertenze dalle etichette autorizzate."
   },
   {
    "tipo": "sapevi",
@@ -97,14 +150,14 @@
    "grande": "È un'auxina sintetica che, a dosi molto più alte, si usa come diserbante.",
    "piccolo": "Per questo contano dose e bersaglio: l'etichetta lo vuole solo sui grappoli fiorali, nelle ore fresche.",
    "punti": [
-    "Spray Dünger si usa da solo, senza altri prodotti nella stessa vasca",
-    "Fengib: niente fosetil-alluminio e niente aminoacidi in vasca, sì a un bagnante",
-    "Carenza: 14 giorni Spray Dünger, 20 giorni Fengib"
+    "Non bagnare apici e foglie giovani più del necessario",
+    "Rispetta la dose: più ormone non vuol dire frutto più grande",
+    "Su varietà nuove prova prima su poche piante"
    ],
-   "chiusa": "Più ormone non vuol dire frutto più grande: conta la dose giusta al momento giusto.",
-   "fonte": "Composizione, miscele e carenze dalle etichette autorizzate."
+   "chiusa": "La dose giusta al momento giusto fa la pezzatura.",
+   "fonte": "Composizione e impieghi dalle etichette autorizzate."
   }
  ],
- "didascalia": "Gibberelline: allegare e far crescere. 🍅\n\nSpray Dünger Global HD e Fengib mettono insieme due ormoni. L'auxina (NAA nel primo, MCPA nel secondo) dà al fiore il segnale per diventare frutto; la gibberellina allunga e moltiplica le cellule del frutto appena allegato, e da lì arriva la pezzatura.\n\n💧 Spray Dünger Global HD (gibberellina 0,15%, NAA 0,3%): solo in serra, in manichetta. 0,75–1 l/ha, 2–3 volte tra una settimana prima della fioritura e l'ingrossamento. Carenza 14 giorni.\n🍅 Fengib (gibberellina 0,5%, MCPA 1%): sulla foglia, solo sui grappoli fiorali. Pomodoro 30–40 ml/hl a inizio fioritura; melanzana e peperone 30–50 ml/hl, ripetuto dopo 10 giorni. Carenza 20 giorni.\n\n💡 Il MCPA di Fengib è un'auxina sintetica che a dosi molto più alte si usa come diserbante: per questo dose e bersaglio vanno rispettati alla lettera.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #pomodoro #serra #fitoregolatori #vittoria",
+ "didascalia": "Allegare e far crescere: due ormoni, due prodotti. 🍅\n\nL'auxina accende: dà al fiore il segnale per diventare frutto. La gibberellina fa crescere: allunga e moltiplica le cellule del frutto appena allegato, e da lì arriva la pezzatura. Spray Dünger Global HD e Fengib le hanno entrambe, ma si usano in modo diverso.\n\n💧 Spray Dünger Global HD (gibberellina 0,15% + NAA 0,3%): solo in serra, con l'acqua della manichetta. 0,75–1 l/ha, 2–3 volte tra una settimana prima della fioritura e l'ingrossamento, con almeno 10.000–15.000 l d'acqua per ettaro. Si usa da solo. Carenza 14 giorni.\n🍅 Fengib (gibberellina 0,5% + MCPA 1%): con la pompa, solo sui grappoli fiorali. Pomodoro 30–40 ml/hl a inizio fioritura; melanzana e peperone 30–50 ml/hl, ripetuto dopo 10 giorni. Niente fosetil-alluminio né aminoacidi in vasca. Carenza 20 giorni.\n\n💡 Il MCPA di Fengib è un'auxina sintetica che a dosi molto più alte si usa come diserbante: dose e bersaglio vanno rispettati alla lettera.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #pomodoro #serra #fitoregolatori #vittoria",
  "id": "gibberelline_confronto"
 }

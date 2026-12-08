@@ -216,7 +216,12 @@ def html_carosello(u):
         if s["tipo"] == "copertina":
             if i != 0:
                 raise ValueError("la copertina deve essere la prima slide")
-            if s.get("foto"):
+            st_top = ' style="flex-direction:column;gap:26px"' if s.get("sopra") else ""
+            st_txt = ' style="flex:none"' if s.get("sopra") else ""
+            sopra = s.get("sopra")  # titolo in alto a tutta larghezza, prodotti grandi sotto (Valerio 8/12)
+            if s.get("foto") and sopra:
+                media = (f'<div class="cvmedia" style="width:100%;flex:1;min-height:0"><img class="sh" src="{_foto(s["foto"])}" style="height:100%;object-fit:contain"></div>')
+            elif s.get("foto"):
                 media = (f'<div class="cvmedia" style="width:{s.get("larghezza_foto", 420)}px"><img class="sh" src="{_foto(s["foto"])}"></div>')
             elif s.get("emoji"):
                 media = f'<div class="cvmedia" style="width:300px"><span style="font-size:230px;line-height:1">{s["emoji"]}</span></div>'
@@ -224,7 +229,7 @@ def html_carosello(u):
                 media = ""
             out.append(
                 f'<div class="s" style="{_vars(u["colore"])}"><div class="tag"><span class="dot"></span>{s.get("tag", arg)}</div>{head}'
-                f'<div class="cv"><div class="cvtop"><div class="cvtxt fitbox" data-min="0.62" data-max="1.12"><div class="zz">'
+                f'<div class="cv"><div class="cvtop"{st_top}><div class="cvtxt fitbox"{st_txt} data-min="0.62" data-max="1.12"><div class="zz">'
                 f'<h1>{s["titolo"]}</h1><div class="cvsub">{s["sotto"]}</div></div></div>{media}</div>'
                 f'<div class="cvbox scuro">{s["box"]}</div><div class="swipe">scorri →</div></div></div>')
             continue

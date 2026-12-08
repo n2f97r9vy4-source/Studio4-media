@@ -10,35 +10,61 @@
  "larghezza_foto": 500,
  "copertina": {
   "tag": "Fioritura · Serra · Allegagione",
-  "titolo": "Stessa auxina,<br><em>tre bottiglie<br>diverse.</em>",
-  "sotto": "Ultrastim 312, Auxiger LG e Frooti: <span>c'è NAA in tutti e tre.</span>",
-  "box": "Cosa c'è dentro, cosa fa e dove si può usare. Scorri.",
-  "larghezza_media": 500
+  "titolo": "Fiori sì, frutti no?<br><em>Quale auxina usare.</em>",
+  "sotto": "Ultrastim, Auxiger e Frooti: <span>spiegati semplice.</span>",
+  "box": "Cosa cambia e gli errori da evitare. Scorri.",
+  "sopra": true
  },
  "slide": [
+  {
+   "tipo": "schede",
+   "tag": "Prima di tutto",
+   "titolo": "Perché d'inverno<br><em>il frutto non allega.</em>",
+   "voci": [
+    [
+     "🌡️",
+     "Il polline soffre il freddo",
+     "Con le notti fredde il polline è poco fertile e il fiore non viene fecondato bene."
+    ],
+    [
+     "🌸",
+     "Il fiore aspetta un segnale",
+     "Quando è fecondato, sono i semi a produrre l'auxina che dice al frutto: cresci."
+    ],
+    [
+     "💧",
+     "L'auxina dà il segnale da fuori",
+     "Il frutto allega anche senza una buona fecondazione: per questo d'inverno si usa in serra."
+    ]
+   ],
+   "chiusa": "Non è un concime: è un segnale ormonale, e la dose conta molto.",
+   "fonte": ""
+  },
   {
    "tipo": "confronto",
    "tag": "Cosa c'è dentro",
    "titolo": "Stessa molecola,<br><em>usi diversi.</em>",
-   "altezza_foto": 340,
+   "altezza_foto": 330,
    "colonne": [
     {
-     "nome": "Ultrastim 312",
+     "nome": "Ultrastim",
      "foto": "ultrastim",
      "righe": [
       "NAA 0,61% e NAD 1,61%",
-      "In manichetta e sulla foglia",
+      "In manichetta, a ogni ciclo d'acqua",
+      "Sulla foglia una volta sola",
       "Ortaggi in serra",
       "Carenza 3 giorni"
      ]
     },
     {
-     "nome": "Auxiger LG",
+     "nome": "Auxiger",
      "foto": "auxiger",
      "righe": [
       "NAA 0,6% e NAD 1,5%",
-      "Sulla foglia e alla radice",
-      "Ortaggi, anche dopo gelo o grandine",
+      "Sulla foglia a ogni fioritura",
+      "Oppure alla radice",
+      "Anche dopo gelo o grandine",
       "Carenza 7 giorni"
      ]
     },
@@ -47,37 +73,37 @@
      "foto": "frooti",
      "righe": [
       "NAA 7,8%",
-      "Sulla foglia",
-      "Solo melo e pero, anticascola",
-      "Carenza 7 giorni"
+      "13 volte più concentrato",
+      "Solo melo e pero",
+      "Tiene il frutto sul ramo",
+      "Non per gli ortaggi"
      ]
     }
    ],
-   "fonte": "Composizioni, impieghi e carenze dalle etichette autorizzate."
+   "fonte": "Composizioni, impieghi e carenze dalle etichette autorizzate; rapporto calcolato (7,8 ÷ 0,6)."
   },
   {
    "tipo": "schede",
-   "tag": "Come agisce",
-   "titolo": "Cosa fa<br><em>l'auxina.</em>",
+   "tag": "Due velocità",
+   "titolo": "NAA e NAD:<br><em>subito e dopo.</em>",
    "voci": [
     [
-     "🌸",
-     "Fa allegare anche col freddo",
-     "Quando il polline lavora poco, l'auxina dà al fiore il segnale per diventare frutto."
+     "⚡",
+     "NAA, l'effetto pronto",
+     "È la forma attiva: il fiore la sente subito."
     ],
     [
-     "⏱️",
-     "NAA e NAD",
-     "Il NAA agisce subito; il NAD, la sua forma ammidica, lavora più lento e allunga l'effetto."
+     "⏳",
+     "NAD, l'effetto lungo",
+     "È la forma ammidica: la pianta la trasforma piano piano, quindi copre più giorni."
     ],
     [
-     "🍎",
-     "Sul melo fa un altro lavoro",
-     "Frooti, dall'allegagione alla maturazione, tiene il frutto attaccato al ramo: è un anticascola."
+     "🤝",
+     "Per questo sono in coppia",
+     "Ultrastim e Auxiger le mettono insieme: risposta pronta e copertura più lunga sui fiori che si aprono dopo."
     ]
    ],
-   "chiusa": "Stessa molecola, ma dose e coltura cambiano il risultato.",
-   "fonte": "Impieghi dalle etichette autorizzate."
+   "fonte": "Composizioni dalle etichette."
   },
   {
    "tipo": "schede",
@@ -87,7 +113,7 @@
     [
      "💧",
      "Ultrastim 312",
-     "In manichetta 900 ml/ha dalla prima fioritura, ogni 7–10 giorni d'inverno, massimo 6 volte. Sulla foglia una sola volta: 300 ml/ha (50 ml/hl)."
+     "In manichetta 900 ml/ha dalla prima fioritura, ogni 7–10 giorni d'inverno, massimo 6 volte. Sulla foglia una volta sola: 300 ml/ha (50 ml/hl)."
     ],
     [
      "🍃",
@@ -97,25 +123,53 @@
     [
      "🍐",
      "Frooti",
-     "Melo e pero: 0,2 l/ha, massimo 2 volte a 10 giorni. Sugli ortaggi non è autorizzato."
+     "Solo melo e pero: 0,2 l/ha, massimo 2 volte a 10 giorni."
     ]
    ],
    "fonte": "Dosi dalle etichette autorizzate."
   },
   {
+   "tipo": "schede",
+   "tag": "Errori da evitare",
+   "titolo": "Dove si<br><em>sbaglia.</em>",
+   "voci": [
+    [
+     "🚫",
+     "Mescolarli con altro",
+     "Tutti e tre, per etichetta, si usano da soli: niente concimi o fitosanitari nella stessa vasca."
+    ],
+    [
+     "🌡️",
+     "Trattare col caldo",
+     "Ore fresche, tra 15 e 25 °C: con il caldo la foglia giovane può soffrire."
+    ],
+    [
+     "📈",
+     "Aumentare la dose",
+     "Più ormone non vuol dire più frutti: frutti e foglie giovani possono deformarsi."
+    ],
+    [
+     "🍐",
+     "Usare Frooti in serra",
+     "È autorizzato solo su melo e pero."
+    ]
+   ],
+   "fonte": "Avvertenze dalle etichette autorizzate."
+  },
+  {
    "tipo": "sapevi",
    "titolo": "Ultrastim e Auxiger sono quasi gemelli.",
    "grande": "Stessa coppia di molecole: NAA circa 0,6% e NAD circa 1,5–1,6%.",
-   "piccolo": "Cambia il modo d'uso in etichetta: manichetta per Ultrastim, foglia e radice per Auxiger.",
+   "piccolo": "Cambia come li usi: Ultrastim soprattutto in manichetta, Auxiger sulla foglia o alla radice.",
    "punti": [
-    "Tutti e tre si usano da soli, senza altri prodotti nella stessa vasca",
-    "Ore fresche, tra 15 e 25 °C",
-    "Frooti ha 13 volte più NAA ed è solo per melo e pero"
+    "In manichetta raggiungi tutte le piante con l'acqua di irrigazione",
+    "Sulla foglia colpisci il fiore nel momento giusto",
+    "Auxiger ha anche l'uso dopo gelo o grandine, entro 24 ore"
    ],
-   "chiusa": "Prima della dose, leggi la coltura in etichetta.",
-   "fonte": "Composizioni e avvertenze dalle etichette; rapporto calcolato (7,8 ÷ 0,6)."
+   "chiusa": "Scegli in base a come tratti, non al nome.",
+   "fonte": "Composizioni e impieghi dalle etichette autorizzate."
   }
  ],
- "didascalia": "Stessa auxina, tre bottiglie diverse. 🌸\n\nUltrastim 312, Auxiger LG e Frooti contengono tutti NAA, un'auxina sintetica. Quando in serra fa freddo e il polline lavora poco, l'auxina dà al fiore il segnale per diventare frutto.\n\n💧 Ultrastim 312 (NAA 0,61%, NAD 1,61%): in manichetta 900 ml/ha dalla prima fioritura, ogni 7–10 giorni d'inverno, massimo 6 volte. Carenza 3 giorni.\n🍃 Auxiger LG (NAA 0,6%, NAD 1,5%): sulla foglia 50–70 ml/hl a ogni fioritura, oppure 2 l/ha alla radice. Carenza 7 giorni.\n🍐 Frooti (NAA 7,8%): solo melo e pero, come anticascola. Sugli ortaggi non è autorizzato.\n\n💡 Ultrastim e Auxiger sono quasi gemelli nella composizione: cambia il modo d'uso in etichetta. Tutti e tre vanno usati da soli, nelle ore fresche.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #allegagione #serra #fitoregolatori #vittoria",
+ "didascalia": "Fiori sì, frutti no? 🌸\n\nD'inverno in serra il polline soffre il freddo: il fiore non viene fecondato bene e il frutto non parte, perché è il seme fecondato a produrre l'auxina che dice al frutto di crescere. Un'auxina data da fuori fa allegare anche senza una buona fecondazione.\n\nUltrastim 312, Auxiger LG e Frooti contengono tutti NAA, ma non sono intercambiabili.\n💧 Ultrastim 312 (NAA 0,61% + NAD 1,61%): in manichetta 900 ml/ha dalla prima fioritura, ogni 7–10 giorni d'inverno, massimo 6 volte. Carenza 3 giorni.\n🍃 Auxiger LG (NAA 0,6% + NAD 1,5%): sulla foglia 50–70 ml/hl a ogni fioritura, oppure 2 l/ha alla radice. Carenza 7 giorni.\n🍐 Frooti (NAA 7,8%, 13 volte più concentrato): solo melo e pero, come anticascola. Sugli ortaggi non è autorizzato.\n\n⏳ NAA lavora subito, NAD più lentamente: insieme danno una risposta pronta e una copertura più lunga.\n⚠️ Tutti e tre da soli in vasca, nelle ore fresche (15–25 °C). Più dose non vuol dire più frutti.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #allegagione #serra #pomodoro #vittoria",
  "id": "naa_confronto"
 }
