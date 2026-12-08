@@ -12,9 +12,9 @@
  "copertina": {
   "tag": "Serie fungicidi · 2 di 4",
   "titolo": "Citotropici:<br><em>entrano nella foglia.</em>",
-  "sotto": "Mandipropamide, cimoxanil e azoxystrobin: <span>spiegati semplice.</span>",
+  "sotto": "Mandipropamide e azoxystrobin: <span>spiegati semplice.</span>",
   "box": "Cosa fanno dentro la foglia e che differenza c'è con lo scudo. Scorri.",
-  "emoji": "🍃"
+  "sopra": true
  },
  "slide": [
   {
@@ -49,7 +49,7 @@
    "tipo": "confronto",
    "tag": "Tre citotropici",
    "titolo": "Pergado, Shelter<br><em>e Ortiva.</em>",
-   "altezza_foto": 0,
+   "altezza_foto": 300,
    "colonne": [
     {
      "nome": "Pergado SC",
@@ -59,7 +59,8 @@
       "Si lega alle cere e passa nei tessuti",
       "60 ml/hl (0,6 l/ha)",
       "Ogni 7 gg, max 4 l'anno"
-     ]
+     ],
+     "foto": "pergado"
     },
     {
      "nome": "Shelter",
@@ -69,7 +70,8 @@
       "Entra in fretta, agisce sul micelio",
       "30–35 g/hl (300–330 g/ha)",
       "Con un prodotto di copertura"
-     ]
+     ],
+     "foto": "vuoto"
     },
     {
      "nome": "Ortiva",
@@ -79,7 +81,8 @@
       "Blocca la respirazione del fungo",
       "0,8–1 l/ha",
       "Ogni 7–10 gg, max 3 l'anno"
-     ]
+     ],
+     "foto": "ortiva"
     }
    ],
    "fonte": "Composizioni, dosi e limiti dalle etichette autorizzate. Dosi su pomodoro, campo e serra. Carenza 3 giorni per tutti e tre."
@@ -180,5 +183,6 @@
    "fonte": "Biologia di Pseudoperonospora cubensis; schede tecniche di mandipropamide."
   }
  ],
- "didascalia": "Fungicidi citotropici: entrano nella foglia. 🍃 (Serie fungicidi, 2 di 4)\n\nUn citotropico entra nella foglia e si distribuisce nei tessuti vicini. Con l'azione translaminare raggiunge anche la pagina inferiore, dove la peronospora delle cucurbitacee forma le spore. Dilava meno dello scudo di copertura, ma non viaggia nella pianta: le foglie nuove restano scoperte.\n\n🟣 Pergado SC (mandipropamide 23,3%): peronospora, in via preventiva. 60 ml/hl (0,6 l/ha), ogni 7 giorni, max 4 l'anno.\n🟣 Shelter (cimoxanil 45%): peronospora. 30–35 g/hl (300–330 g/ha) su pomodoro; meglio con un prodotto di copertura.\n🟣 Ortiva (azoxystrobin 23,2%): peronospora, oidio, alternaria. 0,8–1 l/ha, ogni 7–10 giorni, max 3 l'anno.\nCarenza 3 giorni per tutti e tre.\n\n⚠️ Ranman Top e Daramun (ciazofamid) non sono citotropici: agiscono a contatto, in preventivo.\n\n💡 Tre meccanismi diversi: alternali e annota il gruppo di ogni trattamento.\n\nNel prossimo video: i sistemici.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #fungicidi #serra #peronospora #vittoria"
+ "didascalia": "Fungicidi citotropici: entrano nella foglia. 🍃 (Serie fungicidi, 2 di 4)\n\nUn citotropico entra nella foglia e si distribuisce nei tessuti vicini. Con l'azione translaminare raggiunge anche la pagina inferiore, dove la peronospora delle cucurbitacee forma le spore. Dilava meno dello scudo di copertura, ma non viaggia nella pianta: le foglie nuove restano scoperte.\n\n🟣 Pergado SC (mandipropamide 23,3%): peronospora, in via preventiva. 60 ml/hl (0,6 l/ha), ogni 7 giorni, max 4 l'anno.\n🟣 Shelter (cimoxanil 45%): peronospora. 30–35 g/hl (300–330 g/ha) su pomodoro; meglio con un prodotto di copertura.\n🟣 Ortiva (azoxystrobin 23,2%): peronospora, oidio, alternaria. 0,8–1 l/ha, ogni 7–10 giorni, max 3 l'anno.\nCarenza 3 giorni per tutti e tre.\n\n⚠️ Ranman Top e Daramun (ciazofamid) non sono citotropici: agiscono a contatto, in preventivo.\n\n💡 Tre meccanismi diversi: alternali e annota il gruppo di ogni trattamento.\n\nNel prossimo video: i sistemici.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #fungicidi #serra #peronospora #vittoria",
+ "foto": "citotropici_duo"
 }
