@@ -1,0 +1,121 @@
+{
+ "colore": "verde",
+ "argomento": "Fitoregolatori",
+ "foto": "naa_tris",
+ "prodotti": [
+  "ultrastim",
+  "auxiger",
+  "frooti"
+ ],
+ "larghezza_foto": 420,
+ "copertina": {
+  "tag": "Fioritura · Serra · Allegagione",
+  "titolo": "Stessa auxina,<br><em>tre bottiglie<br>diverse.</em>",
+  "sotto": "Ultrastim 312, Auxiger LG e Frooti: <span>c'è NAA in tutti e tre.</span>",
+  "box": "Cosa c'è dentro, cosa fa e dove si può usare. Scorri.",
+  "larghezza_media": 420
+ },
+ "slide": [
+  {
+   "tipo": "confronto",
+   "tag": "Cosa c'è dentro",
+   "titolo": "Stessa molecola,<br><em>usi diversi.</em>",
+   "altezza_foto": 340,
+   "colonne": [
+    {
+     "nome": "Ultrastim 312",
+     "foto": "ultrastim",
+     "righe": [
+      "NAA 0,61% e NAD 1,61%",
+      "In manichetta e sulla foglia",
+      "Ortaggi in serra",
+      "Carenza 3 giorni"
+     ]
+    },
+    {
+     "nome": "Auxiger LG",
+     "foto": "auxiger",
+     "righe": [
+      "NAA 0,6% e NAD 1,5%",
+      "Sulla foglia e alla radice",
+      "Ortaggi, anche dopo gelo o grandine",
+      "Carenza 7 giorni"
+     ]
+    },
+    {
+     "nome": "Frooti",
+     "foto": "frooti",
+     "righe": [
+      "NAA 7,8%",
+      "Sulla foglia",
+      "Solo melo e pero, anticascola",
+      "Carenza 7 giorni"
+     ]
+    }
+   ],
+   "fonte": "Composizioni, impieghi e carenze dalle etichette autorizzate."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Come agisce",
+   "titolo": "Cosa fa<br><em>l'auxina.</em>",
+   "voci": [
+    [
+     "🌸",
+     "Fa allegare anche col freddo",
+     "Quando il polline lavora poco, l'auxina dà al fiore il segnale per diventare frutto."
+    ],
+    [
+     "⏱️",
+     "NAA e NAD",
+     "Il NAA agisce subito; il NAD, la sua forma ammidica, lavora più lento e allunga l'effetto."
+    ],
+    [
+     "🍎",
+     "Sul melo fa un altro lavoro",
+     "Frooti, dall'allegagione alla maturazione, tiene il frutto attaccato al ramo: è un anticascola."
+    ]
+   ],
+   "chiusa": "Stessa molecola, ma dose e coltura cambiano il risultato.",
+   "fonte": "Impieghi dalle etichette autorizzate."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Dosi da etichetta",
+   "titolo": "Come<br><em>si usano.</em>",
+   "voci": [
+    [
+     "💧",
+     "Ultrastim 312",
+     "In manichetta 900 ml/ha dalla prima fioritura, ogni 7–10 giorni d'inverno, massimo 6 volte. Sulla foglia una sola volta: 300 ml/ha (50 ml/hl)."
+    ],
+    [
+     "🍃",
+     "Auxiger LG",
+     "Sulla foglia 50–70 ml/hl a ogni fioritura. Alla radice 2 l/ha (200 ml ogni 1.000 m²) ogni 8–10 giorni."
+    ],
+    [
+     "🍐",
+     "Frooti",
+     "Melo e pero: 0,2 l/ha, massimo 2 volte a 10 giorni. Sugli ortaggi non è autorizzato."
+    ]
+   ],
+   "fonte": "Dosi dalle etichette autorizzate."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "Ultrastim e Auxiger sono quasi gemelli.",
+   "grande": "Stessa coppia di molecole: NAA circa 0,6% e NAD circa 1,5–1,6%.",
+   "piccolo": "Cambia il modo d'uso in etichetta: manichetta per Ultrastim, foglia e radice per Auxiger.",
+   "punti": [
+    "Tutti e tre si usano da soli, senza altri prodotti nella stessa vasca",
+    "Ore fresche, tra 15 e 25 °C",
+    "Frooti ha 13 volte più NAA ed è solo per melo e pero"
+   ],
+   "chiusa": "Prima della dose, leggi la coltura in etichetta.",
+   "fonte": "Composizioni e avvertenze dalle etichette; rapporto calcolato (7,8 ÷ 0,6)."
+  }
+ ],
+ "didascalia": "Stessa auxina, tre bottiglie diverse. 🌸\n\nUltrastim 312, Auxiger LG e Frooti contengono tutti NAA, un'auxina sintetica. Quando in serra fa freddo e il polline lavora poco, l'auxina dà al fiore il segnale per diventare frutto.\n\n💧 Ultrastim 312 (NAA 0,61%, NAD 1,61%): in manichetta 900 ml/ha dalla prima fioritura, ogni 7–10 giorni d'inverno, massimo 6 volte. Carenza 3 giorni.\n🍃 Auxiger LG (NAA 0,6%, NAD 1,5%): sulla foglia 50–70 ml/hl a ogni fioritura, oppure 2 l/ha alla radice. Carenza 7 giorni.\n🍐 Frooti (NAA 7,8%): solo melo e pero, come anticascola. Sugli ortaggi non è autorizzato.\n\n💡 Ultrastim e Auxiger sono quasi gemelli nella composizione: cambia il modo d'uso in etichetta. Tutti e tre vanno usati da soli, nelle ore fresche.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #allegagione #serra #fitoregolatori #vittoria",
+ "id": "naa_confronto"
+}

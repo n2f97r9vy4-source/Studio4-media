@@ -353,15 +353,14 @@
   },
   "auxiger": {
     "nome": "Auxiger LG",
-    "tipo": "allegante",
+    "tipo": "fitoregolatore (NAA 0,6%, NAD 1,5%)",
     "reg": "12114",
-    "fonte": "etichetta",
+    "fonte": "etichetta e Prontuario",
     "dosi": [
-      "50–70 ml/hl"
+      "50–70 ml/hl",
+      "2 l/ha"
     ],
-    "fatti": [
-      "a ogni nuova fioritura; carenza 7 giorni; si impiega da solo"
-    ],
+    "fatti": [],
     "foto": "auxiger"
   },
   "aximag": {
@@ -532,18 +531,14 @@
   },
   "cubico": {
     "nome": "Cubico",
-    "tipo": "concime a base di rame (gluconato)",
-    "reg": null,
-    "fonte": "etichetta",
+    "tipo": "concime: rame complessato al 100% (acido gluconico, acidi poliidrossicarbossilici)",
+    "reg": "",
+    "fonte": "scheda del produttore e Prontuario",
     "dosi": [
-      "200–400 ml/hl",
-      "2–3 l/ha"
+      "2–3 l/ha",
+      "0,3–0,5 l/hl"
     ],
-    "fatti": [
-      "Cu 6%, N 2,2%",
-      "stabilità pH 1–10",
-      "consentito in biologico"
-    ],
+    "fatti": [],
     "foto": "cubico"
   },
   "protamin": {
@@ -766,5 +761,65 @@
       "non associare a rame, oli minerali, calcio o prodotti alcalini"
     ],
     "foto": "hisense_trp"
+  },
+  "protamin_cu": {
+    "nome": "Protamin Cu 62",
+    "tipo": "concime organico azotato: carniccio fluido in sospensione con rame (N organico 3%, Cu 6,2%, C organico 10%)",
+    "reg": "",
+    "fonte": "etichetta (foto 8/12/2026) e Prontuario",
+    "dosi": [
+      "1–1,5 l/1000 m²",
+      "1–1,5 l/ha",
+      "10–15 l/ha"
+    ],
+    "fatti": [],
+    "foto": "protamin"
+  },
+  "ultrastim": {
+    "nome": "Ultrastim 312",
+    "tipo": "fitoregolatore (NAA 0,61%, NAD 1,61%)",
+    "reg": "10699",
+    "fonte": "etichetta e Prontuario",
+    "dosi": [
+      "900 ml/ha",
+      "300 ml/ha",
+      "50 ml/hl"
+    ],
+    "fatti": [],
+    "foto": "ultrastim"
+  },
+  "frooti": {
+    "nome": "Frooti",
+    "tipo": "fitoregolatore anticascola melo e pero (NAA 7,8%)",
+    "reg": "18302",
+    "fonte": "etichetta autorizzata 2/11/2023",
+    "dosi": [
+      "0,2 l/ha"
+    ],
+    "fatti": [],
+    "foto": "frooti"
+  },
+  "spraydunger": {
+    "nome": "Spray Dünger Global HD",
+    "tipo": "fitoregolatore (acido gibberellico 0,15%, NAA 0,3%)",
+    "reg": "10439",
+    "fonte": "etichetta e Prontuario",
+    "dosi": [
+      "0,75–1 l/ha"
+    ],
+    "fatti": [],
+    "foto": "spraydunger"
+  },
+  "fengib": {
+    "nome": "Fengib",
+    "tipo": "fitoregolatore (acido gibberellico 0,5%, MCPA 1%)",
+    "reg": "14582",
+    "fonte": "etichetta e Prontuario",
+    "dosi": [
+      "30–40 ml/hl",
+      "30–50 ml/hl"
+    ],
+    "fatti": [],
+    "foto": "fengib"
   }
 }
