@@ -26,7 +26,7 @@ bw = c.get("larghezza_foto", 330)
 cover = (f'<div class="s" style="{K._vars(u["colore"])}"><div class="tag"><span class="dot"></span>{c["tag"]}</div>'
          f'<img class="logo" src="{K.LOGO.as_uri()}"><div class="num">1/4</div>'
          f'<div class="txt" style="width:{920-bw-20}px">{righe}<div class="sub">{c["sotto"]}</div></div>'
-         f'<div class="bot" style="width:{bw}px"><img class="sh" src="{K._foto(u["foto"])}"></div>'
+         f'<div class="bot" style="width:{bw}px"><img class="sh" src="{K._foto(u.get("foto") or "ranman")}"></div>'
          f'<div class="box2 scuro">{c["box"]}</div><div class="sw">scorri →</div></div>')
 js = ""
 FIT = "async()=>{await document.fonts.ready;document.querySelectorAll('.l').forEach(e=>{e.style.display='inline-block';e.style.alignSelf='flex-start';let W=e.parentElement.clientWidth,f=+e.dataset.max;e.style.fontSize=f+'px';while(e.getBoundingClientRect().width>W&&f>40){f--;e.style.fontSize=f+'px'}});return 1}"

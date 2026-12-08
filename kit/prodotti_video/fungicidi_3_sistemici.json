@@ -1,0 +1,181 @@
+{
+ "id": "fungicidi_3_sistemici",
+ "colore": "arancio",
+ "argomento": "Fungicidi",
+ "foto": "sistemici_tris",
+ "prodotti": [
+  "cumeta",
+  "score25",
+  "dagonis",
+  "cidely"
+ ],
+ "copertina": {
+  "tag": "Serie fungicidi · 3 di 4",
+  "titolo": "Fungicidi sistemici:<br><em>viaggiano nella pianta.</em>",
+  "sotto": "Metalaxil-M, difenoconazolo e fluxapyroxad: <span>spiegati semplice.</span>",
+  "box": "Cosa fanno, contro cosa e perché non vanno mai lasciati soli. Scorri.",
+  "sopra": true
+ },
+ "slide": [
+  {
+   "tipo": "schede",
+   "tag": "Cosa vuol dire",
+   "titolo": "Sistemico:<br><em>viaggia con la linfa.</em>",
+   "voci": [
+    [
+     "🌱",
+     "Entra e si sposta",
+     "Viene assorbito dalla pianta e portato con la linfa: non resta dove cade lo spruzzo."
+    ],
+    [
+     "⬆️",
+     "Protegge la crescita nuova",
+     "Sale verso le foglie giovani: arriva dove lo scudo di copertura non c'è."
+    ],
+    [
+     "🩹",
+     "Può agire a infezione iniziata",
+     "Raggiunge il fungo già entrato nei tessuti, nei primi giorni: azione curativa precoce."
+    ],
+    [
+     "⚠️",
+     "Colpisce un punto solo",
+     "Per questo il fungo si abitua: va alternato e affiancato a un prodotto di copertura."
+    ]
+   ],
+   "fonte": "Schede tecniche dei principi attivi; linee guida sulla resistenza ai fungicidi."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Due nemici diversi",
+   "titolo": "Non sono<br><em>intercambiabili.</em>",
+   "voci": [
+    [
+     "💧",
+     "Peronospora e marciumi",
+     "Metalaxil-M, fosetil-Al, propamocarb: sono i sistemici contro gli oomiceti, come la peronospora."
+    ],
+    [
+     "🍄",
+     "Oidio, alternaria, cladosporiosi",
+     "Triazoli come il difenoconazolo e gli SDHI come il fluxapyroxad: sono i sistemici contro i funghi veri."
+    ],
+    [
+     "❌",
+     "Non si scambiano",
+     "La peronospora non produce gli steroli che i triazoli bloccano: contro di lei non servono."
+    ]
+   ],
+   "chiusa": "Prima si riconosce la malattia, poi si sceglie il sistemico.",
+   "fonte": "FRAC: metalaxil-M gruppo 4, fosetil-Al P07, difenoconazolo gruppo 3, fluxapyroxad gruppo 7."
+  },
+  {
+   "tipo": "confronto",
+   "tag": "Tre sistemici",
+   "titolo": "Cumeta, Score<br><em>e Dagonis.</em>",
+   "altezza_foto": 340,
+   "colonne": [
+    {
+     "nome": "Cumeta Flow",
+     "foto": "cumeta",
+     "righe": [
+      "Metalaxil-M 1,85% + rame",
+      "Peronospora, alternaria, batteriosi",
+      "4 l/ha, ogni 10–14 gg",
+      "Max 4 l'anno",
+      "Carenza 10 gg"
+     ]
+    },
+    {
+     "nome": "Score 25 EC",
+     "foto": "score25",
+     "righe": [
+      "Difenoconazolo 23,6%",
+      "Alternaria, cladosporiosi, oidio",
+      "40–50 ml/hl (0,4–0,5 l/ha)",
+      "Ogni 7 gg, max 3",
+      "Carenza 3 gg in serra"
+     ]
+    },
+    {
+     "nome": "Dagonis",
+     "foto": "dagonis",
+     "righe": [
+      "Difenoconazolo + fluxapyroxad",
+      "Oidio e alternaria",
+      "Oidio 60 ml/hl, alternaria 100 ml/hl",
+      "Ogni 7 gg, max 2 l'anno",
+      "Carenza 3 gg"
+     ]
+    }
+   ],
+   "fonte": "Composizioni, dosi e limiti dalle etichette autorizzate. Dosi su pomodoro, campo e serra."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Mai da soli",
+   "titolo": "Il sistemico<br><em>ha un partner.</em>",
+   "voci": [
+    [
+     "🤝",
+     "Cumeta Flow",
+     "Il metalaxil-M viaggia nella pianta e il rame copre la foglia: due meccanismi nello stesso flacone."
+    ],
+    [
+     "🛡️",
+     "Score 25 EC",
+     "L'etichetta raccomanda la miscela con un prodotto di copertura."
+    ],
+    [
+     "⚙️",
+     "Dagonis",
+     "Unisce due meccanismi: un triazolo e un SDHI, per limitare le resistenze."
+    ],
+    [
+     "🔄",
+     "Dopo Cumeta",
+     "Dopo l'ultimo trattamento passa entro 7 giorni a un fungicida con meccanismo diverso."
+    ]
+   ],
+   "fonte": "Indicazioni da etichette autorizzate."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Quale scegliere",
+   "titolo": "Il problema<br><em>decide il prodotto.</em>",
+   "voci": [
+    [
+     "💧",
+     "Peronospora",
+     "Un antiperonosporico sistemico come Cumeta Flow (metalaxil-M + rame)."
+    ],
+    [
+     "⚪",
+     "Oidio",
+     "Dagonis (60 ml/hl) oppure Cidely Top: difenoconazolo con ciflufenamid, 1 l/ha, max 2 trattamenti a 10 giorni."
+    ],
+    [
+     "🟤",
+     "Alternaria e cladosporiosi",
+     "Un triazolo come Score 25 EC, oppure Dagonis o Cidely Top."
+    ]
+   ],
+   "chiusa": "Sistemici contro oidio e alternaria: in preventivo o a primi sintomi.",
+   "fonte": "Avversità dalle etichette autorizzate; Cidely Top su pomodoro dalla 6ª foglia distesa."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "Guarda la carenza.",
+   "grande": "Cumeta Flow: carenza di 10 giorni sul pomodoro e di 15 sul cetriolo.",
+   "piccolo": "Contiene rame: tetto di 28 kg per ettaro in 7 anni (media 4 kg all'anno).",
+   "punti": [
+    "Cumeta: non trattare in fioritura",
+    "Cumeta: non con prodotti alcalini",
+    "Dagonis: evita miscele con prodotti in emulsione (EC/EW)"
+   ],
+   "chiusa": "Prima di raccogliere, conta i giorni di carenza.",
+   "fonte": "Etichette autorizzate; Reg. di esecuzione (UE) 2018/1981."
+  }
+ ],
+ "didascalia": "Fungicidi sistemici: viaggiano nella pianta. 🌱 (Serie fungicidi, 3 di 4)\n\nUn sistemico viene assorbito e portato con la linfa: protegge anche la crescita nuova e può agire a infezione iniziata. Ma colpisce un punto solo, quindi il fungo si abitua: vanno alternati e affiancati a un prodotto di copertura.\n\nSono due famiglie con nemici diversi. Contro la peronospora e i marciumi: metalaxil-M, fosetil-Al, propamocarb. Contro oidio, alternaria e cladosporiosi: triazoli (difenoconazolo) e SDHI (fluxapyroxad). La peronospora non produce gli steroli che i triazoli bloccano: non si scambiano.\n\n🟠 Cumeta Flow (metalaxil-M 1,85% + rame): peronospora, alternaria, batteriosi. 4 l/ha ogni 10–14 giorni, max 4 l'anno. Carenza 10 giorni sul pomodoro.\n🟠 Score 25 EC (difenoconazolo 23,6%): alternaria, cladosporiosi, oidio. 40–50 ml/hl (0,4–0,5 l/ha), ogni 7 giorni, max 3. Carenza 3 giorni in serra.\n🟠 Dagonis (difenoconazolo + fluxapyroxad): oidio 60 ml/hl, alternaria 100 ml/hl. Ogni 7 giorni, max 2 l'anno. Carenza 3 giorni.\nSul pomodoro c'è anche Cidely Top: 1 l/ha, max 2 trattamenti a 10 giorni.\n\n💡 Il sistemico ha sempre un partner. Prima di raccogliere, conta i giorni di carenza.\n\nNel prossimo video: i biologici.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #fungicidi #serra #peronospora #vittoria"
+}
