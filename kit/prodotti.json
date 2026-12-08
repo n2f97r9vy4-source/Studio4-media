@@ -301,7 +301,8 @@
     "reg": "11102",
     "fonte": "etichetta",
     "dosi": [
-      "1,5–7 l/ha"
+      "1,5–7 l/ha",
+      "1,5–3 l/ha"
     ],
     "fatti": [
       "eriofide rugginoso; 2–6 trattamenti ogni 7 giorni; carenza 3 giorni",
@@ -821,5 +822,30 @@
     ],
     "fatti": [],
     "foto": "fengib"
+  },
+  "king360": {
+    "nome": "King 360 HP",
+    "tipo": "fungicida rameico (rame da solfato tribasico 24%)",
+    "reg": "12738",
+    "fonte": "etichetta e Prontuario",
+    "dosi": [
+      "175–200 ml/hl",
+      "1–1,4 l/ha",
+      "1,4 l/ha"
+    ],
+    "fatti": [],
+    "foto": "king360"
+  },
+  "oroquin": {
+    "nome": "Oro-Quin",
+    "tipo": "fungicida-insetticida-acaricida (olio essenziale di arancio dolce 5,88%)",
+    "reg": "17932",
+    "fonte": "etichetta e Prontuario",
+    "dosi": [
+      "3–4 l/ha",
+      "400–600 ml/hl"
+    ],
+    "fatti": [],
+    "foto": "oroquin"
   }
 }

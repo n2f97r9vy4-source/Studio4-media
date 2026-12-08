@@ -1,0 +1,161 @@
+{
+ "colore": "verde",
+ "argomento": "Fungicidi",
+ "foto": "copertura_tris",
+ "prodotti": [
+  "king360",
+  "helio",
+  "oroquin"
+ ],
+ "copertina": {
+  "tag": "Serie fungicidi · 1 di 4",
+  "titolo": "Fungicidi di copertura:<br><em>lo scudo.</em>",
+  "sotto": "Rame, zolfo e olio di arancio: <span>spiegati semplice.</span>",
+  "box": "Come lavorano, quando usarli e i loro limiti. Scorri.",
+  "sopra": true
+ },
+ "slide": [
+  {
+   "tipo": "schede",
+   "tag": "Prima di tutto",
+   "titolo": "I fungicidi<br><em>in 4 famiglie.</em>",
+   "voci": [
+    [
+     "🛡️",
+     "Di copertura",
+     "Restano fuori, sulla foglia: fanno da scudo. Sono il tema di oggi."
+    ],
+    [
+     "🍃",
+     "Citotropici",
+     "Entrano nella foglia e la proteggono anche dall'interno, ma non viaggiano nella pianta."
+    ],
+    [
+     "🌱",
+     "Sistemici",
+     "Entrano e si muovono con la linfa: proteggono anche le foglie nuove."
+    ],
+    [
+     "🦠",
+     "Biologici",
+     "Microrganismi buoni che occupano il posto del fungo o svegliano le difese della pianta."
+    ]
+   ],
+   "chiusa": "In questa serie le vediamo una per volta.",
+   "fonte": ""
+  },
+  {
+   "tipo": "schede",
+   "tag": "Come lavorano",
+   "titolo": "Uno scudo<br><em>sulla foglia.</em>",
+   "voci": [
+    [
+     "🚫",
+     "Fermano la spora",
+     "La spora che arriva sulla foglia trattata non riesce a germinare e a entrare."
+    ],
+    [
+     "🎯",
+     "Colpiscono in tanti punti",
+     "Agiscono su molti processi del fungo insieme: per questo le resistenze sono rare."
+    ],
+    [
+     "⚠️",
+     "Non curano",
+     "Se il fungo è già dentro la foglia non lo raggiungono: vanno dati prima."
+    ],
+    [
+     "🌧️",
+     "Si consumano",
+     "L'acqua li dilava e la foglia nuova cresciuta dopo il trattamento resta scoperta."
+    ]
+   ],
+   "fonte": ""
+  },
+  {
+   "tipo": "confronto",
+   "tag": "Tre scudi diversi",
+   "titolo": "Rame, zolfo<br><em>e arancio.</em>",
+   "altezza_foto": 330,
+   "colonne": [
+    {
+     "nome": "King 360 HP",
+     "foto": "king360",
+     "righe": [
+      "Rame 24%",
+      "Peronospora, alternaria, cladosporiosi",
+      "Anche batteriosi",
+      "175–200 ml/hl",
+      "Mai in fioritura"
+     ]
+    },
+    {
+     "nome": "Heliosoufre S",
+     "foto": "helio",
+     "righe": [
+      "Zolfo 51,7%",
+      "Oidio delle orticole",
+      "Eriofide del pomodoro",
+      "Oidio: 1,5–3 l/ha",
+      "Non oltre i 30 °C"
+     ]
+    },
+    {
+     "nome": "Oro-Quin",
+     "foto": "oroquin",
+     "righe": [
+      "Olio di arancio 5,88%",
+      "Peronospora",
+      "Anche acari, aleurodidi e tripidi",
+      "Peronospora: 3–4 l/ha",
+      "In serra concentrazione più bassa"
+     ]
+    }
+   ],
+   "fonte": "Composizioni, avversità, dosi e avvertenze dalle etichette autorizzate (Prontuario). Carenza 3 giorni per tutti e tre."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Quando usarli",
+   "titolo": "Il momento<br><em>giusto.</em>",
+   "voci": [
+    [
+     "🌫️",
+     "Prima dell'umidità",
+     "In serra il rischio parte con notti umide, condensa e foglie bagnate a lungo: lo scudo va messo prima."
+    ],
+    [
+     "📅",
+     "Rinnovalo",
+     "La pianta cresce: a cadenza regolare, come da etichetta, per coprire le foglie nuove."
+    ],
+    [
+     "🔄",
+     "Base della strategia",
+     "Si alternano o si abbinano ai sistemici: aiutano a non far nascere resistenze."
+    ],
+    [
+     "🌿",
+     "Anche in biologico",
+     "Rame e zolfo sono ammessi in agricoltura biologica."
+    ]
+   ],
+   "fonte": "Impieghi da etichette e linee di difesa integrata."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "Il rame ha un tetto.",
+   "grande": "Per i fungicidi rameici: massimo 28 kg di rame per ettaro in 7 anni.",
+   "piccolo": "Regolamento (UE) 2018/1981. Con King 360 HP a 1,4 l/ha porti circa mezzo chilo di rame per ettaro a passaggio (calcolo da 360 g/l).",
+   "punti": [
+    "Lo zolfo sopra i 30 °C può bruciare la foglia",
+    "Sulle cucurbitacee lo zolfo può essere fitotossico: prova prima su poche piante",
+    "Copertura uniforme: lo scudo protegge solo dove arriva"
+   ],
+   "chiusa": "La copertura non si vede, ma si consuma: tienila aggiornata.",
+   "fonte": "Reg. di esecuzione (UE) 2018/1981; etichette; calcolo dal titolo dichiarato (360 g/l)."
+  }
+ ],
+ "didascalia": "Fungicidi di copertura: lo scudo prima della malattia. 🛡️ (Serie fungicidi, 1 di 4)\n\nI fungicidi si dividono in 4 famiglie: di copertura, citotropici, sistemici e biologici. Partiamo dalla base.\n\nQuelli di copertura restano fuori, sulla foglia: la spora che ci arriva non riesce a germinare. Colpiscono il fungo in tanti punti insieme, per questo le resistenze sono rare. Ma non curano: se il fungo è già dentro, non lo raggiungono. E si consumano: l'acqua li dilava e le foglie nuove restano scoperte.\n\n🟦 King 360 HP (rame 24%): peronospora, alternaria, cladosporiosi e batteriosi. 175–200 ml/hl, mai in fioritura.\n🟨 Heliosoufre S (zolfo 51,7%): oidio delle orticole 1,5–3 l/ha; eriofide del pomodoro. Non oltre i 30 °C.\n🟧 Oro-Quin (olio di arancio 5,88%): peronospora 3–4 l/ha, attivo anche su acari, aleurodidi e tripidi.\nCarenza 3 giorni per tutti e tre.\n\n💡 Lo scudo va messo prima delle notti umide e rinnovato mentre la pianta cresce. Per il rame c'è un tetto: 28 kg per ettaro in 7 anni.\n\nNel prossimo video: i citotropici.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #fungicidi #serra #peronospora #vittoria",
+ "id": "fungicidi_1_copertura"
+}
