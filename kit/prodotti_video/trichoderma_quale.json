@@ -7,13 +7,12 @@
   "mittex",
   "hisense_trp"
  ],
- "larghezza_foto": 500,
  "copertina": {
   "tag": "Serra · Radici · Biologico",
   "titolo": "Trichoderma sì.<br><em>Ma quale?</em>",
   "sotto": "Stesso nome in tre prodotti: <span>un fungicida, un inoculo e un filtrato.</span>",
-  "box": "Cosa c'è dentro davvero e quando usarli. Scorri.",
-  "larghezza_media": 500
+  "box": "Cosa fanno alla radice, quando metterli e cosa non fare. Scorri.",
+  "sopra": true
  },
  "slide": [
   {
@@ -23,13 +22,13 @@
    "altezza_foto": 380,
    "colonne": [
     {
-     "nome": "T34 Biocontrol",
+     "nome": "T34",
      "foto": "t34",
      "righe": [
-      "Fungicida registrato",
+      "Fungicida biologico",
       "<i>T. asperellum</i> T34 vivo",
-      "1 miliardo di UFC per grammo",
-      "Nel substrato e alla radice"
+      "Substrato e radice",
+      "10 g/m³ di substrato"
      ]
     },
     {
@@ -37,47 +36,80 @@
      "foto": "hisense_trp",
      "righe": [
       "Inoculo di micorrize",
-      "Glomus, 7 Bacillus e 2 Trichoderma",
-      "Il Trichoderma è una parte",
-      "Al suolo e in fertirrigazione"
+      "Glomus, Bacillus e 2 Trichoderma",
+      "Suolo e fertirrigazione",
+      "1–2 kg/ha"
      ]
     },
     {
      "nome": "Mittex",
      "foto": "mittex",
      "righe": [
-      "Biostimolante non microbico",
-      "Filtrato di fermentazione di Trichoderma",
-      "Nessun fungo vivo",
-      "Sulla foglia"
+      "Biostimolante",
+      "Filtrato di Trichoderma",
+      "Nessun fungo vivo, sulla foglia",
+      "1 kg/ha"
      ]
     }
    ],
-   "fonte": "Composizioni dalle etichette dei tre prodotti."
+   "fonte": "Composizioni e dosi dalle etichette dei tre prodotti."
   },
   {
    "tipo": "schede",
-   "tag": "Come agisce",
-   "titolo": "Tre modi<br><em>di lavorare.</em>",
+   "tag": "Come lavora",
+   "titolo": "Quattro modi<br><em>di difendere la radice.</em>",
    "voci": [
     [
-     "🛡️",
-     "T34: occupa il posto del patogeno",
-     "Colonizza substrato e radici e sottrae spazio e nutrienti a Pythium, il fungo dei marciumi del colletto: solanacee e cucurbitacee in serra."
+     "📍",
+     "Occupa il posto",
+     "Colonizza la radice e il substrato: toglie spazio e nutrienti al patogeno."
+    ],
+    [
+     "🍄",
+     "Mangia il nemico",
+     "Si avvolge attorno alle ife di Pythium e le attacca con enzimi che sciolgono la parete (micoparassitismo)."
+    ],
+    [
+     "🔔",
+     "Sveglia la pianta",
+     "Induce le difese naturali della pianta, anche lontano dal punto dove si trova."
     ],
     [
      "🌱",
-     "HiSense TRP: allarga la radice",
-     "Micorrize e batteri della rizosfera lavorano sull'apparato radicale per migliorare l'assorbimento dei nutrienti."
-    ],
-    [
-     "🍃",
-     "Mittex: dà un segnale alla pianta",
-     "I composti del filtrato entrano dalla foglia e attivano fotosintesi, equilibrio ormonale e antiossidanti."
+     "Aiuta la radice",
+     "Una radice più sviluppata assorbe meglio acqua e nutrienti."
     ]
    ],
-   "chiusa": "Proteggere, colonizzare o stimolare: prima scegli lo scopo.",
-   "fonte": "Modi d'azione dalle etichette dei tre prodotti."
+   "fonte": "Meccanismi del genere Trichoderma da letteratura tecnica; T34 dall'etichetta."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Perché prima",
+   "titolo": "È un colonizzatore,<br><em>non un curativo.</em>",
+   "voci": [
+    [
+     "⏱️",
+     "Arriva prima del patogeno",
+     "Deve insediarsi sulla radice prima che Pythium la attacchi: per questo si mette a vivaio o al trapianto."
+    ],
+    [
+     "🚫",
+     "Non ferma un marciume in corso",
+     "Se il colletto è già marcio serve altro: il Trichoderma lavora in prevenzione."
+    ],
+    [
+     "🌡️",
+     "Col freddo va piano",
+     "Come ogni fungo, cresce meno con terreno freddo e secco: serve umidità e sostanza organica."
+    ],
+    [
+     "💧",
+     "Va dove va l'acqua",
+     "In fertirrigazione le spore raggiungono la zona radicale: distribuisci bene."
+    ]
+   ],
+   "chiusa": "Più presto si insedia, più spazio toglie al nemico.",
+   "fonte": "Biologia di Trichoderma; T34 contro Pythium su solanacee e cucurbitacee in serra."
   },
   {
    "tipo": "passi",
@@ -104,19 +136,43 @@
    "fonte": "Dosi ed epoche dalle etichette dei tre prodotti."
   },
   {
+   "tipo": "schede",
+   "tag": "Fungo vivo",
+   "titolo": "Cosa può<br><em>rovinarlo.</em>",
+   "voci": [
+    [
+     "🧪",
+     "Rame e fungicidi",
+     "Con T34 la botte deve essere pulita, senza tracce di altri fitofarmaci. Con HiSense TRP niente rame; con Mittex niente rame o fungicidi nei giorni prima."
+    ],
+    [
+     "🧊",
+     "Il caldo e il tempo",
+     "T34 è un fungo vivo: in frigo a 4 °C fino all'uso."
+    ],
+    [
+     "⚗️",
+     "Calcio e prodotti alcalini",
+     "Con HiSense TRP l'etichetta li sconsiglia, come gli oli minerali."
+    ]
+   ],
+   "chiusa": "Prima i biologici, poi la chimica: con il giusto intervallo.",
+   "fonte": "Miscele e conservazione dalle etichette."
+  },
+  {
    "tipo": "sapevi",
-   "titolo": "Le UFC raccontano il prodotto.",
-   "grande": "T34: 1 miliardo di UFC di Trichoderma per grammo. HiSense TRP: 15.000.",
-   "piccolo": "HiSense TRP però porta 600 miliardi di UFC di batteri per grammo, più le micorrize. Dati dalle etichette.",
+   "titolo": "Il Trichoderma mangia il suo nemico.",
+   "grande": "Si avvolge attorno alle ife di Pythium e le digerisce con enzimi che sciolgono la parete.",
+   "piccolo": "Si chiama micoparassitismo. In più compete per spazio e nutrienti e fa lavorare le difese della pianta: tre difese insieme.",
    "punti": [
-    "T34 è un fungo vivo: in frigo a 4 °C e botte pulita, senza tracce di altri fitofarmaci",
-    "Niente rame con HiSense TRP e Mittex: lo dicono le etichette",
-    "Mittex: niente rame, fungicidi o fungistatici nei giorni prima del trattamento"
+    "Prima si insedia, più spazio occupa",
+    "Il substrato di vivaio è il posto ideale: temperatura e umidità sotto controllo",
+    "Non sostituisce igiene e rotazione: le affianca"
    ],
    "chiusa": "Il nome sul sacco non basta: conta cosa c'è dentro.",
-   "fonte": "UFC, conservazione e miscele dalle etichette; 600 miliardi = 6×10¹¹, 15.000 = 1,5×10⁴."
+   "fonte": "Meccanismi di antagonismo di Trichoderma da letteratura tecnica."
   }
  ],
- "didascalia": "Trichoderma sì, ma quale? 🍄\n\nAl banco arrivano tre prodotti che hanno il Trichoderma in etichetta, ma dentro c'è tutt'altro.\n\n🛡️ T34 Biocontrol è un fungicida registrato: Trichoderma asperellum T34 vivo, 1 miliardo di UFC per grammo. Colonizza substrato e radici e toglie spazio e nutrienti a Pythium, il fungo dei marciumi del colletto (solanacee e cucurbitacee in serra). Si mette nel substrato: 10 g/m³ prima di semina o trapianto.\n\n🌱 HiSense TRP è un inoculo di micorrize: Glomus, batteri della rizosfera (Bacillus) e due Trichoderma. Lavora sulla radice per l'assorbimento dei nutrienti: 1–2 kg/ha al suolo o in fertirrigazione.\n\n🍃 Mittex non contiene funghi vivi: è il filtrato della fermentazione del Trichoderma. Entra dalla foglia e attiva fotosintesi e antiossidanti: 1 kg/ha, due passaggi a 10 giorni.\n\n💡 Prima di scegliere, chiediti cosa ti serve: proteggere la radice, colonizzare il suolo o stimolare la pianta. E occhio al rame: con HiSense TRP e Mittex le etichette non lo vogliono.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #trichoderma #serra #biologico #vittoria",
+ "didascalia": "Trichoderma sì, ma quale? 🍄\n\nAl banco arrivano tre prodotti che hanno il Trichoderma in etichetta, ma dentro c'è tutt'altro.\n\n🛡️ T34 Biocontrol è un fungicida biologico: Trichoderma asperellum T34 vivo. Si mette nel substrato, 10 g/m³ prima di semina o trapianto, contro Pythium su solanacee e cucurbitacee in serra.\n🌱 HiSense TRP è un inoculo di micorrize con batteri della rizosfera e due Trichoderma: lavora sulla radice, 1–2 kg/ha al suolo o in fertirrigazione.\n🍃 Mittex non contiene funghi vivi: è il filtrato della fermentazione del Trichoderma. Si dà sulla foglia, 1 kg/ha, due passaggi a 10 giorni.\n\n🔬 Come lavora un Trichoderma: occupa il posto del patogeno, si avvolge alle sue ife e le attacca con enzimi (micoparassitismo), sveglia le difese della pianta e aiuta la radice.\n\n⏱️ È un colonizzatore, non un curativo: deve insediarsi prima del patogeno e non ferma un marciume già in corso. Con terreno freddo e secco cresce piano.\n\n⚠️ È un fungo vivo: botte pulita, senza tracce di altri fitofarmaci, e niente rame con HiSense TRP e Mittex.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #trichoderma #serra #biologico #vittoria",
  "id": "trichoderma_quale"
 }
