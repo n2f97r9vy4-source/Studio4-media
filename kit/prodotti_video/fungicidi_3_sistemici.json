@@ -11,7 +11,7 @@
  ],
  "copertina": {
   "tag": "Serie fungicidi · 3 di 4",
-  "titolo": "Fungicidi sistemici:<br><em>viaggiano nella pianta.</em>",
+  "titolo": "Fungicidi sistemici:<br><em>entrano nella pianta.</em>",
   "sotto": "Metalaxil-M, difenoconazolo e fluxapyroxad: <span>spiegati semplice.</span>",
   "box": "Cosa fanno, contro cosa e perché non vanno mai lasciati soli. Scorri.",
   "sopra": true
@@ -20,27 +20,27 @@
   {
    "tipo": "schede",
    "tag": "Cosa vuol dire",
-   "titolo": "Sistemico:<br><em>viaggia con la linfa.</em>",
+   "titolo": "Sistemico:<br><em>entra nella pianta.</em>",
    "voci": [
     [
      "🌱",
      "Entra e si sposta",
-     "Viene assorbito dalla pianta e portato con la linfa: non resta dove cade lo spruzzo."
+     "Viene assorbito dalla pianta. Il metalaxil-M si sposta con la linfa; triazoli e SDHI si muovono soprattutto dentro la foglia."
     ],
     [
      "⬆️",
      "Alcuni salgono, altri no",
-     "Il metalaxil-M sale verso le foglie giovani. Triazoli e SDHI si muovono poco: proteggono soprattutto la foglia trattata."
+     "Il metalaxil-M sale verso le foglie giovani. Triazoli e SDHI restano nella foglia trattata (movimento locale e translaminare)."
     ],
     [
      "🩹",
      "Può agire a infezione iniziata",
-     "Raggiunge il fungo già entrato nei tessuti, nei primi giorni: azione curativa precoce."
+     "Raggiunge il fungo già entrato nei tessuti, ma solo nei primi giorni: con sintomi avanzati non recuperi."
     ],
     [
      "⚠️",
      "Colpisce un punto solo",
-     "Per questo il fungo si abitua: va alternato e affiancato a un prodotto di copertura."
+     "Rischio resistenza alto per metalaxil-M, triazoli e SDHI: mai da soli e mai di fila."
     ]
    ],
    "fonte": "Schede tecniche dei principi attivi; linee guida sulla resistenza ai fungicidi."
@@ -134,7 +134,7 @@
     [
      "🔄",
      "Dopo Cumeta",
-     "Dopo l'ultimo trattamento passa entro 7 giorni a un fungicida con meccanismo diverso."
+     "Dopo l'ultimo trattamento passa entro 7 giorni a un fungicida con meccanismo diverso. Non in fioritura."
     ]
    ],
    "fonte": "Indicazioni da etichette autorizzate."
@@ -160,8 +160,8 @@
      "Un triazolo come Score 25 EC, oppure Dagonis o Cidely Top."
     ]
    ],
-   "chiusa": "Sistemici contro oidio e alternaria: in preventivo o a primi sintomi.",
-   "fonte": "Avversità dalle etichette autorizzate; Cidely Top su pomodoro dalla 6ª foglia distesa."
+   "chiusa": "Meglio in preventivo: il curativo dura pochi giorni.",
+   "fonte": "Avversità dalle etichette autorizzate; Cidely Top su pomodoro dalla 6ª foglia distesa. Dagonis è translaminare e preventivo."
   },
   {
    "tipo": "sapevi",
@@ -177,5 +177,5 @@
    "fonte": "Mobilità dei principi attivi nelle schede tecniche (metalaxil-M, fosetil-Al, propamocarb, triazoli)."
   }
  ],
- "didascalia": "Fungicidi sistemici: viaggiano nella pianta. 🌱 (Serie fungicidi, 3 di 4)\n\nUn sistemico viene assorbito e portato con la linfa: protegge anche la crescita nuova e può agire a infezione iniziata. Ma colpisce un punto solo, quindi il fungo si abitua: vanno alternati e affiancati a un prodotto di copertura.\n\nSono due famiglie con nemici diversi. Contro la peronospora e i marciumi: metalaxil-M, fosetil-Al, propamocarb. Contro oidio, alternaria e cladosporiosi: triazoli (difenoconazolo) e SDHI (fluxapyroxad). La peronospora non produce gli steroli che i triazoli bloccano: non si scambiano.\n\n🟠 Cumeta Flow (metalaxil-M 1,85% + rame): peronospora, alternaria, batteriosi. 4 l/ha ogni 10–14 giorni, max 4 l'anno. Carenza 10 giorni sul pomodoro.\n🟠 Score 25 EC (difenoconazolo 23,6%): alternaria, cladosporiosi, oidio. 40–50 ml/hl (0,4–0,5 l/ha), ogni 7 giorni, max 3. Carenza 3 giorni in serra.\n🟠 Dagonis (difenoconazolo + fluxapyroxad): oidio 60 ml/hl, alternaria 100 ml/hl. Ogni 7 giorni, max 2 l'anno. Carenza 3 giorni.\nSul pomodoro c'è anche Cidely Top: 1 l/ha, max 2 trattamenti a 10 giorni.\n\n💡 Il sistemico ha sempre un partner. Prima di raccogliere, conta i giorni di carenza.\n\nNel prossimo video: i biologici.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #fungicidi #serra #peronospora #vittoria"
+ "didascalia": "Fungicidi sistemici: entrano nella pianta. 🌱 (Serie fungicidi, 3 di 4)\n\nUn sistemico viene assorbito dalla pianta. Il metalaxil-M sale con la linfa e protegge anche la crescita nuova; triazoli e SDHI restano soprattutto nella foglia trattata. Possono agire a infezione appena iniziata, ma colpiscono un punto solo: il fungo si abitua. Vanno alternati e affiancati a un prodotto di copertura, mai da soli e mai di fila.\n\nSono due famiglie con nemici diversi. Contro la peronospora e i marciumi: metalaxil-M, fosetil-Al, propamocarb. Contro oidio, alternaria e cladosporiosi: triazoli (difenoconazolo) e SDHI (fluxapyroxad). La peronospora non produce gli steroli che i triazoli bloccano: non si scambiano.\n\n🟠 Cumeta Flow (metalaxil-M 1,85% + rame): peronospora, alternaria, batteriosi. 4 l/ha ogni 10–14 giorni, max 4 l'anno. Carenza 10 giorni sul pomodoro.\n🟠 Score 25 EC (difenoconazolo 23,6%): alternaria, cladosporiosi, oidio. 40–50 ml/hl (0,4–0,5 l/ha), ogni 7 giorni, max 3. Carenza 3 giorni in serra.\n🟠 Dagonis (difenoconazolo + fluxapyroxad): oidio 60 ml/hl, alternaria 100 ml/hl. Ogni 7 giorni, max 2 l'anno. Carenza 3 giorni.\nSul pomodoro c'è anche Cidely Top: 1 l/ha, max 2 trattamenti a 10 giorni.\n\n💡 Il sistemico ha sempre un partner. Prima di raccogliere, conta i giorni di carenza.\n\nNel prossimo video: i biologici.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #fungicidi #serra #peronospora #vittoria"
 }

@@ -36,7 +36,7 @@
      "foto": "hisense_trp",
      "righe": [
       "Inoculo di micorrize",
-      "Glomus, Bacillus e 2 Trichoderma",
+      "Glomus, batteri e 2 Trichoderma",
       "Suolo e fertirrigazione",
       "1–2 kg/ha"
      ]
@@ -66,21 +66,21 @@
     ],
     [
      "🍄",
-     "Mangia il nemico",
-     "Si avvolge attorno alle ife di Pythium e le attacca con enzimi che sciolgono la parete (micoparassitismo)."
+     "Toglie spazio e ferro",
+     "T34 compete con il patogeno per spazio, nutrienti e ferro. Altri Trichoderma attaccano anche le ife (micoparassitismo)."
     ],
     [
      "🔔",
      "Sveglia la pianta",
-     "Induce le difese naturali della pianta, anche lontano dal punto dove si trova."
+     "T34 induce le difese naturali della pianta, anche lontano dal punto dove si trova."
     ],
     [
      "🌱",
-     "Aiuta la radice",
-     "Una radice più sviluppata assorbe meglio acqua e nutrienti."
+     "HiSense: per la radice",
+     "È un inoculo di micorrize: aiuta l'assorbimento, non è un fungicida. Il Trichoderma al suo interno è poco."
     ]
    ],
-   "fonte": "Meccanismi del genere Trichoderma da letteratura tecnica; T34 dall'etichetta."
+   "fonte": "T34: competizione per il ferro e resistenza indotta (Università di Barcellona); micoparassitismo da letteratura sul genere."
   },
   {
    "tipo": "schede",
@@ -105,7 +105,7 @@
     [
      "💧",
      "Va dove va l'acqua",
-     "In fertirrigazione le spore raggiungono la zona radicale: distribuisci bene."
+     "In fertirrigazione le spore raggiungono la zona radicale: distribuisci bene e controlla filtri e gocciolatori."
     ]
    ],
    "chiusa": "Più presto si insedia, più spazio toglie al nemico.",
@@ -143,7 +143,7 @@
     [
      "🧪",
      "Rame e fungicidi",
-     "Con T34 la botte deve essere pulita, senza tracce di altri fitofarmaci. Con HiSense TRP niente rame; con Mittex niente rame o fungicidi nei giorni prima."
+     "Il Trichoderma meglio da solo, a 7–10 giorni dai fungicidi. Con T34 botte pulita; con HiSense TRP niente rame; con Mittex niente rame o fungicidi nei giorni prima."
     ],
     [
      "🧊",
@@ -161,18 +161,18 @@
   },
   {
    "tipo": "sapevi",
-   "titolo": "Il Trichoderma mangia il suo nemico.",
-   "grande": "Si avvolge attorno alle ife di Pythium e le digerisce con enzimi che sciolgono la parete.",
-   "piccolo": "Si chiama micoparassitismo. In più compete per spazio e nutrienti e fa lavorare le difese della pianta: tre difese insieme.",
+   "titolo": "Il terreno vuoto è l'occasione.",
+   "grande": "Dopo solarizzazione o disinfezione il suolo è quasi vuoto: il Trichoderma si insedia senza concorrenza.",
+   "piccolo": "T34 toglie ferro e spazio al patogeno e fa lavorare le difese della pianta: le basi studiate per questo ceppo.",
    "punti": [
     "Prima si insedia, più spazio occupa",
     "Il substrato di vivaio è il posto ideale: temperatura e umidità sotto controllo",
-    "Non sostituisce igiene e rotazione: le affianca"
+    "Pythium ama freddo e ristagno: gestisci anche l'irrigazione"
    ],
    "chiusa": "Il nome sul sacco non basta: conta cosa c'è dentro.",
-   "fonte": "Meccanismi di antagonismo di Trichoderma da letteratura tecnica."
+   "fonte": "Trichoderma da linee guida regionali di difesa integrata; T34 da studi dell'Università di Barcellona."
   }
  ],
- "didascalia": "Trichoderma sì, ma quale? 🍄\n\nAl banco arrivano tre prodotti che hanno il Trichoderma in etichetta, ma dentro c'è tutt'altro.\n\n🛡️ T34 Biocontrol è un fungicida biologico: Trichoderma asperellum T34 vivo. Si mette nel substrato, 10 g/m³ prima di semina o trapianto, contro Pythium su solanacee e cucurbitacee in serra.\n🌱 HiSense TRP è un inoculo di micorrize con batteri della rizosfera e due Trichoderma: lavora sulla radice, 1–2 kg/ha al suolo o in fertirrigazione.\n🍃 Mittex non contiene funghi vivi: è il filtrato della fermentazione del Trichoderma. Si dà sulla foglia, 1 kg/ha, due passaggi a 10 giorni.\n\n🔬 Come lavora un Trichoderma: occupa il posto del patogeno, si avvolge alle sue ife e le attacca con enzimi (micoparassitismo), sveglia le difese della pianta e aiuta la radice.\n\n⏱️ È un colonizzatore, non un curativo: deve insediarsi prima del patogeno e non ferma un marciume già in corso. Con terreno freddo e secco cresce piano.\n\n⚠️ È un fungo vivo: botte pulita, senza tracce di altri fitofarmaci, e niente rame con HiSense TRP e Mittex.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #trichoderma #serra #biologico #vittoria",
+ "didascalia": "Trichoderma sì, ma quale? 🍄\n\nAl banco arrivano tre prodotti che hanno il Trichoderma in etichetta, ma dentro c'è tutt'altro.\n\n🛡️ T34 Biocontrol è un fungicida biologico: Trichoderma asperellum T34 vivo. Si mette nel substrato, 10 g/m³ prima di semina o trapianto, contro Pythium su solanacee e cucurbitacee in serra.\n🌱 HiSense TRP è un inoculo di micorrize con batteri della rizosfera e due Trichoderma: aiuta la radice, non è un fungicida, 1–2 kg/ha al suolo o in fertirrigazione.\n🍃 Mittex non contiene funghi vivi: è il filtrato della fermentazione del Trichoderma. Si dà sulla foglia, 1 kg/ha, due passaggi a 10 giorni.\n\n🔬 Come lavora T34: compete con il patogeno per spazio e ferro e fa lavorare le difese della pianta. Altri Trichoderma attaccano anche le ife (micoparassitismo).\n\n⏱️ È un colonizzatore, non un curativo: deve insediarsi prima del patogeno e non ferma un marciume già in corso. Con terreno freddo e secco cresce piano.\n\n⚠️ È un fungo vivo: meglio da solo, a 7–10 giorni dai fungicidi, con botte pulita e niente rame con HiSense TRP e Mittex.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #trichoderma #serra #biologico #vittoria",
  "id": "trichoderma_quale"
 }

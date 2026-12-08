@@ -40,7 +40,7 @@
     [
      "🚫",
      "Non viaggia nella pianta",
-     "Protegge la foglia trattata, non quelle nuove: per quello servono i sistemici (video 3)."
+     "Protegge la foglia trattata, non la crescita nuova come fanno i veri sistemici (video 3)."
     ]
    ],
    "fonte": "Descrizioni tecniche di mandipropamide e cimoxanil dalle schede dei produttori e dalla letteratura (Serrati e Cestari 2006)."
@@ -67,7 +67,7 @@
      "righe": [
       "Cimoxanil 45%",
       "Peronospora",
-      "Entra in fretta, agisce sul micelio",
+      "Entra in fretta, dura poco",
       "30–35 g/hl (300–330 g/ha)",
       "Con un prodotto di copertura"
      ],
@@ -95,7 +95,7 @@
     [
      "🧱",
      "Mandipropamide",
-     "Disturba la costruzione della parete del fungo (gruppo CAA). Ferma spora, crescita del micelio e produzione di nuove spore."
+     "Interferisce con la formazione della parete del fungo (gruppo CAA). Ferma la spora e la crescita: va dato in preventivo."
     ],
     [
      "⚡",
@@ -105,7 +105,7 @@
     [
      "🧪",
      "Cimoxanil",
-     "Penetra in fretta e agisce anche sul fungo appena entrato, nei primi giorni dopo l'infezione."
+     "Penetra in fretta e ha un breve effetto curativo, 1–2 giorni dopo l'infezione. Dura poco: ripeti e non da solo."
     ]
    ],
    "chiusa": "Meccanismi diversi: per questo si alternano.",
@@ -122,7 +122,7 @@
      "foto": "ranman",
      "righe": [
       "Ciazofamid 14,8%",
-      "Contatto, preventivo",
+      "Contatto, penetra nella cera",
       "0,5 l/ha",
       "Max 4 a stagione"
      ]
@@ -132,13 +132,13 @@
      "foto": "daramun",
      "righe": [
       "Ciazofamid 9,5%",
-      "Contatto, preventivo",
+      "Contatto, penetra nella cera",
       "0,8 l/ha",
       "Max 6 l'anno"
      ]
     }
    ],
-   "chiusa": "Stessa sostanza attiva: restano sulla foglia e tengono bene alla pioggia.",
+   "chiusa": "Preventivi: la pioggia dopo pochi minuti non ne riduce l'efficacia.",
    "fonte": "Ciazofamid: gruppo FRAC 21. Dosi su pomodoro, campo e serra, carenza 3 giorni."
   },
   {
@@ -153,8 +153,8 @@
     ],
     [
      "🕐",
-     "Qualche giorno di margine",
-     "Mandipropamide e cimoxanil possono agire anche nei primi giorni dopo l'infezione, quando i sintomi ancora non si vedono."
+     "Cimoxanil e margine",
+     "Il cimoxanil può bloccare l'infezione appena avvenuta, quando i sintomi non si vedono ancora. La mandipropamide va data prima."
     ],
     [
      "🛡️",
@@ -175,14 +175,14 @@
    "grande": "La peronospora delle cucurbitacee forma le spore sulla pagina inferiore della foglia.",
    "piccolo": "Lo spruzzo arriva soprattutto da sopra: un prodotto translaminare passa dall'altra parte e protegge proprio dove il fungo sporula.",
    "punti": [
-    "Bagna bene anche sotto la foglia",
-    "Dopo la pioggia i citotropici dilavano meno dello scudo",
-    "Un solo punto di attacco: alterna i meccanismi per evitare le resistenze"
+    "Le strobilurine (Ortiva) hanno rischio resistenza alto: mai due volte di fila",
+    "Bagna bene anche sotto la foglia: lì si formano le spore",
+    "In serra Ortiva non va miscelato con insetticidi o acaricidi"
    ],
    "chiusa": "Dove arriva lo spruzzo conta quanto cosa spruzzi.",
-   "fonte": "Biologia di Pseudoperonospora cubensis; schede tecniche di mandipropamide."
+   "fonte": "Etichette autorizzate; schede tecniche; Cornell sulla resistenza ai QoI."
   }
  ],
- "didascalia": "Fungicidi citotropici: entrano nella foglia. 🍃 (Serie fungicidi, 2 di 4)\n\nUn citotropico entra nella foglia e si distribuisce nei tessuti vicini. Con l'azione translaminare raggiunge anche la pagina inferiore, dove la peronospora delle cucurbitacee forma le spore. Dilava meno dello scudo di copertura, ma non viaggia nella pianta: le foglie nuove restano scoperte.\n\n🟣 Pergado SC (mandipropamide 23,3%): peronospora, in via preventiva. 60 ml/hl (0,6 l/ha), ogni 7 giorni, max 4 l'anno.\n🟣 Shelter (cimoxanil 45%): peronospora. 30–35 g/hl (300–330 g/ha) su pomodoro; meglio con un prodotto di copertura.\n🟣 Ortiva (azoxystrobin 23,2%): peronospora, oidio, alternaria. 0,8–1 l/ha, ogni 7–10 giorni, max 3 l'anno.\nCarenza 3 giorni per tutti e tre.\n\n⚠️ Ranman Top e Daramun (ciazofamid) non sono citotropici: agiscono a contatto, in preventivo.\n\n💡 Tre meccanismi diversi: alternali e annota il gruppo di ogni trattamento.\n\nNel prossimo video: i sistemici.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #fungicidi #serra #peronospora #vittoria",
+ "didascalia": "Fungicidi citotropici: entrano nella foglia. 🍃 (Serie fungicidi, 2 di 4)\n\nUn citotropico entra nella foglia e si distribuisce nei tessuti vicini. Con l'azione translaminare raggiunge anche la pagina inferiore, dove la peronospora delle cucurbitacee forma le spore. Dilava meno dello scudo di copertura, ma protegge la foglia trattata e non la crescita nuova.\n\n🟣 Pergado SC (mandipropamide 23,3%): peronospora, in via preventiva. 60 ml/hl (0,6 l/ha), ogni 7 giorni, max 4 l'anno.\n🟣 Shelter (cimoxanil 45%): peronospora. 30–35 g/hl (300–330 g/ha) su pomodoro; meglio con un prodotto di copertura.\n🟣 Ortiva (azoxystrobin 23,2%): peronospora, oidio, alternaria. 0,8–1 l/ha, ogni 7–10 giorni, max 3 l'anno.\nCarenza 3 giorni per tutti e tre.\n\n⚠️ Ranman Top e Daramun (ciazofamid) non sono citotropici: agiscono a contatto, in preventivo.\n\n💡 Tre meccanismi diversi: alternali e annota il gruppo di ogni trattamento.\n\nNel prossimo video: i sistemici.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #fungicidi #serra #peronospora #vittoria",
  "foto": "citotropici_trio"
 }
