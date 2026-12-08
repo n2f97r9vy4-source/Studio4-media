@@ -144,18 +144,18 @@
   },
   {
    "tipo": "sapevi",
-   "titolo": "Il rame ha un tetto.",
-   "grande": "Per i fungicidi rameici: massimo 28 kg di rame per ettaro in 7 anni.",
-   "piccolo": "Regolamento (UE) 2018/1981. Con King 360 HP a 1,4 l/ha porti circa mezzo chilo di rame per ettaro a passaggio (calcolo da 360 g/l).",
+   "titolo": "Il rame ha bisogno d'acqua.",
+   "grande": "Il rame lavora quando la foglia si bagna: rugiada e pioggia liberano gli ioni che bloccano la spora.",
+   "piccolo": "Sulla foglia asciutta resta un deposito. Con l'umidità rilascia piano piano ioni di rame, che inattivano gli enzimi della spora in germinazione.",
    "punti": [
-    "Lo zolfo sopra i 30 °C può bruciare la foglia",
-    "Sulle cucurbitacee lo zolfo può essere fitotossico: prova prima su poche piante",
+    "Lo zolfo agisce anche come vapore: più fa caldo, più lavora",
+    "Sopra i 30 °C però può bruciare la foglia",
     "Copertura uniforme: lo scudo protegge solo dove arriva"
    ],
-   "chiusa": "La copertura non si vede, ma si consuma: tienila aggiornata.",
-   "fonte": "Reg. di esecuzione (UE) 2018/1981; etichette; calcolo dal titolo dichiarato (360 g/l)."
+   "chiusa": "Per questo si mette prima dell'umidità, non dopo.",
+   "fonte": "Meccanismo multisito di rame e zolfo (gruppi FRAC M01 e M02); etichette."
   }
  ],
- "didascalia": "Fungicidi di copertura: lo scudo prima della malattia. 🛡️ (Serie fungicidi, 1 di 4)\n\nI fungicidi si dividono in 4 famiglie: di copertura, citotropici, sistemici e biologici. Partiamo dalla base.\n\nQuelli di copertura restano fuori, sulla foglia: la spora che ci arriva non riesce a germinare. Colpiscono il fungo in tanti punti insieme, per questo le resistenze sono rare. Ma non curano: se il fungo è già dentro, non lo raggiungono. E si consumano: l'acqua li dilava e le foglie nuove restano scoperte.\n\n🟦 King 360 HP (rame 24%): peronospora, alternaria, cladosporiosi e batteriosi. 175–200 ml/hl, mai in fioritura.\n🟨 Heliosoufre S (zolfo 51,7%): oidio delle orticole 1,5–3 l/ha; eriofide del pomodoro. Non oltre i 30 °C.\n🟧 Oro-Quin (olio di arancio 5,88%): peronospora 3–4 l/ha, attivo anche su acari, aleurodidi e tripidi.\nCarenza 3 giorni per tutti e tre.\n\n💡 Lo scudo va messo prima delle notti umide e rinnovato mentre la pianta cresce. Per il rame c'è un tetto: 28 kg per ettaro in 7 anni.\n\nNel prossimo video: i citotropici.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #fungicidi #serra #peronospora #vittoria",
+ "didascalia": "Fungicidi di copertura: lo scudo prima della malattia. 🛡️ (Serie fungicidi, 1 di 4)\n\nI fungicidi si dividono in 4 famiglie: di copertura, citotropici, sistemici e biologici. Partiamo dalla base.\n\nQuelli di copertura restano fuori, sulla foglia: la spora che ci arriva non riesce a germinare. Colpiscono il fungo in tanti punti insieme, per questo le resistenze sono rare. Ma non curano: se il fungo è già dentro, non lo raggiungono. E si consumano: l'acqua li dilava e le foglie nuove restano scoperte.\n\n🟦 King 360 HP (rame 24%): peronospora, alternaria, cladosporiosi e batteriosi. 175–200 ml/hl, mai in fioritura.\n🟨 Heliosoufre S (zolfo 51,7%): oidio delle orticole 1,5–3 l/ha; eriofide del pomodoro. Non oltre i 30 °C.\n🟧 Oro-Quin (olio di arancio 5,88%): peronospora 3–4 l/ha, attivo anche su acari, aleurodidi e tripidi.\nCarenza 3 giorni per tutti e tre.\n\n💡 Lo scudo va messo prima delle notti umide e rinnovato mentre la pianta cresce. Il rame lavora quando c'è acqua: rugiada e pioggia liberano gli ioni che bloccano la spora.\n\nNel prossimo video: i citotropici.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #fungicidi #serra #peronospora #vittoria",
  "id": "fungicidi_1_copertura"
 }
