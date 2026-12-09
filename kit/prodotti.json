@@ -915,5 +915,49 @@
    "autorizzato fino al 31/05/2027"
   ],
   "foto": "ortiva"
+ },
+ "ridomil": {
+  "nome": "Ridomil Gold 480 SL",
+  "tipo": "fungicida sistemico (metalaxil-M, FRAC 4)",
+  "reg": "18800",
+  "fonte": "etichetta (foto) e Prontuario",
+  "dosi": [],
+  "fatti": [
+   "sempre in miscela con fungicidi a diverso meccanismo d'azione",
+   "per peronospora di vite e colture orticole"
+  ],
+  "foto": "ridomil"
+ },
+ "previcur_energy": {
+  "nome": "Previcur Energy",
+  "tipo": "fungicida sistemico (propamocarb FRAC 28 + fosetil-Al FRAC 33)",
+  "reg": "12043",
+  "fonte": "etichetta (foto) e Prontuario",
+  "dosi": [
+   "2,5 l/ha",
+   "2–3 l/ha",
+   "100–150 ml/hl"
+  ],
+  "fatti": [
+   "fogliare solo in serra, ogni 7–10 giorni, max 2 l'anno",
+   "al terreno: al trapianto e dopo circa 2 settimane, max 2 irrigazioni",
+   "carenza 3 giorni in serra"
+  ],
+  "foto": "previcur_energy"
+ },
+ "boom_wg": {
+  "nome": "Boom WG",
+  "tipo": "fungicida sistemico (fosetil-Al 80%)",
+  "reg": "18437",
+  "fonte": "Prontuario",
+  "dosi": [
+   "250 g/hl"
+  ],
+  "fatti": [
+   "pomodoro campo e serra, cetriolo solo serra",
+   "1–4 applicazioni l'anno ogni 10 giorni",
+   "carenza 3 giorni"
+  ],
+  "foto": "vuoto"
  }
 }

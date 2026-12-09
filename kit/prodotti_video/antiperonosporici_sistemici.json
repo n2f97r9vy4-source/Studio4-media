@@ -1,0 +1,144 @@
+{
+ "colore": "verde",
+ "argomento": "Peronospora",
+ "foto": "antiperonosporici_duo",
+ "prodotti": [
+  "ridomil",
+  "previcur_energy",
+  "boom_wg"
+ ],
+ "copertina": {
+  "tag": "Serra · Peronospora",
+  "titolo": "Antiperonosporici sistemici:<br><em>tre vie di entrata.</em>",
+  "sotto": "Ridomil Gold, Previcur Energy e Boom WG: <span>cosa fanno davvero.</span>",
+  "box": "Come lavorano e quando sceglierli. Scorri.",
+  "sopra": true
+ },
+ "slide": [
+  {
+   "tipo": "schede",
+   "tag": "Prima di tutto",
+   "titolo": "Tre prodotti,<br><em>tre sostanze.</em>",
+   "voci": [
+    [
+     "🧬",
+     "Ridomil Gold: metalaxil-M",
+     "Blocca la costruzione dell'RNA del fungo. Entra e sale con la linfa."
+    ],
+    [
+     "🌱",
+     "Previcur Energy: due in uno",
+     "Propamocarb (assorbito dalle radici) più fosetil-Al: agiscono su punti diversi."
+    ],
+    [
+     "🛡️",
+     "Boom WG: fosetil-Al",
+     "Agisce sul fungo e stimola le difese della pianta."
+    ]
+   ],
+   "chiusa": "Sono tutti contro la peronospora, ma non fanno lo stesso lavoro.",
+   "fonte": ""
+  },
+  {
+   "tipo": "confronto",
+   "tag": "Cosa c'è dentro",
+   "titolo": "Tre sistemici,<br><em>tre modi.</em>",
+   "altezza_foto": 330,
+   "colonne": [
+    {
+     "nome": "Ridomil",
+     "foto": "ridomil",
+     "righe": [
+      "Metalaxil-M",
+      "Sale con la linfa",
+      "Sempre con un partner di copertura",
+      "Dose: vedi scheda prodotto"
+     ]
+    },
+    {
+     "nome": "Previcur",
+     "foto": "previcur_energy",
+     "righe": [
+      "Propamocarb e fosetil-Al",
+      "Radice e foglia",
+      "Anche marciumi del colletto",
+      "Foglia in serra: 2,5 l/ha"
+     ]
+    },
+    {
+     "nome": "Boom WG",
+     "foto": "vuoto",
+     "righe": [
+      "Fosetil-Al",
+      "Sale e scende",
+      "250 g/hl",
+      "Ogni 10 giorni"
+     ]
+    }
+   ],
+   "fonte": "Etichette e dati dei prodotti."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Quale scegliere",
+   "titolo": "Se ti serve…<br><em>scegli questo.</em>",
+   "voci": [
+    [
+     "🧬",
+     "Peronospora, in miscela con un multisito",
+     "Ridomil Gold: mai da solo. Si abbina a un fungicida di copertura."
+    ],
+    [
+     "🌱",
+     "Peronospora e marciumi del colletto",
+     "Previcur Energy: dal terreno al trapianto e dopo circa 2 settimane, o sulle foglie in serra."
+    ],
+    [
+     "🛡️",
+     "Pomodoro o cetriolo in serra",
+     "Boom WG: 250 g/hl ogni 10 giorni, preventivo e curativo. Carenza 3 giorni."
+    ]
+   ],
+   "fonte": "Impieghi da etichette e Prontuario."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Attenzione",
+   "titolo": "Non ripeterli<br><em>sempre uguali.</em>",
+   "voci": [
+    [
+     "🔁",
+     "Alterna i meccanismi",
+     "Metalaxil-M, propamocarb e fosetil-Al sono famiglie diverse: ruotale."
+    ],
+    [
+     "🧪",
+     "Controlla la miscela",
+     "Alcuni prodotti dichiarano di non andare col fosetil: verifica il partner prima di miscelare."
+    ],
+    [
+     "📆",
+     "Rispetta i turni",
+     "Previcur sulle foglie: ogni 7–10 giorni, massimo 2 l'anno in serra. Boom: 1–4 l'anno."
+    ]
+   ],
+   "chiusa": "Il sistemico lavora bene se lo usi con ordine.",
+   "fonte": "Etichette e Prontuario."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "Perché il metalaxil va in miscela?",
+   "grande": "Colpisce un solo punto del fungo: una mutazione basta a renderlo resistente.",
+   "piccolo": "Il fosetil agisce in più modi: sul fungo e sulle difese della pianta. Per questo il rischio è più basso.",
+   "punti": [
+    "Il metalaxil-M blocca la sintesi dell'RNA ribosomiale degli oomiceti",
+    "In etichetta: sempre in miscela con un fungicida a diverso meccanismo",
+    "Il rame o altri multisito lo proteggono dalla resistenza"
+   ],
+   "chiusa": "Più meccanismi insieme, meno resistenza.",
+   "fonte": "Etichette autorizzate."
+  }
+ ],
+ "didascalia": "Antiperonosporici sistemici: tre prodotti, tre vie di entrata. 🟢\n\n🧬 Ridomil Gold: metalaxil-M. Blocca la costruzione dell'RNA del fungo, sale con la linfa. Sempre in miscela con un fungicida a diverso meccanismo d'azione.\n🌱 Previcur Energy: propamocarb (assorbito dalle radici) più fosetil-Al. Utile anche sui marciumi del colletto. Sulle foglie in serra 2,5 l/ha ogni 7–10 giorni, massimo 2 l'anno.\n🛡️ Boom WG: fosetil-Al. Agisce sul fungo e stimola le difese della pianta. 250 g/hl ogni 10 giorni su pomodoro e cetriolo in serra.\n\n💡 Il metalaxil colpisce un solo punto del fungo: una mutazione basta a renderlo resistente. Per questo va sempre in miscela, e conviene alternare i meccanismi.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #peronospora #serra #fungicidi #vittoria",
+ "id": "antiperonosporici_sistemici"
+}
