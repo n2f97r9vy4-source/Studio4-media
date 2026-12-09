@@ -24,20 +24,20 @@
     [
      "🌿",
      "Alla pianta serve",
-     "Lavora negli enzimi della fotosintesi e aiuta a fare tessuti più robusti. Ne basta poco."
+     "Lavora negli enzimi della fotosintesi, nella lignificazione e nella fertilità del polline. Ne basta poco."
     ],
     [
      "⚡",
      "Da solo è troppo reattivo",
-     "Il rame libero reagisce subito: con l'acqua dura si blocca, sulla foglia giovane può bruciare."
+     "Il rame libero reagisce subito: in acqua alcalina precipita e sulla foglia giovane può bruciare."
     ],
     [
      "🔗",
      "Il legante è il suo “guscio”",
-     "Decide quanto entra in fretta, quanto è delicato sulla foglia e se può andare anche alla radice."
+     "Il legante lo protegge e ne influenza l'assorbimento. La dose conta quanto il legante."
     ]
    ],
-   "chiusa": "Stesso rame, guscio diverso: per questo i tre prodotti non sono uguali.",
+   "chiusa": "Rame legato non vuol dire senza rischi: contano anche dose e acqua.",
    "fonte": ""
   },
   {
@@ -73,14 +73,14 @@
      "foto": "cubico",
      "righe": [
       "Liquido",
-      "Rame tutto legato",
-      "Guscio: gluconico e acidi organici",
+      "Rame tutto complessato",
+      "Guscio: complesso organico",
       "Foglia o radice",
       "In più: si miscela con molti fitosanitari"
      ]
     }
    ],
-   "fonte": "Composizioni dalle etichette (Kodens, Protamin) e dalla scheda del produttore (Cubico)."
+   "fonte": "Composizioni da etichetta (Kodens), catalogo del produttore (Protamin) e scheda (Cubico)."
   },
   {
    "tipo": "schede",
@@ -95,7 +95,7 @@
     [
      "💧",
      "Protamin Cu 62",
-     "In serra 1–1,5 l ogni 1.000 m² in fertirrigazione: circa 0,8–1,2 kg di rame per ettaro."
+     "In serra 1–1,5 l ogni 1.000 m² in fertirrigazione: circa 0,8–1,25 kg di rame per ettaro a intervento."
     ],
     [
      "🍃",
@@ -103,8 +103,8 @@
      "2–3 l/ha sulla foglia (0,3–0,5 l/hl) o alla radice: la scheda non dichiara la percentuale di rame."
     ]
    ],
-   "chiusa": "Sulla foglia ne basta poco; dalla radice serve di più, perché una parte resta nel terreno.",
-   "fonte": "Dosi da etichette e scheda; rame per ettaro calcolato (Kodens 12%, Protamin 83,1 g/l)."
+   "chiusa": "Dosi non confrontabili: foglia e radice. Dalla radice il rame si accumula nel suolo: dosa su analisi.",
+   "fonte": "Dosi da etichetta, catalogo e scheda; rame per ettaro calcolato (Kodens 12%, Protamin 83,1 g/l)."
   },
   {
    "tipo": "schede",
@@ -114,7 +114,7 @@
     [
      "🧂",
      "Rame sulla foglia, concentrato",
-     "Kodens Cu 12-6: poca dose, entra in fretta, porta anche boro. Ore fresche, mai in fioritura."
+     "Kodens Cu 12-6: poca dose, entra in fretta, porta anche boro. Evita sole e ore calde."
     ],
     [
      "💧",
@@ -124,10 +124,10 @@
     [
      "🍃",
      "Un liquido da mettere in vasca",
-     "Cubico: si miscela con fertilizzanti, biostimolanti e molti fitosanitari. Mai con prodotti molto acidi o alcalini."
+     "Cubico: si miscela con fertilizzanti e molti fitosanitari. Prova prima sulle colture sensibili al rame."
     ]
    ],
-   "fonte": "Impieghi e avvertenze da etichette, Prontuario e scheda del produttore."
+   "fonte": "Impieghi e avvertenze da etichette, catalogo e scheda del produttore."
   },
   {
    "tipo": "sapevi",
@@ -136,13 +136,13 @@
    "piccolo": "Per la difesa serve un fungicida registrato, come King 360 HP (rame da solfato tribasico 24%).",
    "punti": [
     "Il fungicida resta sulla foglia come barriera contro le spore: è un altro lavoro",
-    "Per i fungicidi rameici il limite è 28 kg di rame per ettaro in 7 anni (Reg. UE 2018/1981)",
-    "Rame e fioritura non vanno d'accordo: leggi sempre l'epoca in etichetta"
+    "Fungicidi rameici: max 28 kg di rame per ettaro in 7 anni. Quello dei concimi si somma nel suolo",
+    "Rame e fioritura: leggi sempre l'epoca in etichetta"
    ],
-   "chiusa": "Prima chiediti: devo nutrire o devo difendere?",
+   "chiusa": "Prima chiediti: devo nutrire o devo difendere? Prova su poche piante.",
    "fonte": "Etichette e Prontuario; Regolamento di esecuzione (UE) 2018/1981."
   }
  ],
- "didascalia": "È tutto rame? Sì. Ma non è lo stesso. 🟠\n\nIl rame da solo è troppo reattivo: con l'acqua dura si blocca e sulla foglia giovane può bruciare. Per questo nei concimi è sempre legato a qualcosa, una specie di guscio, e il guscio decide quanto entra in fretta, quanto è delicato e se può andare anche alla radice.\n\n🧂 Kodens Cu 12-6: polvere, il più carico (rame 12%), legato all'acido gluconico, con boro e zolfo. Sulla foglia 1–1,5 kg/ha: 120–180 g di rame per ettaro a passaggio. Ore fresche, mai in fioritura.\n💧 Protamin Cu 62: liquido, rame 6,2% legato alle proteine, con azoto organico 3%. In serra in fertirrigazione 1–1,5 l ogni 1.000 m²: circa 0,8–1,2 kg di rame per ettaro.\n🍃 Cubico: liquido, rame tutto legato con acido gluconico e acidi organici. 2–3 l/ha sulla foglia o alla radice; si miscela con fertilizzanti, biostimolanti e molti fitosanitari.\n\n💡 Sono concimi: nutrono, non sono registrati per curare peronospora o batteriosi. Per la difesa serve un fungicida rameico registrato, come King 360 HP.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #rame #serra #nutrizione #vittoria",
+ "didascalia": "È tutto rame? Sì. Ma non è lo stesso. 🟠\n\nIl rame da solo è troppo reattivo: in acqua alcalina precipita e sulla foglia giovane può bruciare. Per questo nei concimi è legato a qualcosa, una specie di guscio che lo protegge e ne influenza l'assorbimento. Ma rame legato non vuol dire senza rischi: contano anche dose e acqua.\n\n🧂 Kodens Cu 12-6: polvere, il più carico (rame 12%), legato all'acido gluconico, con boro e zolfo. Sulla foglia 1–1,5 kg/ha: 120–180 g di rame per ettaro a passaggio. Evita sole e ore calde.\n💧 Protamin Cu 62: liquido, rame 6,2% legato alle proteine, con azoto organico 3%. In serra in fertirrigazione 1–1,5 l ogni 1.000 m²: circa 0,8–1,25 kg di rame per ettaro a intervento (dosi non confrontabili con la foglia).\n🍃 Cubico: liquido, rame tutto complessato (percentuale non dichiarata). 2–3 l/ha sulla foglia o alla radice; si miscela con molti fitosanitari. Prova prima sulle colture sensibili al rame.\n\n💡 Sono concimi: nutrono, non sono registrati per curare peronospora o batteriosi, e il rame dei concimi si somma nel suolo a quello dei fungicidi. Per la difesa serve un fungicida rameico registrato, come King 360 HP.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #rame #serra #nutrizione #vittoria",
  "id": "rame_confronto"
 }
