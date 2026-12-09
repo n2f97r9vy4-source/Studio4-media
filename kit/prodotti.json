@@ -959,5 +959,38 @@
    "carenza 3 giorni"
   ],
   "foto": "vuoto"
+ },
+ "previter": {
+  "nome": "Previter",
+  "tipo": "fungicida sistemico (propamocarb 66,7%, FRAC 28)",
+  "reg": "9705",
+  "fonte": "etichetta (foto) e Prontuario",
+  "dosi": [
+   "2 l/ha",
+   "1,5–1,7 l/ha",
+   "1,5–3 l/ha",
+   "300 ml per m³"
+  ],
+  "fatti": [
+   "a goccia in serra: max 4 trattamenti ogni 7–15 giorni",
+   "fogliare su cetriolo e zucchino: max 3 trattamenti, almeno 10 giorni",
+   "non con prodotti alcalini né oli minerali"
+  ],
+  "foto": "previter"
+ },
+ "precise": {
+  "nome": "Precise",
+  "tipo": "fungicida sistemico (propamocarb cloridrato, FRAC 28)",
+  "reg": "18425",
+  "fonte": "etichetta autorizzata (16/10/2023) e Prontuario",
+  "dosi": [
+   "3 ml/m²"
+  ],
+  "fatti": [
+   "solo vivai e semenzai in serra",
+   "1 applicazione l'anno",
+   "contro Pythium"
+  ],
+  "foto": "precise"
  }
 }

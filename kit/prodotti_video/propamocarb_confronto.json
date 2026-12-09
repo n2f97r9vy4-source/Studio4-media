@@ -1,0 +1,144 @@
+{
+ "colore": "indaco",
+ "argomento": "Pythium",
+ "foto": "propamocarb_tris",
+ "prodotti": [
+  "previter",
+  "precise",
+  "previcur_energy"
+ ],
+ "copertina": {
+  "tag": "Serra · Pythium",
+  "titolo": "Propamocarb:<br><em>stessa sostanza, usi diversi.</em>",
+  "sotto": "Previter, Precise e Previcur Energy: <span>la differenza vera.</span>",
+  "box": "Dove si usa ognuno. Scorri.",
+  "sopra": true
+ },
+ "slide": [
+  {
+   "tipo": "schede",
+   "tag": "Prima di tutto",
+   "titolo": "Cosa fa<br><em>il propamocarb.</em>",
+   "voci": [
+    [
+     "🌱",
+     "Entra dalle radici",
+     "Viene assorbito dalle radici e portato nella parte alta della pianta."
+    ],
+    [
+     "🎯",
+     "Solo oomiceti",
+     "Pythium, Phytophthora, peronospore. Non serve su botrite, oidio o alternaria."
+    ],
+    [
+     "⏱️",
+     "Meglio prima",
+     "Va dato in prevenzione o ai primi sintomi: su piante già collassate non recupera."
+    ]
+   ],
+   "chiusa": "Stessa sostanza: cambiano dove e come lo puoi usare.",
+   "fonte": ""
+  },
+  {
+   "tipo": "confronto",
+   "tag": "Cosa c'è dentro",
+   "titolo": "Tre prodotti,<br><em>tre impieghi.</em>",
+   "altezza_foto": 330,
+   "colonne": [
+    {
+     "nome": "Previter",
+     "foto": "previter",
+     "righe": [
+      "Solo propamocarb",
+      "A goccia: 2 l/ha",
+      "Foglie: cetriolo e zucchino",
+      "Anche terriccio dei semenzai"
+     ]
+    },
+    {
+     "nome": "Precise",
+     "foto": "precise",
+     "righe": [
+      "Solo propamocarb",
+      "Solo vivai e semenzai",
+      "3 ml/m²",
+      "1 volta l'anno"
+     ]
+    },
+    {
+     "nome": "Previcur",
+     "foto": "previcur_energy",
+     "righe": [
+      "Due meccanismi: propamocarb e fosetil-Al",
+      "Terreno e foglie",
+      "Foglie in serra: 2,5 l/ha, max 2 l'anno",
+      "Terreno: anche peperone e melanzana"
+     ]
+    }
+   ],
+   "fonte": "Composizioni e impieghi dalle etichette."
+  },
+  {
+   "tipo": "schede",
+   "tag": "Quale scegliere",
+   "titolo": "Se ti serve…<br><em>scegli questo.</em>",
+   "voci": [
+    [
+     "💧",
+     "Goccia in serra",
+     "Previter: 2 l/ha, max 4 volte ogni 7–15 giorni. Su cetriolo anche sulle foglie."
+    ],
+    [
+     "🌿",
+     "Semenzaio o vivaio",
+     "Precise: 3 ml/m² (in 3–6 l d'acqua) prima o subito dopo la semina, una sola volta. Contro il Pythium."
+    ],
+    [
+     "🍅",
+     "Peronospora sulle foglie",
+     "Previcur Energy: foglie in serra 2,5 l/ha ogni 7–10 giorni, max 2 l'anno, più il terreno al trapianto. Carenza 3 giorni."
+    ]
+   ],
+   "fonte": "Impieghi dalle etichette."
+  },
+  {
+   "tipo": "schede",
+   "tag": "In vasca",
+   "titolo": "Cosa non<br><em>mischiare.</em>",
+   "voci": [
+    [
+     "🚫",
+     "Previter",
+     "Non con prodotti alcalini (polisolfuri, poltiglia bordolese) né con oli minerali."
+    ],
+    [
+     "🚫",
+     "Previcur Energy",
+     "Sconsigliato con il rame e con concimi fogliari azotati (nitrico, ammoniacale)."
+    ],
+    [
+     "🧪",
+     "Precise",
+     "Fai una prova di compatibilità prima di miscelare."
+    ]
+   ],
+   "chiusa": "Se usi il rame in serra, tienilo su un passaggio diverso.",
+   "fonte": "Avvertenze dalle etichette."
+  },
+  {
+   "tipo": "sapevi",
+   "titolo": "Perché va al terreno?",
+   "grande": "Il Pythium attacca radici e colletto: il propamocarb li protegge da dentro.",
+   "piccolo": "Sulle foglie serve solo contro le peronospore, dove l'etichetta lo prevede.",
+   "punti": [
+    "Il Pythium vive nel terreno e nell'acqua: la goccia lo raggiunge dove sta",
+    "Il fosetil-Al del Previcur Energy si muove nella pianta e protegge anche la crescita nuova",
+    "Nessuno dei tre controlla botrite, oidio o alternaria: sono veri funghi, gli oomiceti sono un altro gruppo"
+   ],
+   "chiusa": "Il propamocarb ferma gli oomiceti: gli altri funghi vogliono altri prodotti.",
+   "fonte": "Etichette autorizzate."
+  }
+ ],
+ "didascalia": "Propamocarb: stessa sostanza, usi diversi. 🔵\n\nÈ assorbito dalle radici e agisce sugli oomiceti (Pythium, Phytophthora, peronospore). Va dato in prevenzione o ai primi sintomi. Non controlla botrite, oidio o alternaria.\n\n💧 Previter: a goccia in serra 2 l/ha, max 4 volte ogni 7–15 giorni. Su cetriolo anche sulle foglie (1,5–1,7 l/ha).\n🌿 Precise: solo vivai e semenzai, 3 ml/m² prima o subito dopo la semina, una volta l'anno, contro il Pythium.\n🍅 Previcur Energy: propamocarb più fosetil-Al, due meccanismi diversi. Sulle foglie di pomodoro e cetriolo in serra 2,5 l/ha ogni 7–10 giorni, max 2 l'anno; al terreno al trapianto.\n\n⚠️ Previter non va con prodotti alcalini né oli minerali. Previcur Energy: sconsigliato con rame e concimi fogliari azotati.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #pythium #serra #fungicidi #vittoria",
+ "id": "propamocarb_confronto"
+}
