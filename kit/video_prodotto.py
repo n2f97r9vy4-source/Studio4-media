@@ -36,6 +36,8 @@ resto = {"tipo": "carosello", "colore": u["colore"], "argomento": u["argomento"]
          "slide": [{"tipo": "copertina", "tag": c.get("tag"), "titolo": c.get("titolo", "x"), "sotto": c.get("sotto", "x"),
                     "box": c.get("box", "x"), "foto": None if c.get("emoji") else u["foto"], "emoji": c.get("emoji"), "larghezza_foto": c.get("larghezza_media", 420), "sopra": c.get("sopra")}] + u["slide"]}
 html_resto = K.html_carosello(resto)
+if c.get("grande"):  # copertina con flaconi più grandi: via la scritta «scorri», margini ridotti
+    html_resto = html_resto.replace("</style>", ".swipe{display:none}.cv{gap:18px;bottom:40px}.cvbox{padding:24px 40px}</style>", 1)
 IG = bool(os.environ.get("IG"))  # Reel Instagram: pagine a tutto schermo 1080x1920, testi dentro le zone libere dall'interfaccia
 if IG:
     IGCSS = ".s{height:1920px;margin-bottom:0}.tag,.num{top:312px}.logo{top:302px}.col{top:382px;bottom:325px}.cv{top:382px;bottom:335px}"

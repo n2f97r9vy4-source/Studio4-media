@@ -9,10 +9,11 @@
  ],
  "copertina": {
   "tag": "Serra · Pythium",
-  "titolo": "Propamocarb:<br><em>stessa sostanza, usi diversi.</em>",
+  "titolo": "Propamocarb:<br><em>3 prodotti, 3 usi.</em>",
   "sotto": "Previter, Precise e Previcur Energy: <span>la differenza vera.</span>",
   "box": "Dove si usa ognuno. Scorri.",
-  "sopra": true
+  "sopra": true,
+  "grande": true
  },
  "slide": [
   {
