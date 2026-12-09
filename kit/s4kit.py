@@ -84,7 +84,7 @@ h1{font-size:92px;line-height:1.03;font-weight:700;letter-spacing:-3px}
 CSS_STORIA = FONT + """
 *{margin:0;box-sizing:border-box}
 body{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:P,'Noto Color Emoji',sans-serif;color:#fff}
-.logo{position:absolute;top:60px;right:60px;background:#fff;border-radius:18px;padding:12px 16px;line-height:0}.logo img{width:230px}
+.logo{position:absolute;top:60px;right:60px;background:transparent;border-radius:18px;padding:12px 16px;line-height:0}.logo img{width:230px}
 .w{position:absolute;left:70px;right:70px;top:230px;bottom:150px;display:flex;flex-direction:column;gap:44px}
 h1{font-size:100px;line-height:1.03;font-weight:800;letter-spacing:-2px}
 h1 em{font-style:normal;color:var(--hl)}
@@ -280,6 +280,7 @@ def rendi(lavori):
         pp = b.new_page(viewport={"width": 1080, "height": 1350})
         ps = b.new_page(viewport={"width": 1080, "height": 1920})
         for i, L in enumerate(lavori):
+            controlla_logo(L["html"])
             f = TMP / f"p{i}.html"; f.write_text(L["html"], encoding="utf-8")
             prob = []
             if L["kind"] == "post":
@@ -427,3 +428,13 @@ def controlla_duplicati(u, settimana, registro, giorni=30):
         elif u["tipo"] == "carosello" and r["tipo"] == "carosello" and dist <= 10 and u.get("prodotti") and set(u["prodotti"][:1]) & set(r.get("prodotti", [])[:1]):
             avv.append(f"prodotto principale '{u['prodotti'][0]}' già protagonista il {r['data']} ({r['titolo']})")
     return err, avv
+
+
+RE_LOGO_FONDO = re.compile(r"(#lcard|#logo|\.logo)[^{]*\{[^}]*(background(-color)?:\s*(#fff\b|#ffffff|white|rgba?\(255,\s*255,\s*255)|box-shadow)", re.I)
+
+
+def controlla_logo(html):
+    """Valerio, 9/12/2026: "Il logo SEMPRE senza sfondo bianco". Ferma la pagina se il logo ha un riquadro bianco o un'ombra a rettangolo."""
+    m = RE_LOGO_FONDO.search(html)
+    if m:
+        raise SystemExit(f"logo con sfondo bianco o riquadro ({m.group(0)[:80]}...): il logo va sempre senza sfondo")

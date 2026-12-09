@@ -348,8 +348,7 @@ em{font-style:normal;color:var(--acc)}
 #ctx .r4{font-size:44px;font-weight:700;letter-spacing:-1px;line-height:1.18;color:var(--pr);white-space:nowrap}
 /* E chiusura */
 #skE{left:66px;top:300px;height:540px;filter:drop-shadow(0 18px 24px rgba(30,40,5,.28))}
-#lcard{left:430px;top:300px;width:590px;height:184px;background:#fff;border-radius:40px;display:flex;align-items:center;justify-content:center;
- box-shadow:0 16px 44px rgba(45,58,11,.12)}
+#lcard{left:430px;top:300px;width:590px;height:184px;background:transparent;border-radius:40px;display:flex;align-items:center;justify-content:center}
 #lcard img{width:440px}
 #nameE{left:430px;top:512px;font-size:64px;font-weight:700;letter-spacing:-1.5px;white-space:nowrap}
 #subE{left:432px;top:596px;font-size:36px;font-weight:700;color:var(--acc);white-space:nowrap}
@@ -585,6 +584,7 @@ def build_html(sp):
     resto = re.findall(r"%%[A-Z0-9_]+%%", out)
     if resto:
         raise SystemExit(f"segnaposto non riempiti: {sorted(set(resto))}")
+    s4kit.controlla_logo(out)
     return out
 
 

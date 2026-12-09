@@ -7,6 +7,7 @@ c'e' la mano che regge il flacone (kit/plate_mano.py); altrimenti il flacone sta
 2) disegna ogni fotogramma con Playwright (render(t) in JS) e li codifica con ffmpeg insieme alla voce.
 Esce reel_tiktok/<id>_tiktok.mp4 (e con --solo scrive i fotogrammi di controllo in /tmp/agr_<id>/s_<t>.jpg)."""
 import sys, json, subprocess, shutil, html
+import s4kit
 from pathlib import Path
 from multiprocessing import Pool
 
@@ -124,7 +125,7 @@ background:linear-gradient(180deg,rgba(6,30,14,.62) 0%,rgba(6,30,14,.30) 22%,rgb
 #name .n{{font-size:50px;font-weight:700;letter-spacing:-1px;line-height:1}}
 #name .g{{font-size:22px;font-weight:700;letter-spacing:3.2px;text-transform:uppercase;margin-top:10px;color:#d9f2de}}
 #name .g i{{display:inline-block;width:13px;height:13px;border-radius:50%;background:#46c26a;margin-right:12px}}
-#logo{{left:796px;top:128px;background:#fff;border-radius:26px;padding:15px 18px;box-shadow:0 8px 28px rgba(0,0,0,.28)}}
+#logo{{left:796px;top:128px;background:transparent;padding:15px 18px;filter:drop-shadow(0 0 10px rgba(255,255,255,.55))}}
 #logo img{{width:206px;display:block}}
 .bn{{position:absolute;left:60px;top:292px;width:880px;opacity:0;background:#fff;border-radius:44px;padding:46px 50px 44px;box-shadow:0 20px 60px rgba(0,0,0,.30)}}
 .t{{font-size:68px;font-weight:700;line-height:1.1;letter-spacing:-1.5px}}
@@ -269,7 +270,8 @@ def main():
         subprocess.run([sys.executable, str(KIT / "voce_tts.py"), str(spec)], check=True)
     tm = json.loads((tmp / "tempi.json").read_text())
     dur = round(tm["durata_audio"] + 0.5, 2)
-    hp = tmp / "p.html"; hp.write_text(build_html(sp, tm, dur))
+    pag = build_html(sp, tm, dur); s4kit.controlla_logo(pag)
+    hp = tmp / "p.html"; hp.write_text(pag)
     mano = prepara_soggetto(sp, tmp, dur) if "soggetto" in sp else None
     if "--solo" in sys.argv:
         ts = [float(x) for x in sys.argv[sys.argv.index("--solo") + 1].split(",")]

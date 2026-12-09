@@ -5,6 +5,7 @@ Le animazioni sono calcolate dal tempo t (JS render(t)): ogni fotogramma e' uno 
 import sys, json, subprocess, shutil, html
 from pathlib import Path
 from multiprocessing import Pool
+import s4kit
 
 KIT = Path(__file__).resolve().parent
 REPO = KIT.parent
@@ -93,7 +94,7 @@ background:linear-gradient(180deg,#eaf4ec 0%,#d6ead9 100%)}}
 #bottE{{left:70px;top:1250px;height:470px}}
 .chipE{{position:absolute;left:395px;width:625px;background:#fff;border-radius:28px;height:100px;padding:0 26px;font-size:28px;font-weight:700;line-height:1.2;display:flex;gap:14px;align-items:center;box-shadow:0 6px 20px rgba(0,60,20,.08)}}
 .chipE span{{color:#1f8a3b;font-size:30px}}
-#lcard{{left:190px;top:360px;width:700px;height:290px;background:#fff;border-radius:52px;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 50px rgba(0,60,20,.12)}}
+#lcard{{left:190px;top:360px;width:700px;height:290px;background:transparent;border-radius:52px;display:flex;align-items:center;justify-content:center}}
 #lcard img{{width:520px}}
 #ftit{{left:60px;top:740px;width:960px;font-size:72px;font-weight:700;line-height:1.12;letter-spacing:-1.5px}}
 #ftit em{{font-style:normal;color:#1f8a3b}}
@@ -211,7 +212,8 @@ def main():
     fps = 25
     if "--fps" in sys.argv: fps = int(sys.argv[sys.argv.index("--fps") + 1])
     tmp = Path("/tmp/anim_" + sp["id"]); shutil.rmtree(tmp, ignore_errors=True); tmp.mkdir(parents=True)
-    hp = tmp / "p.html"; hp.write_text(build_html(sp))
+    pag = build_html(sp); s4kit.controlla_logo(pag)
+    hp = tmp / "p.html"; hp.write_text(pag)
     if "--solo" in sys.argv:
         ts = [float(x) for x in sys.argv[sys.argv.index("--solo") + 1].split(",")]
         for n, t in enumerate(ts):

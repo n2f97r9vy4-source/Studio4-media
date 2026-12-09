@@ -275,7 +275,7 @@ CSS_STORIA_PROMO = s4kit.FONT + """
 *{margin:0;box-sizing:border-box}
 body{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:P,'Noto Color Emoji',sans-serif;color:#fff}
 .pa{position:absolute}
-.logo{top:60px;right:60px;background:#fff;border-radius:18px;padding:12px 16px;line-height:0}.logo img{width:230px}
+.logo{top:60px;right:60px;background:transparent;border-radius:18px;padding:12px 16px;line-height:0}.logo img{width:230px}
 h1{left:70px;top:236px;width:940px;font-size:92px;line-height:1.04;font-weight:700;letter-spacing:-2.6px}
 h1 em{font-style:normal;color:var(--hl)}
 h1 small{display:block;font-size:.62em;line-height:1.1;letter-spacing:-1.4px;margin-top:.24em}
@@ -336,6 +336,7 @@ def html_storia(sp):
 def rendi(html, cartella, prefisso, w, h, selettore):
     from PIL import Image
     pagina = cartella / f"{prefisso}.html"
+    s4kit.controlla_logo(html)
     pagina.write_text(html, encoding="utf-8")
     r = subprocess.run(["node", str(KIT / "render_slides.js"), str(pagina), str(cartella), prefisso, str(w), str(h), selettore],
                        check=True, capture_output=True, text=True, env=vp.node_env())
