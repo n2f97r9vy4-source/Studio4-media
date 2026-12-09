@@ -312,8 +312,10 @@ window.__adatta = () => {
 
 
 def html_storia(sp):
-    """Storia nello stile del kit (fondo sfumato nel colore del prodotto, logo nel riquadro bianco). Tutto sta fra 230 e 1600 px:
+    """Storia nello stile del kit (fondo sfumato nel colore del prodotto, logo bianco senza sfondo). Tutto sta fra 230 e 1600 px:
     sopra e sotto l'app mette i suoi comandi; fra 1610 e 1760 px resta lo spazio vuoto per l'adesivo del link."""
+    if sp.get("senza_prezzi"):
+        return html_storia_senza_prezzi(sp)
     m, pr, g = sp["meta"], sp["prezzo"], sp["gancio"]
     st = m["storia"]
     a, d, _, _, hl = s4kit._pal(sp.get("colore", "studio4"))
@@ -321,13 +323,33 @@ def html_storia(sp):
     cond = f'<div class="sm" data-maxw="856">{esc(pr["condizione"])}</div>' if pr.get("condizione") else ""
     return (f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{CSS_STORIA_PROMO}</style></head>"
             f'<body style="background:linear-gradient(170deg,{a},{d});--ac:{a};--dk:{d};--hl:{hl};--pr:{vp.ARANCIO};--s4:{vp.VERDE}">'
-            f'<div class="pa logo"><img src="{s4kit.LOGO.as_uri()}"></div><h1 class="pa">{st["titolo"]}</h1>'
+            f'<div class="pa logo"><img src="{s4kit.LOGO_BIANCO.as_uri()}"></div><h1 class="pa">{st["titolo"]}</h1>'
             f'<div class="pa ci"></div><img class="pa sk" src="{_foto(sp)}">'
             f'<div class="pa st"><span class="a">{esc(g["bollino"][0])}</span><span class="b">−{esc(euro(pr["prima"] - pr["ora"]))}</span>'
             f'<span class="c">{esc(g["bollino"][1])}</span></div>'
             f'<div class="pa box"><div class="lab" data-maxw="856">{esc(st["etichetta"])}</div>'
             f'<div class="big">{esc(euro(pr["ora"]))}{iva}</div>'
             f'<div class="old">{esc(sp["chiusura"]["invece"])}<s>{esc(euro(pr["prima"]))}</s></div>{cond}</div>'
+            f'<div class="pa cta" data-maxw="940">{esc(st["cta"])} <b>{esc(st["numero"])}</b></div>'
+            f"<script>{JS_ADATTA_STORIA}</script></body></html>")
+
+
+def html_storia_senza_prezzi(sp):
+    """Storia della 'super offerta' (Valerio, 9/12/2026): stessa pagina, ma nessun prezzo; al posto delle cifre "SUPER OFFERTA"."""
+    st, g, o = sp["meta"]["storia"], sp["gancio"], sp["offerta"]
+    a, d, _, _, hl = s4kit._pal(sp.get("colore", "studio4"))
+    cond = f'<div class="sm" data-maxw="856">{esc(o["condizione"])}</div>' if o.get("condizione") else ""
+    return (f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{CSS_STORIA_PROMO}"
+            ".box .big.su{font-size:104px;letter-spacing:-3px;top:62px;color:var(--pr)}"
+            ".box .chiedi{position:absolute;left:42px;top:178px;font-size:34px;font-weight:700;white-space:nowrap}</style></head>"
+            f'<body style="background:linear-gradient(170deg,{a},{d});--ac:{a};--dk:{d};--hl:{hl};--pr:{vp.ARANCIO};--s4:{vp.VERDE}">'
+            f'<div class="pa logo"><img src="{s4kit.LOGO_BIANCO.as_uri()}"></div><h1 class="pa">{st["titolo"]}</h1>'
+            f'<div class="pa ci"></div><img class="pa sk" src="{_foto(sp)}">'
+            f'<div class="pa st"><span class="a">{esc(g["bollino"][0])}</span><span class="b">{esc(o["bollino_b"])}</span>'
+            f'<span class="c">{esc(g["bollino"][1])}</span></div>'
+            f'<div class="pa box"><div class="lab" data-maxw="856">{esc(st["etichetta"])}</div>'
+            f'<div class="big su" data-maxw="864">{o["grande"].replace("<br>", " ")}</div>'
+            f'<div class="chiedi" data-maxw="856">{esc(o["chiusura_sotto"])}</div>{cond}</div>'
             f'<div class="pa cta" data-maxw="940">{esc(st["cta"])} <b>{esc(st["numero"])}</b></div>'
             f"<script>{JS_ADATTA_STORIA}</script></body></html>")
 
@@ -355,6 +377,19 @@ def main():
     if len(sys.argv) < 2:
         raise SystemExit(__doc__)
     spec = Path(sys.argv[1]); sp = json.loads(spec.read_text())
+    if sp.get("senza_prezzi"):   # versione senza prezzi: per ora solo la storia (Valerio 9/12/2026)
+        err = vp.controlla(sp)
+        if "4394" not in sp["meta"]["storia"]["numero"].replace(" ", "") or vp.RE_CIFRA_PREZZO.search(s4kit.testo_piatto(sp["meta"])):
+            err.append("storia: numero WhatsApp diverso da 393 666 4394 o cifre di prezzo nel testo")
+        if err:
+            raise SystemExit("CONTROLLI NON SUPERATI:\n- " + "\n- ".join(err))
+        tmp = Path("/tmp/promo_meta_" + sp["id"]); shutil.rmtree(tmp, ignore_errors=True); tmp.mkdir(parents=True)
+        out = spec.parent / f"{sp['id']}_meta"; out.mkdir(exist_ok=True)
+        storia, ads = rendi(html_storia(sp), tmp, "s", 1080, 1920, "body")
+        for cls, k in ads.get("strette", []):
+            print(f"nota: nella storia '{cls}' e' stata stretta (scala {k})")
+        print("storia:", shutil.copyfile(storia[0], out / f"{sp['id']}_meta_storia.jpg"))
+        return
     err = controlla_meta(sp)
     if err:
         raise SystemExit("CONTROLLI NON SUPERATI:\n- " + "\n- ".join(err))

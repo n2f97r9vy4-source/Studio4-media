@@ -10,6 +10,7 @@ KIT = Path(__file__).resolve().parent
 REPO = KIT.parent
 FOTO = KIT / "assets" / "foto"
 LOGO = KIT / "assets" / "logo_s4.png"
+LOGO_BIANCO = KIT / "assets" / "logo_s4_bianco.png"   # su fondi scuri (storie, video): logo senza sfondo, in bianco (Valerio 9/12/2026)
 TMP = KIT / ".tmp"
 DISC = ("Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta "
         "e le informazioni sul prodotto. Vendita ai possessori di patentino.")
@@ -242,7 +243,7 @@ def html_storia(st, tipo):
     piede = st.get("piede", PIEDE[tipo])
     return (f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{CSS_STORIA}</style></head>"
             f'<body style="background:linear-gradient(170deg,{a},{d});--ac:{a};--dk:{d};--hl:{hl}">'
-            f'<div class="logo"><img src="{LOGO.as_uri()}"></div><div class="w"><h1>{st["titolo"]}</h1>'
+            f'<div class="logo"><img src="{LOGO_BIANCO.as_uri()}"></div><div class="w"><h1>{st["titolo"]}</h1>'
             f'<div class="media">{media}</div>{box}{stick}<div class="foot">{piede}</div></div></body></html>')
 
 # ---------------------------------------------------------------- resa in immagini
