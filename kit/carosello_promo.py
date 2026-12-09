@@ -335,22 +335,29 @@ def html_storia(sp):
 
 
 def html_storia_senza_prezzi(sp):
-    """Storia della 'super offerta' (Valerio, 9/12/2026): stessa pagina, ma nessun prezzo; al posto delle cifre "SUPER OFFERTA"."""
+    """Storia della 'super offerta' (Valerio, 9/12/2026): nessun prezzo, al posto delle cifre "SUPER OFFERTA".
+    Come il video: fondo chiaro sfumato del kit e logo a colori senza sfondo ("Con i loghi uguali al video e senza prezzo")."""
     st, g, o = sp["meta"]["storia"], sp["gancio"], sp["offerta"]
-    a, d, _, _, hl = s4kit._pal(sp.get("colore", "studio4"))
+    a, d, b1, b2, hl = s4kit._pal(sp.get("colore", "studio4"))
     cond = f'<div class="sm" data-maxw="856">{esc(o["condizione"])}</div>' if o.get("condizione") else ""
-    return (f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{CSS_STORIA_PROMO}"
-            ".box .big.su{font-size:104px;letter-spacing:-3px;top:62px;color:var(--pr)}"
-            ".box .chiedi{position:absolute;left:42px;top:178px;font-size:34px;font-weight:700;white-space:nowrap}</style></head>"
-            f'<body style="background:linear-gradient(170deg,{a},{d});--ac:{a};--dk:{d};--hl:{hl};--pr:{vp.ARANCIO};--s4:{vp.VERDE}">'
-            f'<div class="pa logo"><img src="{s4kit.LOGO_BIANCO.as_uri()}"></div><h1 class="pa">{st["titolo"]}</h1>'
+    extra = (".chiaro{color:var(--dk)}.chiaro h1 em{color:var(--ac)}.chiaro .ci{background:var(--ac);opacity:.95}"
+             ".chiaro .box{background:var(--dk);color:#fff}.chiaro .box .lab{color:var(--hl)}"
+             ".box .big.su{font-size:104px;letter-spacing:-3px;top:62px;color:#fff}"
+             ".box .chiedi{position:absolute;left:42px;top:182px;font-size:32px;font-weight:700;white-space:nowrap;background:var(--pr);color:#fff;"
+             "padding:6px 22px;border-radius:30px}"
+             ".chiaro .box .sm{top:244px;font-size:26px}"
+             ".chiaro .cta{background:var(--s4);color:#fff;border-radius:40px;padding:14px 0;top:1538px;font-size:38px;box-shadow:0 14px 34px rgba(15,90,45,.28)}"
+             ".chiaro .cta b{color:#fff}")
+    return (f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{CSS_STORIA_PROMO}{extra}</style></head>"
+            f'<body class="chiaro" style="background:linear-gradient(160deg,{b1} 0%,{b2} 100%);--ac:{a};--dk:{d};--hl:{hl};--pr:{vp.ARANCIO};--s4:{vp.VERDE}">'
+            f'<div class="pa logo"><img src="{s4kit.LOGO.as_uri()}"></div><h1 class="pa">{st["titolo"]}</h1>'
             f'<div class="pa ci"></div><img class="pa sk" src="{_foto(sp)}">'
             f'<div class="pa st"><span class="a">{esc(g["bollino"][0])}</span><span class="b">{esc(o["bollino_b"])}</span>'
             f'<span class="c">{esc(g["bollino"][1])}</span></div>'
             f'<div class="pa box"><div class="lab" data-maxw="856">{esc(st["etichetta"])}</div>'
             f'<div class="big su" data-maxw="864">{o["grande"].replace("<br>", " ")}</div>'
             f'<div class="chiedi" data-maxw="856">{esc(o["chiusura_sotto"])}</div>{cond}</div>'
-            f'<div class="pa cta" data-maxw="940">{esc(st["cta"])} <b>{esc(st["numero"])}</b></div>'
+            f'<div class="pa cta" data-maxw="880">{esc(st["cta"])} <b>{esc(st["numero"])}</b></div>'
             f"<script>{JS_ADATTA_STORIA}</script></body></html>")
 
 
