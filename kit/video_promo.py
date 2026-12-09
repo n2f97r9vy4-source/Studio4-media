@@ -85,8 +85,63 @@ def c_e(numero, testo):
 
 
 # ------------------------------------------------------------------ controlli sui testi
+RE_CIFRA_PREZZO = re.compile(r"€|\beuro\b|\biva\b|\bsconto\b|\bscontat", re.I)
+
+
+def controlla_senza_prezzi(sp):
+    """Versione 'super offerta' (Valerio, 9/12/2026): nessun prezzo, nessuna cifra di sconto, nessuna IVA, in nessun testo."""
+    err = []
+    base = {k: v for k, v in sp.items() if k not in ("prezzo", "senza_prezzi", "ok_prezzo", "note_interne", "meta", "prodotto", "foto", "id", "colore", "tempi")}
+    testo = s4kit.testo_piatto(base)
+    for m in RE_CIFRA_PREZZO.finditer(testo):
+        err.append(f"versione senza prezzi: nel testo c'e' '{m.group(0)}'")
+    if re.search(r"\b\d+[.,]?\d*\s*(?:€|euro)", testo, re.I):
+        err.append("versione senza prezzi: c'e' una cifra in euro")
+    if not str(sp.get("richiesta", "")).strip():
+        err.append("manca 'richiesta': data e parole di Valerio che chiedono il video senza prezzi")
+    return err + _controlli_comuni(sp)
+
+
+def _controlli_comuni(sp):
+    """Liste del kit (produttori, parole assolute, dosi, hashtag, frase obbligatoria) senza la parte dei prezzi."""
+    err = []
+    testi = {k: v for k, v in sp.items() if k in ("capitoli", "gancio", "soluzione", "fissa", "lavora", "dose", "chiusura", "didascalia")}
+    low = s4kit.testo_piatto(testi).lower()
+    prodotti = json.loads((KIT / "prodotti.json").read_text())
+    nomi = " ".join(prodotti[p]["nome"].lower() for p in prodotti)
+    for p in s4kit.PRODUTTORI:
+        if s4kit._parola(p, low) and not s4kit._parola(p, nomi):
+            err.append(f"nome di produttore nel testo: '{p}'")
+    for p in s4kit.ASSOLUTE:
+        if s4kit._parola(p, low):
+            err.append(f"linguaggio assoluto vietato: '{p}'")
+    for p, msg in s4kit.PAROLE_NO.items():
+        if s4kit._parola(p, low) and p not in ("offerta", "promo", "promozione"):
+            err.append(msg)
+    for p in s4kit.BANALI:
+        if p in low:
+            err.append(f"consiglio banale da togliere: '{p}'")
+    if sp.get("prodotto") not in prodotti:
+        err.append(f"prodotto '{sp.get('prodotto')}' non presente in kit/prodotti.json")
+    else:
+        ammesse = {s4kit._norm_dose(d) for d in prodotti[sp["prodotto"]].get("dosi", [])}
+        for d in s4kit.RE_DOSE.findall(s4kit.testo_piatto(testi)):
+            if s4kit._norm_dose(d) not in ammesse:
+                err.append(f"dose '{d.strip()}' non registrata in kit/prodotti.json per '{sp['prodotto']}'")
+    tag = re.findall(r"#\w+", sp.get("didascalia", ""))
+    if len(tag) > 5:
+        err.append(f"hashtag: {len(tag)} (TikTok ne accetta al massimo 5)")
+    if "#studio4srl" not in tag:
+        err.append("manca #studio4srl tra gli hashtag")
+    if s4kit.DISC not in sp.get("didascalia", ""):
+        err.append("nella didascalia manca la frase obbligatoria")
+    return err
+
+
 def controlla(sp):
     err = []
+    if sp.get("senza_prezzi"):
+        return controlla_senza_prezzi(sp)
     if not str(sp.get("ok_prezzo", "")).strip():
         err.append("manca 'ok_prezzo': prezzi e promozioni solo con l'ok scritto di Valerio (scrivi data e parole della richiesta)")
     testi = {k: v for k, v in sp.items() if k in ("capitoli", "gancio", "soluzione", "fissa", "lavora", "dose", "chiusura", "didascalia", "prezzo")}
@@ -326,8 +381,8 @@ em{font-style:normal;color:var(--acc)}
 <div id="sB" class="scene">
  <div id="nameB" class="abs">%%S_NOME%%</div><div id="subB" class="abs">%%S_SUB%%</div>
  <div id="px" class="abs%%P_DUE%%"><div class="l">%%P_ETI%%</div>
-  <div id="old">%%P_PRIMA%%<i id="strike"></i></div>
-  <div id="new"><span id="newn">%%P_PRIMA_N%%</span> €<span class="iva" style="color:var(--hl)">%%P_IVA%%</span></div>
+  <div id="old"%%OLD_HIDE%%>%%P_PRIMA%%<i id="strike"></i></div>
+  <div id="new">%%P_NEW%%</div>
   <div id="save">%%P_RISP%%</div><div id="perkg">%%P_KG%%</div><div id="nota">%%P_NOTA%%</div><div id="cond">%%P_COND%%</div>
  </div>
 </div>
@@ -353,8 +408,8 @@ em{font-style:normal;color:var(--acc)}
  <img id="skE" class="abs" src="%%FOTO%%">
  <div id="lcard" class="abs"><img src="%%LOGO%%"></div>
  <div id="nameE" class="abs">%%E_NOME%%</div><div id="subE" class="abs">%%E_SUB%%</div>
- <div id="priceE" class="abs">%%P_ORA%%<span class="iva">%%P_IVA%%</span></div>
- <div id="insE" class="abs">%%E_INVECE%% <s>%%P_PRIMA%%</s></div>
+ <div id="priceE" class="abs">%%E_PRICE%%</div>
+ <div id="insE" class="abs">%%E_INS%%</div>
  <div id="cta" class="abs"><div class="a">%%E_CTA1%%</div><div class="b">%%E_CTA2%%</div></div>
  <div id="bancoE" class="abs">%%E_BANCO%%</div><div id="spedE" class="abs">%%E_SPED%%</div><div id="valE" class="abs">%%E_VAL%%</div><div id="condE" class="abs">%%E_COND%%</div>
  <div id="legE" class="abs">%%E_LEG%%</div>
@@ -363,7 +418,7 @@ em{font-style:normal;color:var(--acc)}
 %%TAGS%%
 <img id="logo" class="abs" src="%%LOGO%%">
 <script>
-const T=%%TEMPI%%, PRIMA=%%N_PRIMA%%, ORA=%%N_ORA%%, NCARD=%%NCARD%%, MM=%%L_MM%%, NP=%%NPASSI%%;
+const T=%%TEMPI%%, PRIMA=%%N_PRIMA%%, ORA=%%N_ORA%%, NCARD=%%NCARD%%, MM=%%L_MM%%, NP=%%NPASSI%%, SENZA=%%SENZA%%;
 const E=x=>x<0?0:x>1?1:1-Math.pow(1-x,3), L=(a,b,u)=>a+(b-a)*u, cl=x=>Math.max(0,Math.min(1,x));
 const IO=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
 const back=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
@@ -417,10 +472,10 @@ function render(t){
  ap($('nameB'),t,b+0.35); ap($('subB'),t,b+0.55);
  ap($('px'),t,b+0.6,0.5,46);
  const k0=b+1.35, k1=b+2.15;                    // il prezzo scende da PRIMA a ORA
- const ku=IO((t-k0)/(k1-k0)); $('newn').textContent=Math.round(L(PRIMA,ORA,ku));
+ const ku=IO((t-k0)/(k1-k0)); if(!SENZA) $('newn').textContent=Math.round(L(PRIMA,ORA,ku));
  const larg=$('new').offsetWidth, amp=Math.max(0.02,Math.min(0.09,(880-44-16-larg)/larg));   // il colpo non deve far uscire "+ IVA 4%" dal riquadro
  $('new').style.transform=`scale(${1+amp*bump(t,k1-0.05,0.38)})`;
- $('old').style.opacity=E((t-(k0-0.15))/0.3); $('strike').style.width=(E((t-(k0+0.05))/0.4)*112)+'%';
+ if(!SENZA){$('old').style.opacity=E((t-(k0-0.15))/0.3);} $('strike').style.width=(E((t-(k0+0.05))/0.4)*112)+'%';
  pop($('save'),t,k1+0.05,0.45);
  for(const el of document.querySelectorAll('#new .iva .p,#new .iva .q')) el.style.opacity=E((t-(k1+0.3))/0.35);   // il totale IVA inclusa arriva a conto finito
  ap($('perkg'),t,k1+0.5,0.4,16); ap($('nota'),t,k1+0.5,0.4,16); ap($('cond'),t,k1+0.62,0.4,16);
@@ -473,7 +528,10 @@ def box_lavora(la):
 
 def build_html(sp):
     a, d, b1, b2, hl = s4kit._pal(sp.get("colore", "studio4"))
-    pr, g, s, la, do, ch = sp["prezzo"], sp["gancio"], sp["soluzione"], sp["lavora"], sp["dose"], sp["chiusura"]
+    senza = bool(sp.get("senza_prezzi"))
+    pr = sp["prezzo"] if not senza else {"prima": 2, "ora": 1, "etichetta": sp["offerta"]["etichetta"], "risparmio": sp["offerta"]["pill"],
+                                          "al_kg": "", "nota": "", "condizione": sp["offerta"].get("condizione", "")}
+    g, s, la, do, ch = sp["gancio"], sp["soluzione"], sp["lavora"], sp["dose"], sp["chiusura"]
     co = do["conto"]
     foto = (REPO / sp["foto"]).resolve()
     if not foto.exists():
@@ -489,12 +547,21 @@ def build_html(sp):
                f'<span class="q">{esc(pr["ivato_testo"])}</span>')
     elif iva and pr.get("iva_inclusa"):   # prezzi gia' IVA inclusa: "IVA" sopra e "inclusa" sotto, a destra del prezzo
         iva = iva_html(pr)
+    if senza:   # niente prezzi: "SUPER OFFERTA" al posto del prezzo grande, nel riquadro e nella chiusura
+        o = sp["offerta"]
+        p_new = f'<span id="newn" style="font-size:{o.get("px_b", 132)}px;line-height:1.02;letter-spacing:-3px;display:block;margin-top:{o.get("top_b", 0)}px">{o["grande"]}</span>'
+        e_price = f'<span style="font-size:{o.get("px_e", 92)}px;line-height:1.02;letter-spacing:-2px;display:block">{o["grande"]}</span>'
+        e_ins, old_hide, e_px = esc(o["chiusura_sotto"]), ' style="display:none"', "92"
+    else:
+        p_new = f'<span id="newn">{pr["prima"]:g}</span> €<span class="iva" style="color:var(--hl)">{iva}</span>'
+        e_price, e_ins, old_hide, e_px = f'{esc(euro(pr["ora"]))}<span class="iva">{iva}</span>', f'{esc(ch["invece"])} <s>{esc(euro(pr["prima"]))}</s>', "", None
     v = {
+        "P_NEW": p_new, "E_PRICE": e_price, "E_INS": e_ins, "OLD_HIDE": old_hide, "SENZA": "true" if senza else "false",
         "F400": (KIT / "fonts" / "Poppins-Regular.ttf").as_uri(), "F500": (KIT / "fonts" / "Poppins-Medium.ttf").as_uri(),
         "F700": (KIT / "fonts" / "Poppins-Bold.ttf").as_uri(),
         "ACC": a, "DARK": d, "BG1": b1, "BG2": b2, "HL": hl, "PR": ARANCIO, "S4": VERDE,
         "FOTO": foto.as_uri(), "LOGO": LOGO.as_uri(),
-        "BOL_A": esc(g["bollino"][0]), "BOL_B": "−" + esc(euro(pr["prima"] - pr["ora"])), "BOL_C": esc(g["bollino"][1]),
+        "BOL_A": esc(g["bollino"][0]), "BOL_B": esc(sp["offerta"]["bollino_b"]) if senza else "−" + esc(euro(pr["prima"] - pr["ora"])), "BOL_C": esc(g["bollino"][1]),
         "BOL_D": esc(g.get("nastro", "")), "P_IVA": iva, "E_PX": "150" if lunga else "156" if pr.get("iva") else "176",
         "B_PX": "200" if lunga else "212",
         "G_TITOLO": g["titolo"], "G_PX": f'{g.get("titolo_px", 112):g}', "G_PILL": esc(g["pill"]),

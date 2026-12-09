@@ -1,0 +1,112 @@
+{
+ "id": "turbo_root_super",
+ "prodotto": "turbo",
+ "colore": "oliva",
+ "foto": "kit/assets/foto/turbo20.png",
+ "note_interne": "Versione senza prezzi (\"super offerta\"): nessuna cifra in euro, nessuna IVA. Prezzo solo su richiesta in WhatsApp.",
+ "tempi": {
+  "b": 2.5,
+  "c": 7.5,
+  "d": 14.4,
+  "e": 19.7,
+  "fine": 23.6
+ },
+ "capitoli": [
+  "Prima del trapianto",
+  "La soluzione · super offerta",
+  "Come lavora",
+  "Quando e quanto"
+ ],
+ "gancio": {
+  "titolo": "Fosforo solubile<br>più acidi umici:<small><em>la base di un buon trapianto</em></small>",
+  "pill": "Turbo Root WG in super offerta 👇",
+  "bollino": [
+   "OFFERTA",
+   "sacco da 20 kg"
+  ],
+  "nastro": "fino ad esaurimento scorte",
+  "titolo_px": 104
+ },
+ "soluzione": {
+  "nome": "Turbo Root WG",
+  "sub": "Concime organo-minerale NPK 3-16-18"
+ },
+ "fissa": "Super offerta · fino ad esaurimento scorte",
+ "lavora": {
+  "titolo": "Come lavorano gli <em>acidi umici</em>",
+  "passi": [
+   [
+    "Proteggono <em>il fosforo</em>",
+    "Nei terreni calcarei frenano il blocco da parte del calcio"
+   ],
+   [
+    "Chelano <em>il ferro</em>",
+    "Aiutano a tenerlo in soluzione anche a pH alto"
+   ],
+   [
+    "Trattengono <em>i nutrienti</em>",
+    "Potassio, calcio e magnesio restano vicino alla radice"
+   ]
+  ],
+  "voci": [
+   [
+    "P",
+    "Fosforo (P<sub>2</sub>O<sub>5</sub>) 16%",
+    "Tutto solubile in acqua"
+   ],
+   [
+    "🌱",
+    "Estratti umici 29%",
+    "L'attivatore dichiarato in etichetta"
+   ],
+   [
+    "K",
+    "Potassio (K<sub>2</sub>O) 18%",
+    "Con poco azoto: 3%, tutto organico"
+   ]
+  ],
+  "pill": "Titoli letti sull'etichetta del sacco"
+ },
+ "dose": {
+  "label": "Dose da etichetta · orticole",
+  "grande": "15–20 kg/ha",
+  "sotto": "Al suolo, una sola volta, prima del trapianto",
+  "chip": [
+   "💧",
+   "In fertirrigazione: <b>2–4 kg/ha</b>, da 2 a 5 volte"
+  ],
+  "conto": {
+   "label": "Il conto già fatto",
+   "riga1": "1 sacco = 1 ettaro",
+   "sotto1": "alla dose piena, al suolo",
+   "riga2": "Su 1.000 m² di serra",
+   "riga3": "1,5–2 kg di prodotto",
+   "riga4": ""
+  }
+ },
+ "chiusura": {
+  "nome": "Turbo Root WG",
+  "sub": "sacco da 20 kg",
+  "invece": "invece di",
+  "cta1": "💬 Scrivi TURBO su WhatsApp",
+  "cta2": "393 666 4394",
+  "banco": "oppure passa al banco di <em>Studio 4, a Vittoria.</em>",
+  "spedizione": "Spediamo in tutta Italia",
+  "validita": "Super offerta valida fino ad esaurimento scorte",
+  "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.",
+  "condizione": "Offerta riservata al pagamento contestuale all'acquisto"
+ },
+ "didascalia": "Super offerta su Turbo Root WG, fino ad esaurimento scorte: sacco da 20 kg. Scrivi TURBO su WhatsApp e ti diciamo il prezzo. 🌱\n\nFosforo solubile più acidi umici: la base di un buon trapianto. Turbo Root WG li porta insieme: è un concime organo-minerale NPK 3-16-18 con estratti umici al 29%, fosforo (P₂O₅) 16% tutto solubile in acqua, potassio (K₂O) 18%, poco azoto (3%, tutto organico), più ferro, manganese e zinco chelati e molibdeno.\n\n💧 Dose da etichetta (orticole)\n• Al suolo: 15–20 kg/ha, una sola volta prima del trapianto\n• In fertirrigazione: 2–4 kg/ha, da 2 a 5 volte, prima e durante il ciclo\nIl conto già fatto: un sacco copre 1 ettaro alla dose piena. Su 1.000 m² di serra servono 1,5–2 kg.\nNon mescolarlo con nitrato di calcio, rame, zolfo, oli minerali o prodotti acidi.\n\n💡 Come lavorano gli acidi umici\n• Proteggono il fosforo: nei terreni calcarei il calcio tende a bloccarlo, gli acidi umici frenano questo blocco\n• Chelano il ferro: da chelanti naturali aiutano a tenerlo in soluzione anche a pH alto\n• Trattengono i nutrienti: potassio, calcio e magnesio restano vicino alla radice\nE il fosforo nel terreno si sposta di pochi millimetri l'anno: per questo si dà solubile e prima del trapianto, così la radice nuova lo trova vicino. Col terreno freddo, poi, la radice ne assorbe meno anche dove il fosforo c'è.\n\n📌 Salva il video: dose e conto restano a portata di mano.\n\nQuando trapianti? Scrivilo nei commenti e ti diciamo quando darlo.\n\nChiedi al banco: Studio 4, Vittoria. Scrivi TURBO su WhatsApp al 393 666 4394. Consulenza gratuita dei nostri tecnici, spediamo in tutta Italia.\n\nSuper offerta valida fino ad esaurimento scorte. Offerta riservata al pagamento contestuale all'acquisto. Dosi da etichetta. Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #turboroot #acidiumici #trapianto #vittoria",
+ "senza_prezzi": true,
+ "richiesta": "9/12/2026 08:27 Valerio: \"mi rifai quello del turbo root tiktok ma senza prezzi,sponsorizzando una super offerts\"",
+ "offerta": {
+  "etichetta": "Fino ad esaurimento scorte · sacco da 20 kg",
+  "grande": "SUPER<br>OFFERTA",
+  "pill": "Prezzo su WhatsApp",
+  "bollino_b": "SUPER",
+  "chiusura_sotto": "Chiedi il prezzo su WhatsApp",
+  "condizione": "Offerta riservata al pagamento contestuale all'acquisto",
+  "px_b": 106,
+  "px_e": 92
+ }
+}
