@@ -982,14 +982,15 @@
   "nome": "Precise",
   "tipo": "fungicida sistemico (propamocarb cloridrato, FRAC 28)",
   "reg": "18425",
-  "fonte": "etichetta autorizzata (16/10/2023) e Prontuario",
+  "fonte": "etichetta autorizzata PDF (16/10/2023)",
   "dosi": [
    "3 ml/m²"
   ],
   "fatti": [
-   "solo vivai e semenzai in serra",
-   "1 applicazione l'anno",
-   "contro Pythium"
+   "solo vivai e semenzai in serra (melone, cetriolo da consumo fresco, lattuga, pomodoro, ornamentali)",
+   "1 applicazione l'anno, almeno 28 giorni prima del trapianto",
+   "soluzione da usare in giornata",
+   "stimola radicazione e sviluppo vegetativo"
   ],
   "foto": "precise"
  }
