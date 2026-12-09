@@ -8,10 +8,10 @@
   "previcur_energy"
  ],
  "copertina": {
-  "tag": "Serra · Pythium",
-  "titolo": "Propamocarb:<br><em>3 prodotti, 3 usi.</em>",
-  "sotto": "Previter, Precise e Previcur Energy: <span>la differenza vera.</span>",
-  "box": "Dove si usa ognuno. Scorri.",
+  "tag": "Serra · Marciume del colletto",
+  "titolo": "Piantine che<br><em>marciscono in serra?</em>",
+  "sotto": "Pythium: <span>Previter, Precise o Previcur Energy?</span>",
+  "box": "Cosa cambia tra i tre. Scorri.",
   "sopra": true,
   "grande": true
  },
@@ -19,7 +19,7 @@
   {
    "tipo": "schede",
    "tag": "Prima di tutto",
-   "titolo": "Cosa fa<br><em>il propamocarb.</em>",
+   "titolo": "Pythium e marciume:<br><em>cosa fa il propamocarb.</em>",
    "voci": [
     [
      "🌱",
@@ -140,6 +140,6 @@
    "fonte": "Etichette autorizzate."
   }
  ],
- "didascalia": "Propamocarb: stessa sostanza, usi diversi. 🔵\n\nÈ assorbito dalle radici e agisce sugli oomiceti (Pythium, Phytophthora, peronospore). Va dato in prevenzione o ai primi sintomi. Non controlla botrite, oidio o alternaria.\n\n💧 Previter: a goccia in serra 2 l/ha, max 4 volte ogni 7–15 giorni. Su cetriolo anche sulle foglie (1,5–1,7 l/ha).\n🌿 Precise: solo vivai e semenzai, 3 ml/m² (in 3–6 l d'acqua) prima o subito dopo la semina, una volta l'anno e almeno 28 giorni prima del trapianto. Stimola anche la radicazione. Soluzione da usare in giornata.\n🍅 Previcur Energy: propamocarb più fosetil-Al, due meccanismi diversi. Sulle foglie di pomodoro e cetriolo in serra 2,5 l/ha ogni 7–10 giorni, max 2 l'anno; al terreno al trapianto.\n\n⚠️ Previter non va con prodotti alcalini né oli minerali. Previcur Energy: sconsigliato con rame e concimi fogliari azotati.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #pythium #serra #fungicidi #vittoria",
+ "didascalia": "Piantine che marciscono in serra? Moria di piantine e marciume del colletto da Pythium: ecco quale propamocarb scegliere. 🔵\n\nPreviter, Precise e Previcur Energy hanno la stessa sostanza ma usi diversi. Il propamocarb è assorbito dalle radici e agisce sugli oomiceti (Pythium, Phytophthora, peronospore). Va dato in prevenzione o ai primi sintomi. Non controlla botrite, oidio o alternaria.\n\n💧 Previter: a goccia in serra 2 l/ha, max 4 volte ogni 7–15 giorni. Su cetriolo anche sulle foglie (1,5–1,7 l/ha).\n🌿 Precise: solo vivai e semenzai, 3 ml/m² (in 3–6 l d'acqua) prima o subito dopo la semina, una volta l'anno e almeno 28 giorni prima del trapianto. Stimola anche la radicazione. Soluzione da usare in giornata.\n🍅 Previcur Energy: propamocarb più fosetil-Al, due meccanismi diversi. Sulle foglie di pomodoro e cetriolo in serra 2,5 l/ha ogni 7–10 giorni, max 2 l'anno; al terreno al trapianto.\n\n⚠️ Previter non va con prodotti alcalini né oli minerali. Previcur Energy: sconsigliato con rame e concimi fogliari azotati.\n\nDosi da etichetta. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #agricoltura #coltivazioneinserra #pythium #vittoria",
  "id": "propamocarb_confronto"
 }
