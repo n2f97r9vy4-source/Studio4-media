@@ -1,5 +1,5 @@
 #!/bin/bash
-# IG=1 -> versione Reel Instagram (scheda ridotta al 90% e alzata, fuori dalle fasce coperte dall'interfaccia)
+# IG=1 -> versione Reel Instagram (pagine 1080x1920 a tutto schermo, testi nelle zone libere dall'interfaccia)
 # uso: [SEC=3.2] mkvid.sh out.mp4 img1 img2 ...   (SEC = secondi per pagina, dissolvenza 0,4 s)
 SEC=${SEC:-3.2}; STEP=$(python3 -c "print(round($SEC-0.4,2))")
 out=$1; shift; n=$#; i=0; args=""; 
@@ -10,7 +10,7 @@ for k,f in enumerate(sys.argv[1:]):
     s=Image.open(f).convert('RGB')
     bg=s.resize((1536,1920)).crop((228,0,1308,1920)).filter(ImageFilter.GaussianBlur(45))
     if os.environ.get('IG'):
-        c=s.resize((972,1215),Image.LANCZOS);bg.paste(c,(54,190))
+        bg=s.resize((1080,1920),Image.LANCZOS)
     else:
         bg.paste(s,(0,285))
     bg.save(f'/tmp/ref/v{k}.png')

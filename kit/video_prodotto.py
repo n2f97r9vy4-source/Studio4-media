@@ -3,7 +3,7 @@
 Uso: python3 kit/video_prodotto.py kit/prodotti_video/<id>.json
 Pagine: 1 copertina laterale con il problema in grande, 2 dosi, 3 a cosa serve, 4 lo sapevi.
 Scrive settimane/2026-11-30/img/<id>_1..4.jpg, reel_tiktok/<id>_tiktok.mp4, kit/prodotti_video/<id>_didascalia.txt"""
-import sys, json, subprocess
+import sys, json, subprocess, os
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import s4kit as K
@@ -36,10 +36,14 @@ resto = {"tipo": "carosello", "colore": u["colore"], "argomento": u["argomento"]
          "slide": [{"tipo": "copertina", "tag": c.get("tag"), "titolo": c.get("titolo", "x"), "sotto": c.get("sotto", "x"),
                     "box": c.get("box", "x"), "foto": None if c.get("emoji") else u["foto"], "emoji": c.get("emoji"), "larghezza_foto": c.get("larghezza_media", 420), "sopra": c.get("sopra")}] + u["slide"]}
 html_resto = K.html_carosello(resto)
+IG = bool(os.environ.get("IG"))  # Reel Instagram: pagine a tutto schermo 1080x1920, testi dentro le zone libere dall'interfaccia
+if IG:
+    IGCSS = ".s{height:1920px;margin-bottom:0}.tag,.num{top:312px}.logo{top:302px}.col{top:382px;bottom:325px}.cv{top:382px;bottom:335px}"
+    html_resto = html_resto.replace("</style>", IGCSS + "</style>", 1)
 K.TMP.mkdir(exist_ok=True)
-files = [OUT / f'{u["id"]}_{i}.jpg' for i in range(1, len(u["slide"]) + 2)]
+files = [OUT / f'{u["id"]}{"_ig" if IG else ""}_{i}.jpg' for i in range(1, len(u["slide"]) + 2)]
 with sync_playwright() as pw:
-    b = pw.chromium.launch(); p = b.new_page(viewport={"width": 1080, "height": 1350})
+    b = pw.chromium.launch(); p = b.new_page(viewport={"width": 1080, "height": 1920 if IG else 1350})
     if not STD:
         f = K.TMP / "cov.html"; f.write_text(html_cover, encoding="utf-8"); p.goto(f.as_uri()); p.wait_for_timeout(700); p.evaluate(FIT)
         print("copertina, dimensioni righe:", p.evaluate("()=>[...document.querySelectorAll('.l')].map(e=>e.style.fontSize)"))
@@ -57,5 +61,7 @@ with sync_playwright() as pw:
 e, a = K.controlla_testi({**resto, "prodotti": u["prodotti"], "didascalia": u["didascalia"], "tipo": "carosello", "slide": u["slide"]}, json.loads((K.KIT / "prodotti.json").read_text(encoding="utf-8")))
 print("controlli:", [x for x in e if "storia" not in x and "campo" not in x], a)
 (K.KIT / "prodotti_video" / f'{u["id"]}_didascalia.txt').write_text(K.didascalia_finale(u["didascalia"]), encoding="utf-8")
-subprocess.run(["bash", str(K.KIT / "mkvid.sh"), str(K.REPO / "reel_tiktok" / f'{u["id"]}_tiktok.mp4')] + [str(x) for x in files], check=True)
-print("video:", K.REPO / "reel_tiktok" / f'{u["id"]}_tiktok.mp4')
+dest = (K.REPO / "reel_instagram" / f'{u["id"]}_instagram.mp4') if IG else (K.REPO / "reel_tiktok" / f'{u["id"]}_tiktok.mp4')
+dest.parent.mkdir(exist_ok=True)
+subprocess.run(["bash", str(K.KIT / "mkvid.sh"), str(dest)] + [str(x) for x in files], check=True)
+print("video:", dest)
