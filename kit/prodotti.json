@@ -532,11 +532,12 @@
  },
  "cubico": {
   "nome": "Cubico",
-  "tipo": "concime: rame complessato al 100% (acido gluconico, acidi poliidrossicarbossilici)",
+  "tipo": "concime: rame complessato con acido gluconico e monoetanolammina; consentito in agricoltura biologica",
   "reg": "",
-  "fonte": "scheda del produttore e Prontuario",
+  "fonte": "etichetta (foto 9/12/2026), scheda del produttore e Prontuario",
   "dosi": [
    "2–3 l/ha",
+   "200–400 ml/hl",
    "0,3–0,5 l/hl"
   ],
   "fatti": [],
