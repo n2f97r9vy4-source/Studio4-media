@@ -84,7 +84,7 @@ h1 .b,h1 .o{color:#fff;background:var(--acc);border-radius:.19em;padding:.03em .
 h1 .o{background:var(--ora)}
 .sub{flex:none;font-weight:700;font-size:30px;line-height:1.2;color:var(--ora);margin-top:12px;letter-spacing:-.3px;white-space:nowrap;display:flex;
  align-items:center;justify-content:space-between}
-.leg{display:flex;align-items:center;gap:8px;font-weight:700;font-size:19px;letter-spacing:0;color:var(--dark)}
+.leg{display:flex;align-items:center;gap:8px;font-weight:700;font-size:20px;letter-spacing:0;color:var(--dark)}
 .leg i{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--acc)}
 .leg i.a{background:var(--ora);margin-left:12px}
 .rows{flex:1 1 0;min-height:0;display:flex;flex-direction:column;gap:8px;margin-top:16px}
@@ -116,6 +116,7 @@ h1 .o{background:var(--ora)}
  margin:0 -3px;z-index:2}
 .nu{flex:none;width:58px;display:flex;align-items:center;justify-content:center;padding-left:12px;font-weight:700;font-size:54px;letter-spacing:-2px;color:var(--acc)}
 .tx2{flex:none;display:flex;flex-direction:column;justify-content:center;padding-left:12px;min-width:0}
+.cl{white-space:nowrap}
 .n1{color:var(--acc)}
 .n2{color:var(--ora)}
 .n2 em{color:var(--dark);margin:0 7px 0 0}
@@ -224,13 +225,13 @@ def riga_coppia(r, i, t0, sp, crediti, usate):
     """Riga "due prodotti insieme": le due confezioni con il più in mezzo, i due nomi (verde il primo, arancione il secondo) con le
     colture, e le caselle di quello che controllano (bordo verde insetti e acari, arancione malattie).
     Con "numerate" e "perche" diventa la riga tecnica: numero, nomi su una riga, sostanze attive e perché si usano insieme."""
-    wf = sp.get("larghezza_foto", 64); wt = sp.get("larghezza_testo", 300); num = sp.get("numerate")
+    wf = sp.get("larghezza_foto", 64); wt = sp.get("larghezza_testo", 300); num = sp.get("numerate"); ov = sp.get("sovrapposizione", 3)
     o = [f'<div class="row" style="--fascia:{r.get("fascia", "var(--acc)")}" data-a="{t0:.2f}" data-m="sx" data-d="0.55">']
     if num:
         o.append(f'<div class="nu" data-z data-a="{t0 + .08:.2f}" data-m="pop">{i + 1}</div>')
-    largo = wf * 2 + 20 + (8 if num else 20)
+    largo = wf * 2 + 26 - 2 * ov + (8 if num else 20)
     o.append(f'<div class="pp" style="width:{largo}px;padding-left:{8 if num else 20}px" data-a="{t0 + .12:.2f}" data-m="pop">'
-             f'<div class="ph" style="width:{wf}px"><img src="{foto_prodotto(r["foto"][0])}"></div><div class="piu">+</div>'
+             f'<div class="ph" style="width:{wf}px"><img src="{foto_prodotto(r["foto"][0])}"></div><div class="piu" style="margin:0 -{ov}px">+</div>'
              f'<div class="ph" style="width:{wf}px"><img src="{foto_prodotto(r["foto"][1])}"></div></div>')
     col2 = "var(--acc)" if sp.get("stesso_colore") else "var(--ora)"
     if r.get("perche"):

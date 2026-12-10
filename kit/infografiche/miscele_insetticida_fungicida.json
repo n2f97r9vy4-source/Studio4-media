@@ -1,18 +1,17 @@
 {
  "id": "miscele_insetticida_fungicida",
  "riga": "coppia",
- "dove": "Ortaggi in serra",
- "titolo": "INSETTICIDA [+] FUNGICIDA",
- "sottotitolo": "7 abbinamenti: un solo passaggio, due bersagli",
- "colonne": [
-  "I due prodotti e le colture",
-  "[v]Insetti e acari[a]Malattie"
+ "titolo": [
+  "[INSETTICIDA]",
+  "{+ FUNGICIDA}"
  ],
- "altezza_riga": 118,
- "larghezza_foto": 70,
- "larghezza_testo": 196,
+ "sottotitolo": "Ortaggi in serra: un solo passaggio, due bersagli",
+ "larghezza_foto": 54,
+ "sovrapposizione": 9,
+ "larghezza_testo": 358,
  "durata": 15,
- "passo": 0.66,
+ "passo": 0.72,
+ "seme": 7,
  "righe": [
   {
    "foto": [
@@ -23,26 +22,19 @@
     "Altacor",
     "Switch"
    ],
-   "colture": "pomodoro · peperone|melanzana",
+   "colture": "pomodoro, peperone, melanzana",
    "bersagli": [
     {
-     "foto": "tuta_frutti.jpg",
-     "nome": "Tuta",
-     "tipo": "ins"
-    },
-    {
-     "foto": "nottua_gialla.jpg",
-     "nome": "Nottua|gialla",
-     "tipo": "ins"
-    },
-    {
-     "foto": "spodoptera.jpg",
-     "nome": "Spodoptera",
+     "foto": [
+      "tuta_frutti.jpg",
+      "nottua_gialla.jpg"
+     ],
+     "nome": "Tuta e nottue",
      "tipo": "ins"
     },
     {
      "foto": "muffa_grigia.jpg",
-     "nome": "Muffa|grigia",
+     "nome": "Muffa grigia",
      "tipo": "mal"
     }
    ]
@@ -56,22 +48,15 @@
     "Affirm",
     "Cidely Top"
    ],
-   "colture": "pomodoro · peperone|melanzana",
+   "colture": "pomodoro, peperone, melanzana",
    "bersagli": [
     {
-     "foto": "tuta_mine.jpg",
-     "nome": "Tuta",
+     "foto": [
+      "tuta_mine.jpg",
+      "spodoptera.jpg"
+     ],
+     "nome": "Tuta e nottue",
      "tipo": "ins"
-    },
-    {
-     "foto": "nottua_gialla_2.jpg",
-     "nome": "Nottue",
-     "tipo": "ins"
-    },
-    {
-     "foto": "oidio_pomodoro.jpg",
-     "nome": "Oidio",
-     "tipo": "mal"
     },
     {
      "foto": "cladosporiosi.jpg",
@@ -89,7 +74,7 @@
     "Laser 120 SC",
     "Dagonis"
    ],
-   "colture": "pomodoro · peperone|zucchino · cetriolo",
+   "colture": "peperone, zucchino, cetriolo",
    "bersagli": [
     {
      "foto": "tripidi.jpg",
@@ -97,18 +82,8 @@
      "tipo": "ins"
     },
     {
-     "foto": "minatrice.jpg",
-     "nome": "Minatrici",
-     "tipo": "ins"
-    },
-    {
      "foto": "oidio_zucchino.jpg",
      "nome": "Oidio",
-     "tipo": "mal"
-    },
-    {
-     "foto": "alternaria.jpg",
-     "nome": "Alternariosi",
      "tipo": "mal"
     }
    ]
@@ -122,59 +97,20 @@
     "Sivanto Prime",
     "Ranman Top"
    ],
-   "colture": "pomodoro · zucchino|cetriolo · cocomero",
+   "colture": "pomodoro, zucchino, cetriolo",
    "bersagli": [
     {
      "foto": "mosca_bianca_2.jpg",
-     "nome": "Mosca|bianca",
+     "nome": "Mosca bianca",
      "tipo": "ins"
     },
     {
-     "foto": "afidi.jpg",
-     "nome": "Afidi",
-     "tipo": "ins"
-    },
-    {
-     "foto": "peronospora.jpg",
+     "foto": [
+      "peronospora.jpg",
+      "peronospora_cetriolo.jpg"
+     ],
      "nome": "Peronospora",
-     "tipo": "mal",
-     "dove": "pomodoro"
-    },
-    {
-     "foto": "peronospora_cetriolo.jpg",
-     "nome": "Peronospora",
-     "tipo": "mal",
-     "dove": "cucurbitacee"
-    }
-   ]
-  },
-  {
-   "foto": [
-    "milbeknock",
-    "teldor"
-   ],
-   "prodotti": [
-    "Milbeknock",
-    "Teldor Plus"
-   ],
-   "colture": "pomodoro · melanzana|zucchino · cetriolo",
-   "bersagli": [
-    {
-     "foto": "ragnetto.jpg",
-     "nome": "Ragnetto|rosso",
-     "tipo": "ins"
-    },
-    {
-     "foto": "eriofide.jpg",
-     "nome": "Eriofide|rugginoso",
-     "tipo": "ins"
-    },
-    {
-     "foto": "muffa_grigia_2.jpg",
-     "nome": "Muffa grigia",
-     "tipo": "mal",
-     "peso": 2,
-     "fuoco": "50% 30%"
+     "tipo": "mal"
     }
    ]
   },
@@ -187,26 +123,17 @@
     "Kanemite",
     "Vivando"
    ],
-   "colture": "pomodoro · peperone · melanzana|zucchino · cetriolo",
+   "colture": "melanzana, zucchino, cetriolo",
    "bersagli": [
     {
      "foto": "ragnetto_rosso.jpg",
      "nome": "Ragnetto rosso",
-     "tipo": "ins",
-     "peso": 2,
-     "fuoco": "50% 40%"
+     "tipo": "ins"
     },
     {
      "foto": "oidio_pomodoro.jpg",
      "nome": "Oidio",
-     "tipo": "mal",
-     "dove": "solanacee"
-    },
-    {
-     "foto": "oidio_zucchino.jpg",
-     "nome": "Oidio",
-     "tipo": "mal",
-     "dove": "cucurbitacee"
+     "tipo": "mal"
     }
    ]
   },
@@ -219,22 +146,15 @@
     "Kristal 32 WG",
     "Taegro"
    ],
-   "colture": "pomodoro · peperone|melanzana · cetriolo",
+   "colture": "pomodoro, peperone, melanzana",
    "bersagli": [
     {
-     "foto": "tuta_larva.jpg",
-     "nome": "Tuta",
+     "foto": [
+      "tuta_larva.jpg",
+      "plusia.jpg"
+     ],
+     "nome": "Tuta e plusia",
      "tipo": "ins"
-    },
-    {
-     "foto": "plusia.jpg",
-     "nome": "Plusia",
-     "tipo": "ins"
-    },
-    {
-     "foto": "oidio_pomodoro.jpg",
-     "nome": "Oidio",
-     "tipo": "mal"
     },
     {
      "foto": "alternaria.jpg",
@@ -244,7 +164,7 @@
    ]
   },
   {
-   "attesa": "manca la foto di Teppeki (o Foriba o Velmeri 500 WG): quando arriva va scontornata in kit/assets/foto/teppeki.png e il sottotitolo diventa \"8 abbinamenti\"",
+   "attesa": "manca la foto di Teppeki (o Foriba o Velmeri 500 WG): quando arriva va scontornata in kit/assets/foto/teppeki.png; la riga prende il posto di un'altra (massimo 6 righe)",
    "foto": [
     "teppeki",
     "signum"
@@ -253,22 +173,16 @@
     "Teppeki",
     "Signum"
    ],
-   "colture": "pomodoro · peperone",
+   "colture": "pomodoro, peperone",
    "bersagli": [
     {
      "foto": "afidi.jpg",
      "nome": "Afidi",
-     "tipo": "ins",
-     "peso": 2
+     "tipo": "ins"
     },
     {
-     "foto": "muffa_grigia.jpg",
-     "nome": "Muffa|grigia",
-     "tipo": "mal"
-    },
-    {
-     "foto": "oidio_pomodoro.jpg",
-     "nome": "Oidio",
+     "foto": "muffa_grigia_2.jpg",
+     "nome": "Muffa grigia",
      "tipo": "mal"
     }
    ]
@@ -276,8 +190,8 @@
  ],
  "striscia": {
   "etichetta": "Prima di miscelare",
-  "testo": "Fai la {prova di miscibilità} in poca acqua. Vale il {tempo di carenza più lungo} e ogni prodotto va solo sulle colture della sua etichetta."
+  "testo": "Fai la {prova di miscibilità} in poca acqua. Vale la {carenza più lunga}, ogni prodotto solo sulle colture della sua etichetta."
  },
- "invito": "Li trovi al banco di [Studio 4] · Vittoria (RG) · WhatsApp 393 666 4394",
- "didascalia": "PROVA\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n#studio4srl #agricoltura"
+ "invito": "Al banco di Vittoria (RG) · WhatsApp [393 666 4394]",
+ "didascalia": "🧪 Insetticida più fungicida in un solo passaggio: sei abbinamenti per gli ortaggi in serra.\n\n1️⃣ Altacor + Switch: Tuta e nottue più muffa grigia su pomodoro, peperone e melanzana. In botte Altacor entra prima degli altri formulati.\n\n2️⃣ Affirm + Cidely Top: Tuta e nottue più oidio, alternariosi e cladosporiosi su pomodoro, peperone e melanzana. Con Affirm alveari tolti o coperti durante il trattamento e per le 24 ore dopo.\n\n3️⃣ Laser 120 SC + Dagonis: tripidi più oidio su peperone, pomodoro, zucchino e cetriolo; su pomodoro e peperone Dagonis ha anche l'alternariosi, sulle cucurbitacee si usa da inizio fioritura. La sua etichetta sconsiglia le miscele con emulsioni e siliconici: Laser è una sospensione.\n\n4️⃣ Sivanto Prime + Ranman Top: mosca bianca e afidi più peronospora su pomodoro, zucchino, cetriolo e cocomero. In fioritura Sivanto Prime non va con i fungicidi del gruppo FRAC 3: Ranman Top è del gruppo 21. In serra solo in strutture permanenti e chiuse; su alcune varietà di cetriolo può dare fitotossicità.\n\n5️⃣ Kanemite + Vivando: ragnetto rosso più oidio su melanzana, zucchino, cetriolo, pomodoro e peperone. Kanemite lavora sulle forme mobili e non va con dodina e fosetil alluminio.\n\n6️⃣ Kristal 32 WG + Taegro: Tuta, nottue e plusia più alternariosi e oidio su pomodoro, peperone e melanzana. Due microrganismi selettivi verso insetti utili e impollinatori; Kristal sulle larve giovani, meglio verso sera.\n\n🔁 Altacor (IRAC 28), Affirm (IRAC 6) e Kristal (IRAC 11A) hanno lo stesso bersaglio con tre meccanismi diversi: si alternano.\n\n⚠️ Prima di miscelare: prova di miscibilità in poca acqua. Vale la carenza più lunga e ogni prodotto resta sulle colture della sua etichetta.\n\n📍 Banco di Studio 4, Via A. Pacinotti 1, Vittoria (RG)\n📲 WhatsApp 393 666 4394\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n📷 Foto: iNaturalist. CC BY 4.0: Henry Van T. Cotter, Ben Jobson, Roman Titov, Rich Sommer, Thomas Koffel, Tyler Ekholm, Lucas Kaminski, Bryan Rennick. Le altre CC0.\n\n#studio4srl #agricoltura #ortaggiinserra #difesaintegrata #vittoria"
 }
