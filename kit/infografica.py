@@ -10,14 +10,24 @@ Uso:  python3 kit/infografica.py kit/infografiche/<id>.json [--prova] [--solo-im
 
 Scrive infografiche/<id>.png, infografiche/<id>.mp4 e kit/infografiche/<id>_didascalia.txt.
 
+Impaginazione (correzioni di Valerio del 10/12/2026: "scritte con caratteri uguali. Metti bene il risalto del titolo, dividi bene
+gli spazi e usa le giuste proporzioni, le giuste grandezze dei testi"):
+  - un solo carattere, Poppins dritto (il kit ha Regular, Medium e Bold: niente corsivi, che il browser disegnerebbe finti);
+  - poche grandezze fisse, uguali in tutte le infografiche: titolo 100 su due righe, sottotitolo e nomi dei prodotti 30,
+    scritte e note delle caselle 22, testo 20. Nessuna scritta viene rimpicciolita per farla entrare: se non entra il programma
+    si ferma e si cambia la parola o la griglia;
+  - griglia regolare: le stesse colonne in ogni riga, caselle uguali, le righe si dividono in parti uguali lo spazio;
+  - poco testo nell'immagine: il resto va in didascalia. Al massimo 6 righe.
+
 Regole (bacheca e note di progetto), controllate qui e bloccanti:
-  - tutto quello che si legge sta nella zona che Instagram e TikTok non coprono (ZONA); fuori restano solo sfondo e crediti;
+  - titolo, righe, striscia e invito stanno nella zona che Instagram e TikTok non coprono (ZONA), con 30 px di margine dentro il
+    ritaglio 4:5 del feed; sopra e sotto restano le onde di sfondo, la frase obbligatoria e i crediti delle foto;
   - logo sempre senza sfondo bianco, senza riquadro e senza ombra (Valerio 9/12/2026);
   - mai nomi dei produttori, mai parole assolute, mai prezzi, "nematodi" e non "galle", numero WhatsApp 393 666 4394;
   - foto prodotto solo da kit/assets/foto (scontorni fatti con kit/scontorna.py);
   - ogni foto di insetto o malattia deve avere autore e licenza in kit/infografiche/foto/crediti.json (solo CC0 o CC BY);
-  - didascalia: frase obbligatoria sui fitosanitari, al massimo 5 hashtag nell'ultima riga.
-I dati (colture, avversità, serra o campo) si rileggono sulle etichette prima di scrivere la scheda: il programma non può farlo.
+  - didascalia: frase obbligatoria sui fitosanitari, al massimo 5 hashtag nell'ultima riga, autori delle foto CC BY.
+I dati (colture, avversità, serra o campo, miscele) si rileggono sulle etichette prima di scrivere la scheda: il programma non può farlo.
 """
 import html as H
 import json, random, re, shutil, subprocess, sys
@@ -30,10 +40,13 @@ sys.path.insert(0, str(KIT))
 import s4kit as K  # noqa: E402
 
 W, HH = 1080, 1920
-ZONA = {"x0": 65, "x1": 950, "y0": 285, "y1": 1500}
+X0, X1 = 90, 970            # colonna dei contenuti: a destra restano liberi i pulsanti di Instagram e TikTok
+Y0, Y1 = 315, 1500          # titolo, righe, striscia, logo e invito
+ZONA = {"x0": X0 - 1, "x1": X1 + 1, "y0": Y0 - 1, "y1": Y1 + 1}
 FEED_45 = (285, 1635)       # ritaglio 4:5 dell'anteprima nel feed di Instagram
 GRIGLIA_34 = (240, 1680)    # ritaglio 3:4 della griglia del profilo
 FPS = 30
+MAX_RIGHE = 6
 FOTO_AVV = KIT / "infografiche" / "foto"
 LICENZE_OK = ("CC0", "CC BY")
 RE_LOGO_FONDO = re.compile(r"(#lcard|#logo|\.logo)[^{]*\{[^}]*(background(-color)?:\s*(#fff\b|#ffffff|white|rgba?\(255,\s*255,\s*255)|box-shadow|drop-shadow)", re.I)
@@ -46,70 +59,81 @@ def controlla_logo(html):
 
 
 def e(s):
-    """Testo della scheda -> HTML: si scrive in chiaro, *corsivo* per i nomi scientifici, | per andare a capo."""
-    s = H.escape(str(s), quote=False)
-    s = re.sub(r"\*([^*]+)\*", r"<i>\1</i>", s)
-    return s.replace("|", "<br>")
+    """Testo della scheda -> HTML: si scrive in chiaro, | per andare a capo. Niente corsivi: un solo carattere."""
+    return H.escape(str(s), quote=False).replace("*", "").replace("|", "<br>")
 
 
+def colora(s):
+    """[parola] verde, {parola} in evidenza: per l'invito e la striscia."""
+    return e(s).replace("[", "<b>").replace("]", "</b>").replace("{", "<strong>").replace("}", "</strong>")
+
+
+# Scala dei caratteri (px): titolo 100 · sottotitolo e nomi dei prodotti 30 · invito 24 · scritte e note delle caselle 22 ·
+# testo 20 · righe piccole dentro le caselle 16 · frase obbligatoria 14 · crediti 12.
 CSS = K.FONT + """
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--acc:#1B9A4B;--dark:#0E3B22;--ora:#DF502E;--carta:#FFFFFF;--bordo:#D5E6D8;--tenue:#4F6B58}
-body{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:P,sans-serif;color:var(--dark);
- background:linear-gradient(172deg,#F6FBF6 0%,#E6F3E8 48%,#CFE8D6 100%)}
-i{font-style:italic}
-.deco{position:absolute;border-radius:50%;pointer-events:none}
-#z{position:absolute;left:65px;top:285px;width:885px;height:1215px;display:flex;flex-direction:column}
-#hd{display:flex;align-items:center;justify-content:space-between;height:52px;flex:none}
-.logo{height:50px;display:block}
-.dove{font-weight:700;font-size:19px;letter-spacing:2.2px;text-transform:uppercase;color:#fff;background:var(--acc);padding:9px 18px 8px;border-radius:40px;white-space:nowrap}
-h1{font-weight:800;font-size:60px;line-height:1.02;letter-spacing:-1.6px;margin-top:12px;white-space:nowrap;flex:none}
-h1 b{color:var(--acc);font-weight:800}
-.sub{font-weight:700;font-size:28px;line-height:1.1;color:var(--ora);margin-top:4px;letter-spacing:-.3px;white-space:nowrap;flex:none}
-.cols{display:flex;gap:0;margin-top:11px;height:32px;flex:none;border-radius:11px;overflow:hidden;background:var(--dark);color:#fff;font-weight:700;font-size:15.5px;
- letter-spacing:1.6px;text-transform:uppercase;align-items:center}
-.cols div{padding:0 14px;white-space:nowrap}
-.cols .c2{border-left:2px solid rgba(255,255,255,.28)}
-.rows{display:flex;flex-direction:column;gap:7px;margin-top:7px;flex:none}
-.row{position:relative;display:flex;align-items:stretch;background:var(--carta);border:1.5px solid var(--bordo);border-radius:20px;
- box-shadow:0 5px 14px rgba(14,59,34,.09);overflow:hidden;flex:none}
-.row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:var(--fascia,var(--acc))}
-.pr{flex:none;display:flex;align-items:center;justify-content:center;padding:6px 2px 6px 15px}
-.pr img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 6px 7px rgba(0,0,0,.26))}
-.tx{flex:none;display:flex;flex-direction:column;justify-content:center;padding:0 4px 0 8px;overflow:hidden}
-.sp{font-weight:700;font-size:19.5px;line-height:1.08;letter-spacing:-.35px}
-.ce{font-weight:500;font-size:14.5px;line-height:1.15;color:var(--tenue);margin-top:2px}
-.pn{font-weight:800;font-size:22px;line-height:1.08;color:var(--ora);margin-top:6px;letter-spacing:-.4px}
-.tp{align-self:flex-start;font-weight:700;font-size:12.5px;letter-spacing:.9px;text-transform:uppercase;color:var(--acc);background:#E5F4E9;
- padding:4px 8px 3px;border-radius:7px;margin-top:6px;white-space:nowrap}
-.fr{flex:none;width:30px;display:flex;align-items:center;justify-content:center}
-.fr span{width:26px;height:26px;border-radius:50%;background:var(--acc);display:flex;align-items:center;justify-content:center}
-.fr svg{width:14px;height:14px}
-.tl{flex:1;display:flex;gap:7px;padding:7px 8px 7px 5px;min-width:0}
-.t{position:relative;border-radius:13px;overflow:hidden;background:#dfe9e0;flex:0 0 var(--wt,126px);min-width:0}
-.t img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.t span{position:absolute;left:0;right:0;bottom:0;z-index:2;color:#fff;font-weight:700;font-size:20.5px;line-height:1.05;text-align:center;letter-spacing:-.45px;
- padding:26px 3px 7px;background:linear-gradient(180deg,rgba(6,30,16,0) 0%,rgba(6,30,16,.66) 40%,rgba(6,30,16,.92) 100%);text-shadow:0 1px 3px rgba(0,0,0,.6)}
-.t span small{display:block;font-weight:500;font-size:13px;letter-spacing:0;opacity:.92;margin-top:1px;font-style:italic}
-.t span small.d{font-style:normal}
-.t span.lungo{font-size:18.5px;letter-spacing:-.55px}
-.nt{flex:1 1 0;min-width:0;border-radius:13px;background:#F1F8F2;border:1.5px dashed #9CCBA8;padding:7px 11px;display:flex;flex-direction:column;justify-content:center;
- font-weight:500;font-size:16.5px;line-height:1.19;letter-spacing:-.2px;overflow:hidden}
-.nt div{text-wrap:balance}
-.nt b{display:block;font-weight:800;font-size:12.5px;letter-spacing:1.3px;text-transform:uppercase;color:var(--ora);margin-bottom:3px}
-.nt strong{font-weight:700}
-.strip{margin-top:8px;flex:none;border-radius:15px;background:var(--dark);color:#fff;padding:9px 16px 8px;font-weight:500;font-size:17.5px;line-height:1.2;letter-spacing:-.15px;display:flex;align-items:center;gap:13px;overflow:hidden}
-.strip .et{flex:none;font-weight:800;font-size:14px;letter-spacing:1.4px;text-transform:uppercase;color:var(--dark);background:#FFD166;padding:6px 10px 5px;border-radius:8px;white-space:nowrap}
+:root{--acc:#1B9A4B;--dark:#0E3B22;--ora:#DF502E;--carta:#FFFFFF;--bordo:#D2E4D6;--tenue:#3F5A48}
+body{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:P,sans-serif;font-style:normal;color:var(--dark);
+ background:linear-gradient(180deg,#F5FAF5 0%,#EAF5EC 50%,#DDEFE1 100%)}
+i,em{font-style:normal}
+#z{position:absolute;left:90px;top:315px;width:880px;height:1185px;display:flex;flex-direction:column}
+h1{flex:none;display:flex;flex-direction:column;align-items:flex-start;gap:6px;font-weight:700;font-size:var(--t1,100px);line-height:1;
+ letter-spacing:-.025em;white-space:nowrap}
+h1 span{display:block}
+h1 .b,h1 .o{color:#fff;background:var(--acc);border-radius:.19em;padding:.03em .17em 0;margin-left:-.02em}
+h1 .o{background:var(--ora)}
+.sub{flex:none;font-weight:700;font-size:30px;line-height:1.2;color:var(--ora);margin-top:12px;letter-spacing:-.3px;white-space:nowrap;display:flex;
+ align-items:center;justify-content:space-between}
+.leg{display:flex;align-items:center;gap:8px;font-weight:700;font-size:19px;letter-spacing:0;color:var(--dark)}
+.leg i{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--acc)}
+.leg i.a{background:var(--ora);margin-left:12px}
+.rows{flex:1 1 0;min-height:0;display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.row{position:relative;flex:1 1 0;min-height:0;display:flex;align-items:stretch;background:var(--carta);border:1.5px solid var(--bordo);border-radius:22px;
+ box-shadow:0 6px 16px rgba(14,59,34,.10);overflow:hidden}
+.row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--fascia,var(--acc))}
+.pr{flex:none;width:112px;display:flex;align-items:center;justify-content:center;padding:8px 2px 8px 20px}
+.pr img,.pp .ph img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 6px 7px rgba(0,0,0,.26))}
+.tx{flex:none;width:278px;display:flex;flex-direction:column;justify-content:center;padding-left:10px}
+.pn,.n1,.n2{font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.4px;white-space:nowrap}
+.pn{color:var(--ora)}
+.og,.cl{font-weight:500;font-size:20px;line-height:1.2;letter-spacing:-.2px;color:var(--dark);margin-top:4px}
+.tl{flex:1 1 0;min-width:0;display:flex;gap:8px;padding:8px 8px 8px 6px}
+.t{position:relative;flex:1 1 0;min-width:0;border-radius:14px;overflow:hidden;background:#dfe9e0}
+.t .ph{position:absolute;inset:0;display:flex;gap:2px;background:#fff}
+.t .ph img{flex:1 1 0;min-width:0;height:100%;object-fit:cover}
+.t>span{position:absolute;left:0;right:0;bottom:0;z-index:2;color:#fff;font-weight:700;font-size:22px;line-height:1.06;text-align:center;letter-spacing:-.3px;
+ padding:26px 4px 9px;background:linear-gradient(180deg,rgba(6,30,16,0) 0%,rgba(6,30,16,.62) 38%,rgba(6,30,16,.93) 100%);text-shadow:0 1px 3px rgba(0,0,0,.55)}
+.t small{display:block;font-weight:500;font-size:16px;line-height:1.1;letter-spacing:0;margin-top:2px}
+.t.ins>span,.t.mal>span{padding-bottom:13px}
+.t.ins::after,.t.mal::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;z-index:3;background:#35D07F}
+.t.mal::after{background:#FF8456}
+.nt{flex:1 1 0;min-width:0;border-radius:14px;background:#EDF7EF;outline:2px dashed #8FC79F;outline-offset:-2px;display:flex;align-items:center;justify-content:center;
+ text-align:center;font-weight:700;font-size:22px;line-height:1.14;letter-spacing:-.3px;color:var(--dark);overflow:hidden}
+.nt div{text-wrap:balance;padding:6px 10px}
+.pp{flex:none;display:flex;align-items:center;justify-content:center;padding:8px 0 8px 20px}
+.pp .ph{height:100%;display:flex;align-items:center;justify-content:center}
+.pp .piu{flex:none;width:26px;height:26px;border-radius:50%;background:var(--dark);color:#fff;font-weight:700;font-size:22px;line-height:27px;text-align:center;
+ margin:0 -3px;z-index:2}
+.nu{flex:none;width:58px;display:flex;align-items:center;justify-content:center;padding-left:12px;font-weight:700;font-size:54px;letter-spacing:-2px;color:var(--acc)}
+.tx2{flex:none;display:flex;flex-direction:column;justify-content:center;padding-left:12px;min-width:0}
+.n1{color:var(--acc)}
+.n2{color:var(--ora)}
+.n2 em{color:var(--dark);margin:0 7px 0 0}
+.n1 em{color:var(--dark);margin:0 7px}
+.sa{font-weight:700;font-size:17px;line-height:1.2;letter-spacing:-.1px;color:var(--tenue);margin-top:3px;white-space:nowrap}
+.pc{font-weight:500;font-size:20px;line-height:1.2;letter-spacing:-.2px;color:var(--dark);margin-top:5px;text-wrap:balance}
+.strip{flex:none;margin-top:8px;min-height:60px;border-radius:16px;background:var(--dark);color:#fff;padding:7px 18px 6px;font-weight:500;font-size:20px;line-height:1.18;
+ letter-spacing:-.2px;display:flex;align-items:center;gap:15px;overflow:hidden}
+.strip .et{flex:none;font-weight:700;font-size:16px;letter-spacing:1px;text-transform:uppercase;color:var(--dark);background:#FFD166;padding:7px 11px 6px;border-radius:9px;white-space:nowrap}
 .strip span:last-child{text-wrap:balance}
 .strip strong{font-weight:700;color:#BFF0CF}
-.piede{margin-top:auto;flex:none;display:flex;flex-direction:column;gap:3px;padding-top:6px}
-.cta{font-weight:700;font-size:19px;line-height:1.15;letter-spacing:-.2px;white-space:nowrap}
-.cta b{color:var(--acc);font-weight:800}
-.legale{font-weight:500;font-size:13.5px;line-height:1.2;color:#3f5a48;letter-spacing:-.1px}
-.cred{position:absolute;left:65px;width:885px;top:1512px;font-weight:500;font-size:12.5px;line-height:1.25;color:#5d7765;letter-spacing:-.1px}
+.piede{flex:none;margin-top:10px;height:46px;display:flex;align-items:center;gap:18px}
+.logo{height:46px;display:block}
+.cta{font-weight:700;font-size:24px;line-height:1.1;letter-spacing:-.3px;white-space:nowrap}
+.cta b{color:var(--acc);font-weight:700}
+.legale{position:absolute;left:90px;top:1512px;width:880px;font-weight:500;font-size:14px;line-height:1.25;color:#3f5a48}
+.cred{position:absolute;left:90px;top:1556px;width:880px;font-weight:500;font-size:12px;line-height:1.25;color:#5d7765}
 """
-
-FRECCIA = '<svg viewBox="0 0 14 14"><path d="M4.2 1.8 L9.6 7 L4.2 12.2" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
 JS = """
 const E=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
@@ -118,42 +142,40 @@ function render(t){
  document.querySelectorAll('[data-a]').forEach(el=>{const t0=+el.dataset.a,d=+(el.dataset.d||0.5),m=el.dataset.m||'su',x=(t-t0)/d,k=E(x);
   el.style.opacity=Math.min(1,k*1.6);
   el.style.transform=m==='su'?`translateY(${(1-k)*22}px)`:m==='sx'?`translateX(${-(1-k)*46}px)`:m==='pop'?`scale(${x<=0?0.55:0.55+0.45*B(x)})`:'none';});
- document.querySelectorAll('.deco').forEach((el,i)=>{el.style.transform=`translate(${Math.sin(t*0.42+i*1.7)*16}px,${Math.cos(t*0.36+i*2.1)*14}px)`});
- const f=TFINE; document.querySelectorAll('.fr span').forEach((el,i)=>{const p=t>f?(1+0.11*Math.max(0,Math.sin((t-f)*2.6-i*0.55))):1;el.style.transform=`scale(${p})`});
+ document.querySelectorAll('.onda').forEach((el,i)=>{el.style.transform=`translateX(${Math.sin(t*0.5+i*1.9)*14}px)`});
 }
 """
 
 
-def motivo(seme, y0, y1, n):
-    """Bastoncini, catenelle di spore e ife: solo decorazione, fuori dalla zona che si legge."""
-    rnd = random.Random(seme); o = []
-    for _ in range(n):
-        x, y, a, s = rnd.uniform(20, W - 20), rnd.uniform(y0, y1), rnd.uniform(0, 180), rnd.uniform(.75, 1.5)
-        tr = f'transform="translate({x:.0f} {y:.0f}) rotate({a:.0f}) scale({s:.2f})"'
-        tipo = rnd.choice("bbbcchs")
-        if tipo == "b":
-            o.append(f'<rect x="-21" y="-8" width="42" height="16" rx="8" {tr}/>')
-        elif tipo == "c":
-            o.append(f'<g {tr}>' + "".join(f'<circle cx="{k * 17 - 26}" cy="{(-1) ** k * 2}" r="7.5"/>' for k in range(rnd.choice((3, 4)))) + "</g>")
-        elif tipo == "s":
-            o.append(f'<g {tr}><circle r="11"/><circle r="19" fill="none" stroke-width="2.5"/></g>')
-        else:
-            o.append(f'<g {tr} fill="none" stroke-width="5" stroke-linecap="round"><path d="M-46 6 C-22 -16 4 18 30 -4 S62 2 74 -12"/><path d="M4 8 C12 26 26 30 38 40"/>'
-                     f'<circle cx="74" cy="-12" r="6" fill="rgba(27,154,75,.13)" stroke="none"/><circle cx="38" cy="40" r="6" fill="rgba(27,154,75,.13)" stroke="none"/></g>')
-    return (f'<svg class="mot" width="{W}" height="{HH}" viewBox="0 0 {W} {HH}" fill="rgba(27,154,75,.11)" stroke="rgba(27,154,75,.15)" '
-            f'style="position:absolute;left:0;top:0">' + "".join(o) + "</svg>")
-
-
-_FONT_SCRITTA = None
-
-
-def larghezza_scritta(testo, corpo=20.5, spazio=-0.45):
-    """Larghezza in pixel di una riga della scritta dei riquadri (Poppins Bold), per stringere le parole lunghe."""
-    global _FONT_SCRITTA
-    if _FONT_SCRITTA is None:
-        from PIL import ImageFont
-        _FONT_SCRITTA = ImageFont.truetype(str(KIT / "fonts" / "Poppins-Bold.ttf"), 82)
-    return (_FONT_SCRITTA.getlength(testo) / 82 * corpo) + spazio * len(testo)
+def sfondo(seme):
+    """Onde chiare in alto e in basso (dove arrivano i comandi di Instagram e TikTok) con bastoncini, spore e ife: solo decorazione."""
+    o = ['<svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0"><defs>'
+         '<linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B9E2C6"/><stop offset="1" stop-color="#D9EFDE"/></linearGradient>'
+         '<linearGradient id="g2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#AEDDBD"/><stop offset="1" stop-color="#D3ECDA"/></linearGradient>'
+         '<clipPath id="c1"><path d="M-40 0H1120V200C960 268 770 150 560 198S190 290 -40 226Z"/></clipPath>'
+         '<clipPath id="c2"><path d="M-40 1920H1120V1702C940 1648 760 1758 540 1712S170 1640 -40 1698Z"/></clipPath></defs>'
+         '<path class="onda" d="M-40 0H1120V200C960 268 770 150 560 198S190 290 -40 226Z" fill="url(#g1)"/>'
+         '<path class="onda" d="M-40 0H1120V136C940 200 770 84 540 138S180 220 -40 164Z" fill="#fff" opacity=".38"/>'
+         '<path class="onda" d="M-40 1920H1120V1702C940 1648 760 1758 540 1712S170 1640 -40 1698Z" fill="url(#g2)"/>'
+         '<path class="onda" d="M-40 1920H1120V1772C940 1722 760 1820 540 1780S170 1712 -40 1764Z" fill="#fff" opacity=".32"/>']
+    rnd = random.Random(seme)
+    for clip, y0, y1, n in (("c1", 24, 178, 11), ("c2", 1748, 1896, 12)):
+        o.append(f'<g clip-path="url(#{clip})" fill="rgba(27,154,75,.20)" stroke="rgba(27,154,75,.24)">')
+        for k in range(n):
+            x = 50 + (W - 100) * (k + rnd.uniform(.15, .85)) / n; y = rnd.uniform(y0, y1); a = rnd.uniform(0, 180); s = rnd.uniform(.8, 1.45)
+            tr = f'transform="translate({x:.0f} {y:.0f}) rotate({a:.0f}) scale({s:.2f})"'
+            tipo = rnd.choice("bbbcchs")
+            if tipo == "b":
+                o.append(f'<rect x="-21" y="-8" width="42" height="16" rx="8" stroke="none" {tr}/>')
+            elif tipo == "c":
+                o.append(f'<g stroke="none" {tr}>' + "".join(f'<circle cx="{j * 17 - 26}" cy="{(-1) ** j * 2}" r="7.5"/>' for j in range(rnd.choice((3, 4)))) + "</g>")
+            elif tipo == "s":
+                o.append(f'<g {tr}><circle r="11" stroke="none"/><circle r="19" fill="none" stroke-width="2.5"/></g>')
+            else:
+                o.append(f'<g {tr} fill="none" stroke-width="5" stroke-linecap="round"><path d="M-46 6 C-22 -16 4 18 30 -4 S62 2 74 -12"/><path d="M4 8 C12 26 26 30 38 40"/></g>')
+        o.append("</g>")
+    o.append("</svg>")
+    return "".join(o)
 
 
 def foto_prodotto(nome):
@@ -174,59 +196,93 @@ def foto_avversita(nome, crediti, usate):
     return p.as_uri()
 
 
+def casella(b, t, crediti, usate):
+    """Una casella a destra del prodotto: una foto (o due affiancate) con la scritta sopra, oppure una nota di solo testo.
+    Le caselle di una riga si dividono lo spazio in parti uguali ("peso": 2 = casella doppia)."""
+    peso = b.get("peso", 1)
+    if "nota" in b:
+        return f'<div class="nt" style="flex:{peso} 1 0" data-z data-a="{t:.2f}" data-m="pop" data-d="0.45"><div>{e(b["nota"])}</div></div>'
+    foto = b["foto"] if isinstance(b["foto"], list) else [b["foto"]]
+    fuoco = b.get("fuoco"); fuoco = fuoco if isinstance(fuoco, list) else [fuoco] * len(foto)
+    img = "".join(f'<img src="{foto_avversita(f, crediti, usate)}"' + (f' style="object-position:{fu}"' if fu else "") + ">" for f, fu in zip(foto, fuoco))
+    cls = "t" + {"ins": " ins", "mal": " mal"}.get(b.get("tipo"), "")
+    return (f'<div class="{cls}" style="flex:{peso} 1 0" data-a="{t:.2f}" data-m="pop" data-d="0.45"><div class="ph">{img}</div>'
+            f'<span data-z>{e(b["nome"])}' + (f'<small>{e(b["sotto"])}</small>' if b.get("sotto") else "") + "</span></div>")
+
+
 def riga_agente(r, i, t0, sp, crediti, usate):
-    """Riga "chi controlla cosa": prodotto a sinistra, foto delle avversità (ed eventuale nota) a destra."""
-    wp = r.get("larghezza_foto", sp.get("larghezza_foto", 100)); wt = sp.get("larghezza_testo", 196)
-    wt_riq = sp.get("larghezza_riquadro", 126)
-    o = [f'<div class="row" style="height:{sp["altezza_riga"]}px;--fascia:{r.get("fascia", "var(--acc)")}" data-a="{t0:.2f}" data-m="sx" data-d="0.55">']
-    o.append(f'<div class="pr" style="width:{wp + 17}px" data-a="{t0 + .12:.2f}" data-m="pop"><img src="{foto_prodotto(r["foto"])}"></div>')
-    o.append(f'<div class="tx" style="width:{wt}px" data-z><div class="sp">{e(r["nome"])}</div>'
-             + (f'<div class="ce">{e(r["ceppo"])}</div>' if r.get("ceppo") else "")
-             + f'<div class="pn">{e(r["prodotto"])}</div>'
-             + (f'<div class="tp">{e(r["tipo"])}</div>' if r.get("tipo") else "") + "</div>")
-    o.append(f'<div class="fr" data-a="{t0 + .3:.2f}" data-m="pop"><span>{FRECCIA}</span></div><div class="tl">')
-    for j, b in enumerate(r["bersagli"]):
-        fl = f' style="flex:{b["peso"]} 1 0"' if b.get("peso") else ""
-        pic = f' style="object-position:{b["fuoco"]}"' if b.get("fuoco") else ""
-        lungo = ' class="lungo"' if not b.get("peso") and max(larghezza_scritta(x) for x in b["nome"].split("|")) > wt_riq - 14 else ""
-        o.append(f'<div class="t"{fl} data-a="{t0 + .36 + j * .1:.2f}" data-m="pop" data-d="0.45"><img src="{foto_avversita(b["foto"], crediti, usate)}"{pic}>'
-                 f'<span{lungo} data-z>{e(b["nome"])}' + (f'<small>{e(b["sotto"])}</small>' if b.get("sotto") else "")
-                 + (f'<small class="d">{e(b["dove"])}</small>' if b.get("dove") else "") + "</span></div>")
-    if r.get("nota"):
-        n = r["nota"]; fl = f' style="flex:{n["peso"]} 1 0"' if n.get("peso") else ""
-        o.append(f'<div class="nt"{fl} data-z data-a="{t0 + .36 + len(r["bersagli"]) * .1:.2f}" data-m="pop" data-d="0.45"><b>{e(n.get("titolo", "Da sapere"))}</b>'
-                 f'<div>{e(n["testo"])}</div></div>')
+    """Riga "chi controlla cosa": confezione, nome del prodotto con il microrganismo, poi le caselle di ciò che controlla."""
+    o = [f'<div class="row" style="--fascia:{r.get("fascia", "var(--acc)")}" data-a="{t0:.2f}" data-m="sx" data-d="0.55">',
+         f'<div class="pr" data-a="{t0 + .12:.2f}" data-m="pop"><img src="{foto_prodotto(r["foto"])}"></div>',
+         f'<div class="tx" data-z><div class="pn">{e(r["prodotto"])}</div><div class="og">{e(r["organismo"])}</div></div><div class="tl">']
+    o += [casella(b, t0 + .34 + j * .1, crediti, usate) for j, b in enumerate(r["bersagli"])]
     o.append("</div></div>")
     return "".join(o)
 
 
+def riga_coppia(r, i, t0, sp, crediti, usate):
+    """Riga "due prodotti insieme": le due confezioni con il più in mezzo, i due nomi (verde il primo, arancione il secondo) con le
+    colture, e le caselle di quello che controllano (bordo verde insetti e acari, arancione malattie).
+    Con "numerate" e "perche" diventa la riga tecnica: numero, nomi su una riga, sostanze attive e perché si usano insieme."""
+    wf = sp.get("larghezza_foto", 64); wt = sp.get("larghezza_testo", 300); num = sp.get("numerate")
+    o = [f'<div class="row" style="--fascia:{r.get("fascia", "var(--acc)")}" data-a="{t0:.2f}" data-m="sx" data-d="0.55">']
+    if num:
+        o.append(f'<div class="nu" data-z data-a="{t0 + .08:.2f}" data-m="pop">{i + 1}</div>')
+    largo = wf * 2 + 20 + (8 if num else 20)
+    o.append(f'<div class="pp" style="width:{largo}px;padding-left:{8 if num else 20}px" data-a="{t0 + .12:.2f}" data-m="pop">'
+             f'<div class="ph" style="width:{wf}px"><img src="{foto_prodotto(r["foto"][0])}"></div><div class="piu">+</div>'
+             f'<div class="ph" style="width:{wf}px"><img src="{foto_prodotto(r["foto"][1])}"></div></div>')
+    col2 = "var(--acc)" if sp.get("stesso_colore") else "var(--ora)"
+    if r.get("perche"):
+        o.append(f'<div class="tx2" style="width:{wt}px" data-z><div class="n1">{e(r["prodotti"][0])}<em>+</em><span style="color:{col2}">{e(r["prodotti"][1])}</span></div>'
+                 + (f'<div class="sa">{e(r["sostanze"])}</div>' if r.get("sostanze") else "") + f'<div class="pc">{e(r["perche"])}</div></div>')
+    else:
+        o.append(f'<div class="tx2" style="width:{wt}px" data-z><div class="n1">{e(r["prodotti"][0])}</div>'
+                 f'<div class="n2" style="color:{col2}"><em>+</em>{e(r["prodotti"][1])}</div>'
+                 + (f'<div class="cl">{e(r["colture"])}</div>' if r.get("colture") else "") + "</div>")
+    o.append('<div class="tl">')
+    o += [casella(b, t0 + .34 + j * .1, crediti, usate) for j, b in enumerate(r["bersagli"])]
+    o.append("</div></div>")
+    return "".join(o)
+
+
+def titolo(sp, t):
+    """Titolo su una o due righe: riga semplice in verde scuro, [riga] in bianco su blocco verde, {riga} su blocco arancione."""
+    righe = sp["titolo"] if isinstance(sp["titolo"], list) else [sp["titolo"]]
+    o = []
+    for k, x in enumerate(righe):
+        cls = {"[": "b", "{": "o"}.get(x[:1], "")
+        o.append(f'<span{" class=" + cls if cls else ""} data-z data-a="{t + k * .25:.2f}">{e(x.strip("[]{}"))}</span>')
+    stile = f' style="--t1:{sp["corpo_titolo"]}px"' if sp.get("corpo_titolo") else ""
+    return f"<h1{stile}>" + "".join(o) + "</h1>", t + len(righe) * .25
+
+
 def costruisci(sp, crediti):
     usate = []
-    t = 0.15
-    o = ['<!doctype html><html lang="it"><head><meta charset="utf-8"><style>', CSS, sp.get("css", ""), "</style></head><body>"]
-    for k, (x, y, d, c) in enumerate([(-190, -150, 560, "rgba(27,154,75,.10)"), (760, 60, 420, "rgba(223,80,46,.07)"), (-160, 1500, 520, "rgba(27,154,75,.10)"),
-                                      (700, 1560, 560, "rgba(27,154,75,.13)"), (420, 1700, 300, "rgba(223,80,46,.06)")]):
-        o.append(f'<div class="deco" style="left:{x}px;top:{y}px;width:{d}px;height:{d}px;background:{c}"></div>')
-    o.append(motivo(4, 18, 232, 13) + motivo(7, 1575, 1900, 19))
-    o.append('<div id="z">')
-    o.append(f'<div id="hd" data-a="{t:.2f}"><img class="logo" data-z src="{K.LOGO.as_uri()}"><div class="dove" data-z>{e(sp["dove"])}</div></div>')
-    o.append(f'<h1 data-z data-a="{t + .2:.2f}">{e(sp["titolo"]).replace("[", "<b>").replace("]", "</b>")}</h1>')
-    o.append(f'<div class="sub" data-z data-a="{t + .4:.2f}">{e(sp["sottotitolo"])}</div>')
-    c = sp["colonne"]; w1 = sp.get("larghezza_foto", 100) + 17 + sp.get("larghezza_testo", 196) + 30
-    o.append(f'<div class="cols" data-a="{t + .75:.2f}"><div style="width:{w1}px" data-z>{e(c[0])}</div><div class="c2" data-z>{e(c[1])}</div></div>')
-    o.append('<div class="rows">')
-    t = 1.25; passo = sp.get("passo", 0.72)
+    for r in sp["righe"]:
+        if r.get("attesa"):
+            print("riga in attesa, non entra nell'immagine:", " + ".join(r.get("prodotti", [r.get("prodotto", "")])), "|", r["attesa"])
+    sp["righe"] = [r for r in sp["righe"] if not r.get("attesa")]
+    if len(sp["righe"]) > MAX_RIGHE:
+        raise SystemExit(f"{len(sp['righe'])} righe: con più di {MAX_RIGHE} le scritte diventano troppo piccole (correzione di Valerio del 10/12/2026)")
+    coppie = sp.get("riga") == "coppia"
+    o = ['<!doctype html><html lang="it"><head><meta charset="utf-8"><style>', CSS, sp.get("css", ""), "</style></head><body>", sfondo(sp.get("seme", 4)), '<div id="z">']
+    h1, t = titolo(sp, 0.15)
+    o.append(h1)
+    leg = ""
+    if sp.get("legenda"):
+        leg = f'<span class="leg" data-z><i></i>{e(sp["legenda"][0])}<i class="a"></i>{e(sp["legenda"][1])}</span>'
+    o.append(f'<div class="sub" data-a="{t:.2f}"><span data-z>{e(sp["sottotitolo"])}</span>{leg}</div><div class="rows">')
+    t += 0.5; passo = sp.get("passo", 0.72)
     for i, r in enumerate(sp["righe"]):
-        o.append(riga_agente(r, i, t + i * passo, sp, crediti, usate))
+        o.append((riga_coppia if coppie else riga_agente)(r, i, t + i * passo, sp, crediti, usate))
     o.append("</div>")
     t = t + len(sp["righe"]) * passo + 0.35
     if sp.get("striscia"):
         s = sp["striscia"]
-        o.append(f'<div class="strip" data-z data-a="{t:.2f}"><span class="et">{e(s["etichetta"])}</span><span>{e(s["testo"]).replace("{", "<strong>").replace("}", "</strong>")}</span></div>')
+        o.append(f'<div class="strip" data-z data-a="{t:.2f}"><span class="et">{e(s["etichetta"])}</span><span>{colora(s["testo"])}</span></div>')
         t += 0.4
-    o.append(f'<div class="piede" data-a="{t:.2f}"><div class="cta" data-z>{e(sp["invito"]).replace("[", "<b>").replace("]", "</b>")}</div>'
-             f'<div class="legale" data-z>{e(K.DISC)}</div></div>')
-    o.append("</div>")
+    o.append(f'<div class="piede" data-a="{t:.2f}"><img class="logo" data-z src="{K.LOGO.as_uri()}"><div class="cta" data-z>{colora(sp["invito"])}</div></div></div>')
     tfine = t + 0.6
     aut = []
     for n in usate:
@@ -234,7 +290,7 @@ def costruisci(sp, crediti):
         if c["licenza"] == "CC BY" and c["autore"] not in aut:
             aut.append(c["autore"])
     cred = "Foto di insetti e malattie da iNaturalist, licenze CC0 e CC BY" + (" (CC BY: " + ", ".join(aut) + ")." if aut else ".")
-    o.append(f'<div class="cred" data-a="{t + .2:.2f}">{e(cred)}</div>')
+    o.append(f'<div class="legale" data-a="{t + .15:.2f}">{e(K.DISC)}</div><div class="cred" data-a="{t + .25:.2f}">{e(cred)}</div>')
     o.append(f"<script>const TFINE={tfine:.2f};{JS}</script></body></html>")
     return "".join(o), usate, tfine
 
@@ -248,14 +304,15 @@ def node(*args):
 
 def testi_scheda(sp):
     """Tutti i testi che finiscono nell'immagine, senza i nomi dei prodotti (che possono contenere marchi)."""
-    parti = [sp["titolo"], sp["sottotitolo"], sp["dove"], sp["invito"], " ".join(sp["colonne"])]
+    tit = sp["titolo"] if isinstance(sp["titolo"], list) else [sp["titolo"]]
+    parti = [" ".join(tit), sp["sottotitolo"], sp["invito"], " ".join(sp.get("legenda", []))]
     if sp.get("striscia"):
         parti += [sp["striscia"]["etichetta"], sp["striscia"]["testo"]]
     for r in sp["righe"]:
-        parti += [r.get("nome", ""), r.get("ceppo", ""), r.get("tipo", "")]
-        parti += [b["nome"] + " " + b.get("sotto", "") + " " + b.get("dove", "") for b in r.get("bersagli", [])]
-        if r.get("nota"):
-            parti += [r["nota"].get("titolo", ""), r["nota"]["testo"]]
+        if r.get("attesa"):
+            continue
+        parti += [r.get("organismo", ""), r.get("colture", ""), r.get("perche", ""), r.get("sostanze", "")]
+        parti += [b.get("nome", "") + " " + b.get("sotto", "") + " " + b.get("nota", "") for b in r.get("bersagli", [])]
     return " ".join(parti)
 
 
@@ -327,10 +384,10 @@ def main():
     for f in es["fuori"]:
         err.append(f"esce dalla zona sicura {ZONA}: {f}")
     for s in es["stretti"]:
-        err.append(f"testo che non entra nel suo riquadro: {s}")
+        err.append(f"scritta che non entra nella sua casella (non si rimpicciolisce: cambia la parola o la griglia): {s}")
     for r in es["rotte"]:
         err.append(f"immagine che non si carica: {r}")
-    print("ingombro di ciò che si legge:", es["ingombro"], "| zona sicura:", ZONA)
+    print("ingombro di ciò che si legge:", es["ingombro"], "| zona sicura:", ZONA, "| altezza delle righe:", es.get("righe"))
     guida(tmp / "fermo.png", tmp / "prova.jpg")
     if err:
         print("\n".join("ERRORE: " + x for x in err))

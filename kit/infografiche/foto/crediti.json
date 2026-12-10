@@ -182,5 +182,45 @@
   "soggetto": "Fulvia fulva (cladosporiosi) su pomodoro",
   "osservazione": "https://www.inaturalist.org/observations/5c42a362-0230-43bf-ac58-ed6707844e7e",
   "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "minatrice.jpg": {
+  "autore": "余世文",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/361131607",
+  "soggetto": "Liriomyza bryoniae (minatrice fogliare): mine su foglia di pomodoro",
+  "osservazione": "https://www.inaturalist.org/observations/5f4d7b0a-5e6b-42c2-b586-a077be556b26",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "ragnetto_rosso.jpg": {
+  "autore": "余世文",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/478496413",
+  "soggetto": "Tetranychus urticae (ragnetto rosso), forma rossa",
+  "osservazione": "https://www.inaturalist.org/observations/450af97a-d119-48e5-bf31-a9322fd31485",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "peronospora_cetriolo.jpg": {
+  "autore": "Thomas Koffel",
+  "licenza": "CC BY",
+  "fonte": "https://www.inaturalist.org/photos/413735873",
+  "soggetto": "Pseudoperonospora cubensis (peronospora delle cucurbitacee)",
+  "osservazione": "https://www.inaturalist.org/observations/7e316788-732b-4772-b631-feaad1a9043f",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "tuta_larva.jpg": {
+  "autore": "Lucas Kaminski",
+  "licenza": "CC BY",
+  "fonte": "https://www.inaturalist.org/photos/429167865",
+  "soggetto": "Tuta absoluta, larva su foglia di pomodoro",
+  "osservazione": "https://www.inaturalist.org/observations/46c3a4e6-611f-4701-a14e-1782b1737902",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "nottua_gialla_2.jpg": {
+  "autore": "Federico Biguzzi",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/747073186",
+  "soggetto": "Helicoverpa armigera (nottua gialla), larva su pomodoro",
+  "osservazione": "https://www.inaturalist.org/observations/406609923",
+  "controllo_licenza": "scheda GBIF dell'osservazione 6871502126, letta il 10/12/2026"
  }
 }

@@ -1,47 +1,39 @@
 {
  "id": "microrganismi_serra",
- "dove": "Ortaggi in serra",
- "titolo": "FUNGHI E BATTERI [UTILI]",
- "sottotitolo": "Chi controlla cosa: prodotti autorizzati in Italia",
- "colonne": [
-  "Microrganismo e prodotto",
-  "Cosa controlla in serra"
+ "titolo": [
+  "FUNGHI E BATTERI",
+  "[UTILI IN SERRA]"
  ],
- "altezza_riga": 140,
- "larghezza_foto": 92,
- "larghezza_testo": 204,
+ "sottotitolo": "Chi controlla cosa: prodotti autorizzati in Italia",
  "durata": 15,
  "righe": [
   {
    "foto": "t34",
-   "nome": "*Trichoderma|asperellum*",
-   "ceppo": "ceppo T34",
    "prodotto": "T34 Biocontrol",
-   "tipo": "Fungo · al terreno",
+   "organismo": "Trichoderma asperellum|ceppo T34",
    "bersagli": [
     {
-     "foto": "colletto.jpg",
-     "nome": "Marciume|del colletto"
+     "foto": [
+      "colletto.jpg",
+      "radici.jpg"
+     ],
+     "nome": "Marciumi da Pythium",
+     "sotto": "colletto e radici",
+     "peso": 2
     },
     {
-     "foto": "radici.jpg",
-     "nome": "Marciume|delle radici"
+     "nota": "Si conserva|a 4 °C"
     }
-   ],
-   "nota": {
-    "testo": "Contro *Pythium*. Nel substrato o in irrigazione al trapianto. Si conserva a 4 °C."
-   }
+   ]
   },
   {
    "foto": "amylo",
-   "nome": "*Bacillus|amyloliquefaciens*",
-   "ceppo": "ceppo D747",
    "prodotto": "Amylo-X",
-   "tipo": "Batterio · fogliare",
+   "organismo": "Bacillus amyloliquefaciens|ceppo D747",
    "bersagli": [
     {
      "foto": "muffa_grigia.jpg",
-     "nome": "Muffa|grigia"
+     "nome": "Muffa grigia"
     },
     {
      "foto": "oidio_zucchino.jpg",
@@ -49,20 +41,15 @@
     },
     {
      "foto": "batteriosi.jpg",
-     "nome": "Batteriosi"
+     "nome": "Batteriosi",
+     "sotto": "solanacee"
     }
-   ],
-   "nota": {
-    "titolo": "Nota",
-    "testo": "Batteriosi: su pomodoro, peperone e melanzana"
-   }
+   ]
   },
   {
    "foto": "taegro",
-   "nome": "*Bacillus|amyloliquefaciens*",
-   "ceppo": "ceppo FZB24",
    "prodotto": "Taegro",
-   "tipo": "Batterio · fogliare",
+   "organismo": "Bacillus amyloliquefaciens|ceppo FZB24",
    "bersagli": [
     {
      "foto": "oidio_pomodoro.jpg",
@@ -71,30 +58,24 @@
     {
      "foto": "alternaria.jpg",
      "nome": "Alternariosi"
+    },
+    {
+     "nota": "Carenza|4 ore"
     }
-   ],
-   "nota": {
-    "testo": "Si tratta fino a 4 ore prima della raccolta. Lavora meglio tra 15 e 30 °C."
-   }
+   ]
   },
   {
    "foto": "kristal",
-   "nome": "*Bacillus|thuringiensis*",
-   "ceppo": "kurstaki, ceppo ABTS-351",
    "prodotto": "Kristal 32 WG",
-   "tipo": "Batterio · fogliare",
+   "organismo": "Bacillus thuringiensis|kurstaki, ceppo ABTS-351",
    "bersagli": [
     {
      "foto": "tuta_mine.jpg",
-     "nome": "Tuta|absoluta"
+     "nome": "Tuta"
     },
     {
      "foto": "nottua_gialla.jpg",
-     "nome": "Nottua|gialla"
-    },
-    {
-     "foto": "spodoptera.jpg",
-     "nome": "Spodoptera"
+     "nome": "Nottue"
     },
     {
      "foto": "plusia.jpg",
@@ -104,54 +85,44 @@
   },
   {
    "foto": "naturalis",
-   "nome": "*Beauveria|bassiana*",
-   "ceppo": "ceppo ATCC 74040",
    "prodotto": "Naturalis",
-   "tipo": "Fungo · fogliare",
+   "organismo": "Beauveria bassiana|ceppo ATCC 74040",
    "bersagli": [
     {
      "foto": "mosca_bianca_2.jpg",
-     "nome": "Mosca|bianca"
+     "nome": "Mosca bianca"
     },
     {
      "foto": "tripidi.jpg",
      "nome": "Tripidi"
     },
     {
-     "foto": "ragnetto.jpg",
-     "nome": "Ragnetto|rosso"
-    },
-    {
-     "foto": "eriofide.jpg",
-     "nome": "Eriofide|rugginoso"
+     "foto": "ragnetto_rosso.jpg",
+     "nome": "Ragnetto rosso",
+     "fuoco": "50% 100%"
     }
    ]
   },
   {
    "foto": "bioact",
-   "nome": "*Purpureocillium|lilacinum*",
-   "ceppo": "ceppo 251",
    "prodotto": "Bioact Prime DC",
-   "tipo": "Fungo · al terreno",
+   "organismo": "Purpureocillium lilacinum|ceppo 251",
    "bersagli": [
     {
      "foto": "nematodi.jpg",
-     "nome": "Nematodi galligeni",
-     "sotto": "Meloidogyne",
-     "peso": 1,
-     "fuoco": "50% 28%"
+     "nome": "Nematodi|galligeni"
+    },
+    {
+     "nota": "In manichetta 7–14 giorni prima del trapianto, poi ogni 4–6 settimane",
+     "peso": 2
     }
-   ],
-   "nota": {
-    "peso": 1,
-    "testo": "Con la manichetta: 7–14 giorni prima del trapianto, poi ogni 4–6 settimane. Terreno sempre umido."
-   }
+   ]
   }
  ],
  "striscia": {
   "etichetta": "Lo sapevi?",
   "testo": "Conta il {ceppo}: D747 e FZB24 sono la stessa specie, ma in etichetta hanno malattie diverse."
  },
- "invito": "Li trovi al banco di [Studio 4] · Vittoria (RG) · WhatsApp 393 666 4394",
+ "invito": "Al banco di Vittoria (RG) · WhatsApp [393 666 4394]",
  "didascalia": "🦠 Funghi e batteri utili per gli ortaggi in serra: chi controlla cosa.\n\nSei prodotti a base di microrganismi, ognuno con le avversità che ha in etichetta:\n\n🟢 T34 Biocontrol (Trichoderma asperellum T34): marciumi del colletto e delle radici da Pythium, su solanacee e cucurbitacee in serra. Nel substrato o con l'irrigazione al trapianto. È un fungo vivo: si conserva a 4 °C.\n\n🟢 Amylo-X (Bacillus amyloliquefaciens D747): muffa grigia e oidio su pomodoro, peperone, melanzana e cucurbitacee; batteriosi su pomodoro, peperone e melanzana.\n\n🟢 Taegro (Bacillus amyloliquefaciens FZB24): oidio su solanacee e cucurbitacee, alternariosi su pomodoro, peperone e melanzana. Si tratta fino a 4 ore prima della raccolta; lavora meglio tra 15 e 30 °C.\n\n🟢 Kristal 32 WG (Bacillus thuringiensis kurstaki ABTS-351): Tuta absoluta, nottua gialla, Spodoptera e plusia su pomodoro, peperone, melanzana e cetriolo. Agisce sulle larve che lo mangiano: alla comparsa delle prime larve, nelle ore più fresche, meglio verso sera.\n\n🟢 Naturalis (Beauveria bassiana ATCC 74040): mosca bianca, tripidi e ragnetto rosso su solanacee e cucurbitacee; sul pomodoro anche l'eriofide rugginoso. In etichetta l'intervallo di pre-raccolta non è necessario.\n\n🟢 Bioact Prime DC (Purpureocillium lilacinum 251): nematodi galligeni (Meloidogyne). Con la manichetta 7–14 giorni prima del trapianto, poi ogni 4–6 settimane, con il terreno sempre umido.\n\n💡 Lo sapevi? Conta il ceppo, non solo la specie: D747 e FZB24 sono lo stesso batterio, ma in etichetta hanno malattie diverse.\n\n📍 Li trovi al banco di Studio 4, Via A. Pacinotti 1, Vittoria (RG)\n📲 WhatsApp 393 666 4394\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n📷 Foto di insetti e malattie da iNaturalist. CC BY 4.0: Bonnie Semmling, Tyler Ekholm, Bryan Rennick, Ben Jobson, Rich Sommer, Reid Hardin. Le altre sono CC0.\n\n#studio4srl #agricoltura #ortaggiinserra #difesabiologica #vittoria"
 }

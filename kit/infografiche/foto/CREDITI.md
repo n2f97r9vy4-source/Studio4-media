@@ -28,3 +28,8 @@ Nelle infografiche gli autori delle foto CC BY sono scritti sotto la tabella e n
 | `afidi.jpg` | Myzus persicae (afidi) | Jesse Rorabaugh | CC0 1.0 (pubblico dominio) | [foto 31595121](https://www.inaturalist.org/photos/31595121) | ritagliata |
 | `peronospora.jpg` | Phytophthora infestans (peronospora) su pomodoro | Michael Bomford | CC0 1.0 (pubblico dominio) | [foto 575882574](https://www.inaturalist.org/photos/575882574) | ritagliata |
 | `cladosporiosi.jpg` | Fulvia fulva (cladosporiosi) su pomodoro | Roman Titov | CC BY 4.0 | [foto 216896543](https://www.inaturalist.org/photos/216896543) | ritagliata |
+| `minatrice.jpg` | Liriomyza bryoniae (minatrice fogliare): mine su foglia di pomodoro | 余世文 | CC0 1.0 (pubblico dominio) | [foto 361131607](https://www.inaturalist.org/photos/361131607) | ritagliata |
+| `ragnetto_rosso.jpg` | Tetranychus urticae (ragnetto rosso), forma rossa | 余世文 | CC0 1.0 (pubblico dominio) | [foto 478496413](https://www.inaturalist.org/photos/478496413) | ritagliata |
+| `peronospora_cetriolo.jpg` | Pseudoperonospora cubensis (peronospora delle cucurbitacee) | Thomas Koffel | CC BY 4.0 | [foto 413735873](https://www.inaturalist.org/photos/413735873) | ritagliata |
+| `tuta_larva.jpg` | Tuta absoluta, larva su foglia di pomodoro | Lucas Kaminski | CC BY 4.0 | [foto 429167865](https://www.inaturalist.org/photos/429167865) | ritagliata |
+| `nottua_gialla_2.jpg` | Helicoverpa armigera (nottua gialla), larva su pomodoro | Federico Biguzzi | CC0 1.0 (pubblico dominio) | [foto 747073186](https://www.inaturalist.org/photos/747073186) | ritagliata |

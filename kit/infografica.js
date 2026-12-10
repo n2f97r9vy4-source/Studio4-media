@@ -34,7 +34,8 @@ const JS_CONTROLLO = `(z) => { let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; con
       stretti.push({ nome, serve: [e.scrollWidth, e.scrollHeight], ha: [e.clientWidth, e.clientHeight] });
   });
   document.querySelectorAll('img').forEach(i => { if (!i.naturalWidth) rotte.push(i.getAttribute('src')); });
-  return { ingombro: { x0: Math.round(x0), y0: Math.round(y0), x1: Math.round(x1), y1: Math.round(y1) }, fuori, stretti, rotte }; }`;
+  const righe = [...new Set([...document.querySelectorAll('.row')].map(r => Math.round(r.getBoundingClientRect().height)))];
+  return { ingombro: { x0: Math.round(x0), y0: Math.round(y0), x1: Math.round(x1), y1: Math.round(y1) }, fuori, stretti, rotte, righe }; }`;
 
 async function fermo(html, out, tS, zona) {
   const br = await chromium.launch(); const pg = await apri(br, html);
