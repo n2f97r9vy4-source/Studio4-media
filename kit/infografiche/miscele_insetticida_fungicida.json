@@ -6,9 +6,9 @@
   "{+ FUNGICIDA}"
  ],
  "sottotitolo": "Ortaggi in serra: un solo passaggio, due bersagli",
- "larghezza_foto": 54,
+ "larghezza_foto": 42,
  "sovrapposizione": 9,
- "larghezza_testo": 358,
+ "larghezza_testo": 344,
  "durata": 15,
  "passo": 0.72,
  "seme": 7,
@@ -29,13 +29,15 @@
       "tuta_frutti.jpg",
       "nottua_gialla.jpg"
      ],
-     "nome": "Tuta e nottue",
-     "tipo": "ins"
+     "nome": "Tuta e|nottue",
+     "tipo": "ins",
+     "peso": 0.4
     },
     {
      "foto": "muffa_grigia_2.jpg",
      "nome": "Muffa grigia",
-     "tipo": "mal"
+     "tipo": "mal",
+     "peso": 0.6
     }
    ]
   },
@@ -55,14 +57,16 @@
       "tuta_mine.jpg",
       "spodoptera.jpg"
      ],
-     "nome": "Tuta e nottue",
-     "tipo": "ins"
+     "nome": "Tuta e|nottue",
+     "tipo": "ins",
+     "peso": 0.4
     },
     {
      "foto": "cladosporiosi.jpg",
      "nome": "Cladosporiosi",
      "tipo": "mal",
-     "sotto": "pomodoro"
+     "sotto": "pomodoro",
+     "peso": 0.6
     }
    ]
   },
@@ -80,12 +84,14 @@
     {
      "foto": "tripidi.jpg",
      "nome": "Tripidi",
-     "tipo": "ins"
+     "tipo": "ins",
+     "peso": 0.4
     },
     {
      "foto": "oidio_zucchino.jpg",
      "nome": "Oidio",
-     "tipo": "mal"
+     "tipo": "mal",
+     "peso": 0.6
     }
    ]
   },
@@ -102,8 +108,9 @@
    "bersagli": [
     {
      "foto": "mosca_bianca_2.jpg",
-     "nome": "Mosca bianca",
-     "tipo": "ins"
+     "nome": "Mosca|bianca",
+     "tipo": "ins",
+     "peso": 0.4
     },
     {
      "foto": [
@@ -111,7 +118,8 @@
       "peronospora_cetriolo.jpg"
      ],
      "nome": "Peronospora",
-     "tipo": "mal"
+     "tipo": "mal",
+     "peso": 0.6
     }
    ]
   },
@@ -128,13 +136,15 @@
    "bersagli": [
     {
      "foto": "ragnetto_rosso.jpg",
-     "nome": "Ragnetto rosso",
-     "tipo": "ins"
+     "nome": "Ragnetto|rosso",
+     "tipo": "ins",
+     "peso": 0.4
     },
     {
      "foto": "oidio_pomodoro.jpg",
      "nome": "Oidio",
-     "tipo": "mal"
+     "tipo": "mal",
+     "peso": 0.6
     }
    ]
   },
@@ -154,13 +164,15 @@
       "tuta_larva.jpg",
       "plusia.jpg"
      ],
-     "nome": "Tuta e plusia",
-     "tipo": "ins"
+     "nome": "Tuta e|plusia",
+     "tipo": "ins",
+     "peso": 0.4
     },
     {
      "foto": "alternaria.jpg",
      "nome": "Alternariosi",
-     "tipo": "mal"
+     "tipo": "mal",
+     "peso": 0.6
     }
    ]
   },
@@ -190,8 +202,8 @@
   }
  ],
  "striscia": {
-  "etichetta": "Prima di miscelare",
-  "testo": "Fai la {prova di miscibilità} in poca acqua. Vale la {carenza più lunga}, ogni prodotto solo sulle colture della sua etichetta."
+  "etichetta": "Prima di|miscelare",
+  "testo": "Fai la {prova di miscibilità} in poca acqua. Vale la {carenza più lunga}, ogni prodotto solo sulle colture in etichetta."
  },
  "invito": "Al banco di Vittoria (RG) · WhatsApp [393 666 4394]",
  "didascalia": "🧪 Insetticida più fungicida in un solo passaggio: sei abbinamenti per ortaggi in serra.\n\n1️⃣ Altacor + Switch: Tuta e nottue più muffa grigia su pomodoro, peperone e melanzana. Altacor non va usato contro le popolazioni di Tuta non più sensibili alle diammidi né con impollinatori in piena attività.\n\n2️⃣ Affirm + Cidely Top: Tuta e nottue più oidio e alternariosi su pomodoro, peperone e melanzana; sul pomodoro anche cladosporiosi. Affirm, pericoloso per le api: non in fioritura né con api presenti; alveari tolti o coperti fino a 24 ore dopo.\n\n3️⃣ Laser 120 SC + Dagonis: tripidi più oidio su peperone, pomodoro, zucchino e cetriolo; Dagonis sulle cucurbitacee va da inizio fioritura; miscele con emulsioni e siliconici sconsigliate. Laser, tossico per le api, si dà nelle ore serali.\n\n4️⃣ Sivanto Prime + Ranman Top: mosca bianca e afidi più peronospora su pomodoro, zucchino e cetriolo. In fioritura Sivanto Prime non va con i fungicidi FRAC 3 (Ranman Top è FRAC 21); in serra solo in strutture permanenti e chiuse; su alcune varietà di cetriolo può essere fitotossico.\n\n5️⃣ Kanemite + Vivando: ragnetto rosso più oidio su melanzana, zucchino, cetriolo, pomodoro e peperone. Kanemite non va con dodina e fosetil alluminio e per etichetta non si applica in fioritura.\n\n6️⃣ Kristal 32 WG + Taegro: Tuta, nottue e plusia più alternariosi e oidio su pomodoro, peperone e melanzana. Entrambi selettivi su insetti utili e impollinatori. Kristal: larve giovani, raccolta dopo almeno 2 giorni.\n\n🔁 Altacor (IRAC 28), Affirm (6) e Kristal (11A): stesse larve, tre gruppi diversi. Si alternano.\n\n⚠️ Miscele: prova in poca acqua, vale la carenza più lunga, ogni prodotto solo sulle sue colture.\n\n📍 Banco di Studio 4, Via A. Pacinotti 1, Vittoria (RG)\n📲 WhatsApp 393 666 4394\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n📷 Foto: iNaturalist. CC BY 4.0: Henry Van T. Cotter, Nick Kleinschmidt, Ben Jobson, Roman Titov, Rich Sommer, Thomas Koffel, Tyler Ekholm, Lucas Kaminski, Bryan Rennick. Le altre CC0.\n\n#studio4srl #agricoltura #ortaggiinserra #difesaintegrata #vittoria"

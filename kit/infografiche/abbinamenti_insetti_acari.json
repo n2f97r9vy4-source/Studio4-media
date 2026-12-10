@@ -6,10 +6,10 @@
   "5 ABBINAMENTI",
   "[INSETTI E ACARI]"
  ],
- "sottotitolo": "Ortaggi in serra: due prodotti, due meccanismi d'azione",
- "larghezza_foto": 54,
+ "sottotitolo": "Ortaggi in serra: due meccanismi d'azione diversi",
+ "larghezza_foto": 42,
  "sovrapposizione": 9,
- "larghezza_testo": 362,
+ "larghezza_testo": 352,
  "durata": 15,
  "passo": 0.8,
  "seme": 11,
@@ -34,7 +34,7 @@
       "tuta_frutti.jpg",
       "nottua_gialla_2.jpg"
      ],
-     "nome": "Tuta e nottue",
+     "nome": "Tuta e|nottue",
      "tipo": "ins"
     },
     {
@@ -115,11 +115,11 @@
    "bersagli": [
     {
      "foto": "ragnetto_rosso.jpg",
-     "nome": "Ragnetto rosso",
+     "nome": "Ragnetto|rosso",
      "tipo": "ins"
     },
     {
-     "nota": "Forme mobili|più uova"
+     "nota": "Forme|mobili|più uova"
     }
    ]
   },
@@ -145,14 +145,14 @@
     },
     {
      "foto": "mosca_bianca.jpg",
-     "nome": "Mosca bianca",
+     "nome": "Mosca|bianca",
      "tipo": "ins"
     }
    ]
   }
  ],
  "striscia": {
-  "etichetta": "Prima di miscelare",
+  "etichetta": "Prima di|miscelare",
   "testo": "Mai insieme due prodotti dello {stesso gruppo IRAC}. Fai la {prova di miscibilità}; vale la carenza più lunga."
  },
  "invito": "Al banco di Vittoria (RG) · WhatsApp [393 666 4394]",

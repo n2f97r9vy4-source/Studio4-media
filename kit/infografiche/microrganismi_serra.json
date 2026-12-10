@@ -22,7 +22,7 @@
      "peso": 2
     },
     {
-     "nota": "Si conserva|a 4 °C"
+     "nota": "Conserva|a 4 °C"
     }
    ]
   },
@@ -50,14 +50,17 @@
    "bersagli": [
     {
      "foto": "oidio_pomodoro.jpg",
-     "nome": "Oidio"
+     "nome": "Oidio",
+     "peso": 0.9
     },
     {
      "foto": "alternaria.jpg",
-     "nome": "Alternariosi"
+     "nome": "Alternariosi",
+     "peso": 1.2
     },
     {
-     "nota": "Carenza|4 ore"
+     "nota": "Carenza|4 ore",
+     "peso": 0.9
     }
    ]
   },
@@ -68,15 +71,18 @@
    "bersagli": [
     {
      "foto": "tuta_mine.jpg",
-     "nome": "Tuta"
+     "nome": "Tuta",
+     "peso": 0.9
     },
     {
      "foto": "nottua_gialla.jpg",
-     "nome": "Nottue"
+     "nome": "Nottue",
+     "peso": 1.2
     },
     {
      "foto": "plusia.jpg",
-     "nome": "Plusia"
+     "nome": "Plusia",
+     "peso": 0.9
     }
    ]
   },
@@ -87,16 +93,19 @@
    "bersagli": [
     {
      "foto": "mosca_bianca_2.jpg",
-     "nome": "Mosca|bianca"
-    },
-    {
-     "foto": "tripidi.jpg",
-     "nome": "Tripidi"
+     "nome": "Mosca|bianca",
+     "peso": 0.9
     },
     {
      "foto": "ragnetto_rosso.jpg",
      "nome": "Ragnetto|rosso",
-     "fuoco": "50% 100%"
+     "fuoco": "50% 100%",
+     "peso": 1.2
+    },
+    {
+     "foto": "tripidi.jpg",
+     "nome": "Tripidi",
+     "peso": 0.9
     }
    ]
   },
@@ -107,11 +116,12 @@
    "bersagli": [
     {
      "foto": "nematodi.jpg",
-     "nome": "Nematodi|galligeni"
+     "nome": "Nematodi|galligeni",
+     "peso": 0.95
     },
     {
-     "nota": "In manichetta 7–14 giorni prima del trapianto, poi ogni 4–6 settimane",
-     "peso": 2
+     "nota": "7–14 giorni prima|del trapianto, poi|ogni 4–6 settimane",
+     "peso": 2.05
     }
    ]
   }

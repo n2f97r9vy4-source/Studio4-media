@@ -7,7 +7,8 @@ Due tipi di riga: un prodotto per riga (microrganismi_serra.json) oppure, con "r
 colture e i due bersagli (miscele_insetticida_fungicida.json, abbinamenti_insetti_acari.json).
 
 Uso:  python3 kit/infografica.py kit/infografiche/<id>.json [--prova] [--solo-immagine]
-      --prova           scrive solo /tmp/infografica_<id>/prova.jpg con la zona sicura e i ritagli disegnati sopra
+      --prova           scrive solo /tmp/infografica_<id>/prova.jpg (zona sicura e ritagli disegnati sopra) e telefono.jpg (l'immagine
+                        come si vede nei telefoni: TikTok dal profilo e a tutto schermo, Reel, feed 4:5 e griglia 3:4)
       --solo-immagine   non monta il video
 
 Scrive infografiche/<id>.png, infografiche/<id>.mp4 e kit/infografiche/<id>_didascalia.txt.
@@ -23,8 +24,12 @@ gli spazi e usa le giuste proporzioni, le giuste grandezze dei testi"):
   - poco testo nell'immagine: il resto va in didascalia. Al massimo 6 righe.
 
 Regole (bacheca e note di progetto), controllate qui e bloccanti:
-  - titolo, righe, striscia e invito stanno nella zona che Instagram e TikTok non coprono (ZONA), con 30 px di margine dentro il
-    ritaglio 4:5 del feed; sopra e sotto restano le onde di sfondo, la frase obbligatoria e i crediti delle foto;
+  - titolo, righe, striscia e invito stanno nella zona che il telefono non taglia e Instagram e TikTok non coprono (ZONA: colonna da
+    x 114 a 906, da y 312 a 1450); sopra restano le onde di sfondo, sotto la frase obbligatoria e i crediti delle foto. Perché
+    (screenshot di Valerio del 10/12/2026, TikTok su iPhone): sugli schermi alti il 9:16 viene ingrandito fino a riempire lo schermo e
+    tagliato ai lati (52 px per lato dal profilo, 98 a tutto schermo su un 19,5:9, 108 su un 20:9), in alto ci sono barra di stato e
+    ricerca (fino a y 255), a destra la colonna dei pulsanti (da x 872, tra y 930 e 1890), in basso luogo e didascalia (da y 1478).
+    kit/anteprima_telefono.py disegna queste viste e il programma si ferma se una scritta ne esce o ci finisce sotto;
   - logo in alto a destra, sopra il titolo (Valerio 10/12/2026: "Logo in alto a destra"), sempre senza sfondo bianco, senza
     riquadro e senza ombra (Valerio 9/12/2026); in fondo resta solo l'invito con il numero WhatsApp;
   - mai nomi dei produttori, mai parole assolute, mai prezzi, "nematodi" e non "galle", numero WhatsApp 393 666 4394;
@@ -44,9 +49,11 @@ sys.path.insert(0, str(KIT))
 import s4kit as K  # noqa: E402
 
 W, HH = 1080, 1920
-X0, X1 = 90, 970            # colonna dei contenuti: a destra restano liberi i pulsanti di Instagram e TikTok
-Y0, Y1 = 315, 1500          # logo, titolo, righe, striscia e invito
+X0, X1 = 114, 906           # colonna dei contenuti: i lati che il telefono taglia e, a destra, i pulsanti di TikTok e Instagram restano liberi
+Y0, Y1 = 312, 1450          # logo, titolo, righe, striscia e invito (sopra: barra di stato e ricerca; sotto: luogo, nome e didascalia)
+Y_LEGALE, Y_CRED = 1462, 1508   # frase obbligatoria e crediti delle foto, subito sotto l'invito
 ZONA = {"x0": X0 - 1, "x1": X1 + 1, "y0": Y0 - 1, "y1": Y1 + 1}
+MARGINE_LATI = 4            # px di respiro tra una scritta e il bordo che il telefono taglia
 FEED_45 = (285, 1635)       # ritaglio 4:5 dell'anteprima nel feed di Instagram
 GRIGLIA_34 = (240, 1680)    # ritaglio 3:4 della griglia del profilo
 FPS = 30
@@ -80,8 +87,8 @@ CSS = K.FONT + """
 body{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:P,sans-serif;font-style:normal;color:var(--dark);
  background:linear-gradient(180deg,#F5FAF5 0%,#EAF5EC 50%,#DDEFE1 100%)}
 i,em{font-style:normal}
-#z{position:absolute;left:90px;top:315px;width:880px;height:1185px;display:flex;flex-direction:column}
-h1{flex:none;display:flex;flex-direction:column;align-items:flex-start;gap:6px;font-weight:700;font-size:var(--t1,100px);line-height:1;
+#z{position:absolute;left:@X0@px;top:@Y0@px;width:@LARG@px;height:@ALT@px;display:flex;flex-direction:column}
+h1{flex:none;display:flex;flex-direction:column;align-items:flex-start;gap:6px;font-weight:700;font-size:var(--t1,92px);line-height:1;
  letter-spacing:-.025em;white-space:nowrap}
 h1 span{display:block}
 h1 .b,h1 .o{color:#fff;background:var(--acc);border-radius:.19em;padding:.03em .17em 0;margin-left:-.02em}
@@ -91,17 +98,17 @@ h1 .o{background:var(--ora)}
 .leg{display:flex;align-items:center;gap:8px;font-weight:700;font-size:20px;letter-spacing:0;color:var(--dark)}
 .leg i{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--acc)}
 .leg i.a{background:var(--ora);margin-left:12px}
-.rows{flex:1 1 0;min-height:0;display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.rows{flex:1 1 0;min-height:0;display:flex;flex-direction:column;gap:8px;margin-top:14px}
 .row{position:relative;flex:1 1 0;min-height:0;display:flex;align-items:stretch;background:var(--carta);border:1.5px solid var(--bordo);border-radius:22px;
  box-shadow:0 6px 16px rgba(14,59,34,.10);overflow:hidden}
 .row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--fascia,var(--acc))}
-.pr{flex:none;width:112px;display:flex;align-items:center;justify-content:center;padding:8px 2px 8px 20px}
+.pr{flex:none;width:96px;display:flex;align-items:center;justify-content:center;padding:8px 2px 8px 16px}
 .pr img,.pp .ph img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 6px 7px rgba(0,0,0,.26))}
-.tx{flex:none;width:278px;display:flex;flex-direction:column;justify-content:center;padding-left:10px}
+.tx{flex:none;width:276px;display:flex;flex-direction:column;justify-content:center;padding-left:10px}
 .pn,.n1,.n2{font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.4px;white-space:nowrap}
 .pn{color:var(--ora)}
 .og,.cl{font-weight:500;font-size:20px;line-height:1.2;letter-spacing:-.2px;color:var(--dark);margin-top:4px}
-.tl{flex:1 1 0;min-width:0;display:flex;gap:8px;padding:8px 8px 8px 6px}
+.tl{flex:1 1 0;min-width:0;display:flex;gap:8px;padding:8px 8px 8px 8px}
 .t{position:relative;flex:1 1 0;min-width:0;border-radius:14px;overflow:hidden;background:#dfe9e0}
 .t .ph{position:absolute;inset:0;display:flex;gap:2px;background:#fff}
 .t .ph img{flex:1 1 0;min-width:0;height:100%;object-fit:cover}
@@ -113,8 +120,8 @@ h1 .o{background:var(--ora)}
 .t.mal::after{background:#FF8456}
 .nt{flex:1 1 0;min-width:0;border-radius:14px;background:#EDF7EF;outline:2px dashed #8FC79F;outline-offset:-2px;display:flex;align-items:center;justify-content:center;
  text-align:center;font-weight:700;font-size:22px;line-height:1.14;letter-spacing:-.3px;color:var(--dark);overflow:hidden}
-.nt div{text-wrap:balance;padding:6px 10px}
-.pp{flex:none;display:flex;align-items:center;justify-content:center;padding:8px 0 8px 20px}
+.nt div{text-wrap:balance;padding:4px 7px}
+.pp{flex:none;display:flex;align-items:center;justify-content:center;padding:8px 0 8px 16px}
 .pp .ph{height:100%;display:flex;align-items:center;justify-content:center}
 .pp .piu{flex:none;width:26px;height:26px;border-radius:50%;background:var(--dark);color:#fff;font-weight:700;font-size:22px;line-height:27px;text-align:center;
  margin:0 -3px;z-index:2}
@@ -126,19 +133,21 @@ h1 .o{background:var(--ora)}
 .n1 em{color:var(--dark);margin:0 7px}
 .gr{display:inline-block;position:relative;top:-4px;margin-left:8px;padding:4px 8px 2px;border-radius:9px;background:#E1F1E5;color:var(--dark);font-weight:700;font-size:20px;
  line-height:1.15;letter-spacing:0}
-.strip{flex:none;margin-top:8px;min-height:60px;border-radius:16px;background:var(--dark);color:#fff;padding:7px 18px 6px;font-weight:500;font-size:20px;line-height:1.18;
+.strip{flex:none;margin-top:8px;min-height:56px;border-radius:16px;background:var(--dark);color:#fff;padding:7px 18px 6px;font-weight:500;font-size:20px;line-height:1.18;
  letter-spacing:-.2px;display:flex;align-items:center;gap:15px;overflow:hidden}
-.strip .et{flex:none;font-weight:700;font-size:16px;letter-spacing:1px;text-transform:uppercase;color:var(--dark);background:#FFD166;padding:7px 11px 6px;border-radius:9px;white-space:nowrap}
+.strip .et{flex:none;font-weight:700;font-size:16px;line-height:1.15;letter-spacing:1px;text-align:center;text-transform:uppercase;color:var(--dark);background:#FFD166;padding:7px 11px 6px;border-radius:9px;white-space:nowrap}
 .strip span:last-child{text-wrap:balance}
 .strip strong{font-weight:700;color:#BFF0CF}
-.testa{flex:none;height:58px;margin-bottom:14px;display:flex;align-items:center;justify-content:flex-end}
+.testa{flex:none;height:58px;margin-bottom:12px;display:flex;align-items:center;justify-content:flex-end}
 .logo{height:58px;display:block}
-.piede{flex:none;margin-top:10px;height:30px;display:flex;align-items:center;justify-content:center}
+.piede{flex:none;margin-top:8px;height:30px;display:flex;align-items:center;justify-content:center}
 .cta{font-weight:700;font-size:24px;line-height:1.1;letter-spacing:-.3px;white-space:nowrap}
 .cta b{color:var(--acc);font-weight:700}
-.legale{position:absolute;left:90px;top:1512px;width:880px;font-weight:500;font-size:14px;line-height:1.25;color:#3f5a48}
-.cred{position:absolute;left:90px;top:1556px;width:880px;font-weight:500;font-size:12px;line-height:1.25;color:#5d7765}
+.legale{position:absolute;left:@X0@px;top:@YL@px;width:@LARG@px;font-weight:500;font-size:14px;line-height:1.25;color:#3f5a48}
+.cred{position:absolute;left:@X0@px;top:@YC@px;width:@LARG@px;font-weight:500;font-size:12px;line-height:1.25;color:#5d7765}
 """
+for _k, _v in (("@X0@", X0), ("@Y0@", Y0), ("@LARG@", X1 - X0), ("@ALT@", Y1 - Y0), ("@YL@", Y_LEGALE), ("@YC@", Y_CRED)):
+    CSS = CSS.replace(_k, str(_v))
 
 JS = """
 const E=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
@@ -233,7 +242,7 @@ def riga_coppia(r, i, t0, sp, crediti, usate):
     gr = [f'<span class="gr">{e(g)}</span>' for g in r["gruppi"]] if r.get("gruppi") else ["", ""]
     col2 = "var(--acc)" if sp.get("stesso_colore") else "var(--ora)"
     o = [f'<div class="row" style="--fascia:{r.get("fascia", "var(--acc)")}" data-a="{t0:.2f}" data-m="sx" data-d="0.55">',
-         f'<div class="pp" style="width:{wf * 2 + 26 - 2 * ov + 20}px" data-a="{t0 + .12:.2f}" data-m="pop">'
+         f'<div class="pp" style="width:{wf * 2 + 26 - 2 * ov + 16}px" data-a="{t0 + .12:.2f}" data-m="pop">'
          f'<div class="ph" style="width:{wf}px"><img src="{foto_prodotto(r["foto"][0])}"></div><div class="piu" style="margin:0 -{ov}px">+</div>'
          f'<div class="ph" style="width:{wf}px"><img src="{foto_prodotto(r["foto"][1])}"></div></div>',
          f'<div class="tx2" style="width:{wt}px" data-z><div class="n1">{e(r["prodotti"][0])}{gr[0]}</div>'
@@ -289,7 +298,7 @@ def costruisci(sp, crediti):
         if c["licenza"] == "CC BY" and c["autore"] not in aut:
             aut.append(c["autore"])
     cred = "Foto di insetti e malattie da iNaturalist, licenze CC0 e CC BY" + (" (CC BY: " + ", ".join(aut) + ")." if aut else ".")
-    o.append(f'<div class="legale" data-a="{t + .15:.2f}">{e(K.DISC)}</div><div class="cred" data-a="{t + .25:.2f}">{e(cred)}</div>')
+    o.append(f'<div class="legale" data-p data-a="{t + .15:.2f}">{e(K.DISC)}</div><div class="cred" data-p data-a="{t + .25:.2f}">{e(cred)}</div>')
     o.append(f"<script>const TFINE={tfine:.2f};{JS}</script></body></html>")
     return "".join(o), usate, tfine
 
@@ -350,17 +359,52 @@ def controlla_testi(sp, didascalia):
 
 
 def guida(src, dst):
-    """Disegna sopra l'immagine la zona sicura, i ritagli 4:5 e 3:4 e lo schema dei comandi di Instagram (solo per il controllo)."""
+    """Disegna sopra l'immagine la zona sicura e i ritagli 4:5 e 3:4 (solo per il controllo; i comandi delle app sono in telefono.jpg)."""
     im = Image.open(src).convert("RGBA"); ov = Image.new("RGBA", im.size, (0, 0, 0, 0)); dr = ImageDraw.Draw(ov)
     R = (230, 30, 30, 60)
     dr.rectangle([0, 0, W, ZONA["y0"]], fill=R); dr.rectangle([0, ZONA["y1"], W, HH], fill=R)
     dr.rectangle([0, ZONA["y0"], ZONA["x0"], ZONA["y1"]], fill=R); dr.rectangle([ZONA["x1"], ZONA["y0"], W, ZONA["y1"]], fill=R)
     for y in FEED_45: dr.line([0, y, W, y], fill=(0, 90, 255, 255), width=4)
     for y in GRIGLIA_34: dr.line([0, y, W, y], fill=(160, 0, 200, 255), width=4)
-    for y in (1090, 1210, 1330, 1450, 1570, 1690): dr.ellipse([975, y - 38, 1051, y + 38], outline=(20, 20, 20, 230), width=6)
-    for y, w in ((1640, 420), (1705, 700), (1765, 520)): dr.rounded_rectangle([40, y, 40 + w, y + 36], 12, fill=(20, 20, 20, 150))
-    dr.rounded_rectangle([40, 110, 260, 160], 12, fill=(20, 20, 20, 150))
     Image.alpha_composite(im, ov).convert("RGB").save(dst, quality=88)
+
+
+def controlla_telefono(es):
+    """Confronta ciò che si legge con la zona sicura e con quello che i telefoni tagliano o coprono (kit/anteprima_telefono.py).
+    Errori: scritte o caselle fuori dalla colonna, tagliate ai lati (profilo, tutto schermo 19,5:9 e 20:9, Reel, ritagli del feed e
+    della griglia) o sotto i comandi dell'app. Solo avviso: schermo 21:9. I testi piccoli (frase obbligatoria e crediti) possono finire
+    sotto la didascalia: è una nota, non un errore."""
+    import anteprima_telefono as T
+    err, avv, info = [], [], []
+    tx, sc, pi = es["testi"], es["scatole"], es["piccoli"]
+    rett = lambda r: f"x {r['x0']:.0f}-{r['x1']:.0f}, y {r['y0']:.0f}-{r['y1']:.0f}"
+    for r in tx + sc:
+        if r["x0"] < ZONA["x0"] - 2 or r["x1"] > ZONA["x1"] or r["y0"] < ZONA["y0"] or r["y1"] > ZONA["y1"]:
+            err.append(f"esce dalla zona sicura (x {X0}-{X1}, y {Y0}-{Y1}): {r['nome']} ({rett(r)})")
+    for r in pi:
+        if r["x0"] < ZONA["x0"] - 2 or r["x1"] > ZONA["x1"] or r["y1"] > FEED_45[1] - 12:
+            err.append(f"testo piccolo fuori dalla colonna o dal ritaglio 4:5: {r['nome']} ({rett(r)})")
+    tagli = {}; sotto = {}; coperti = {}
+    for v in T.CONTROLLO + T.AVVISO:
+        tol = T.TOLLERANZA.get(v, 0); vx0, vy0, vx1, vy1 = T.visibile(v)
+        for r in tx + sc + pi:
+            if r["x0"] < vx0 + MARGINE_LATI - tol or r["x1"] > vx1 - MARGINE_LATI + tol or r["y0"] < vy0 + MARGINE_LATI or r["y1"] > vy1 - MARGINE_LATI:
+                tagli.setdefault(v, []).append(f"{r['nome']} ({rett(r)})")
+        for nz, z, forte, forma in T.zone_coperte(v):
+            for r in tx:
+                if T.tocca(r, z, forma, tol):
+                    sotto.setdefault(r["nome"], []).append(f"{nz} [{v}]")
+            for r in pi:
+                if T.tocca(r, z, forma, 0):
+                    coperti.setdefault(r["nome"][:30], set()).add(v)
+    for v, lista in tagli.items():
+        (avv if v in T.AVVISO else err).append(f"{T.VISTE[v][0]}: tagliato, si vede x {T.visibile(v)[0]:.0f}-{T.visibile(v)[2]:.0f}: " + "; ".join(lista[:3]) + (f" (+{len(lista) - 3})" if len(lista) > 3 else ""))
+    for nome, dove in sotto.items():
+        viste = {d.split("[")[-1].rstrip("]") for d in dove}
+        (avv if viste <= set(T.AVVISO) else err).append(f"finisce sotto i comandi dell'app: {nome} -> " + ", ".join(dove[:4]) + (" ..." if len(dove) > 4 else ""))
+    for nome, viste in coperti.items():
+        info.append(f"{nome} è coperto in: " + ", ".join(sorted(viste)))
+    return err, avv, info
 
 
 def main():
@@ -379,21 +423,28 @@ def main():
     tmp = Path("/tmp") / f"infografica_{sp['id']}"; shutil.rmtree(tmp, ignore_errors=True); (tmp / "f").mkdir(parents=True)
     (tmp / "p.html").write_text(html, encoding="utf-8")
     dur = float(sp.get("durata", 15))
-    es = node("fermo", tmp / "p.html", tmp / "fermo.png", dur, json.dumps(ZONA))
-    for f in es["fuori"]:
-        err.append(f"esce dalla zona sicura {ZONA}: {f}")
-    for s in es["stretti"]:
-        err.append(f"scritta che non entra nella sua casella (non si rimpicciolisce: cambia la parola o la griglia): {s}")
+    es = node("fermo", tmp / "p.html", tmp / "fermo.png", dur)
+    for s_ in es["stretti"]:
+        err.append(f"scritta che non entra nella sua casella (non si rimpicciolisce: cambia la parola o la griglia): {s_}")
     for r in es["rotte"]:
         err.append(f"immagine che non si carica: {r}")
-    print("ingombro di ciò che si legge:", es["ingombro"], "| zona sicura:", ZONA, "| altezza delle righe:", es.get("righe"))
+    e2, avv, info = controlla_telefono(es)
+    err += e2
+    ing = [min(r["x0"] for r in es["testi"]), min(r["y0"] for r in es["testi"]), max(r["x1"] for r in es["testi"]), max(r["y1"] for r in es["testi"])]
+    print("ingombro di ciò che si legge: x %.0f-%.0f, y %.0f-%.0f" % (ing[0], ing[2], ing[1], ing[3]), "| zona sicura:", ZONA, "| altezza delle righe:", es.get("righe"))
+    for x in avv:
+        print("AVVISO: " + x)
+    for x in dict.fromkeys(info):
+        print("nota: " + x)
     guida(tmp / "fermo.png", tmp / "prova.jpg")
+    import anteprima_telefono as T
+    T.pannello(Image.open(tmp / "fermo.png").convert("RGB"), T.ORDINE, 420).save(tmp / "telefono.jpg", quality=90)
     if err:
         print("\n".join("ERRORE: " + x for x in err))
         if not prova:
-            raise SystemExit(f"{len(err)} errori: niente uscita (guarda {tmp}/prova.jpg)")
+            raise SystemExit(f"{len(err)} errori: niente uscita (guarda {tmp}/telefono.jpg e {tmp}/prova.jpg)")
     if prova:
-        print("prova:", tmp / "prova.jpg", "| animazione finita a", round(tfine, 2), "s"); return
+        print("prova:", tmp / "prova.jpg", "e", tmp / "telefono.jpg", "| animazione finita a", round(tfine, 2), "s"); return
     out = REPO / "infografiche"; out.mkdir(exist_ok=True)
     png = out / f"{sp['id']}.png"; shutil.copy(tmp / "fermo.png", png)
     (KIT / "infografiche" / f"{sp['id']}_didascalia.txt").write_text(didascalia, encoding="utf-8")
