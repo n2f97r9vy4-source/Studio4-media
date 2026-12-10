@@ -25,7 +25,8 @@ gli spazi e usa le giuste proporzioni, le giuste grandezze dei testi"):
 Regole (bacheca e note di progetto), controllate qui e bloccanti:
   - titolo, righe, striscia e invito stanno nella zona che Instagram e TikTok non coprono (ZONA), con 30 px di margine dentro il
     ritaglio 4:5 del feed; sopra e sotto restano le onde di sfondo, la frase obbligatoria e i crediti delle foto;
-  - logo sempre senza sfondo bianco, senza riquadro e senza ombra (Valerio 9/12/2026);
+  - logo in alto a destra, sopra il titolo (Valerio 10/12/2026: "Logo in alto a destra"), sempre senza sfondo bianco, senza
+    riquadro e senza ombra (Valerio 9/12/2026); in fondo resta solo l'invito con il numero WhatsApp;
   - mai nomi dei produttori, mai parole assolute, mai prezzi, "nematodi" e non "galle", numero WhatsApp 393 666 4394;
   - foto prodotto solo da kit/assets/foto (scontorni fatti con kit/scontorna.py);
   - ogni foto di insetto o malattia deve avere autore e licenza in kit/infografiche/foto/crediti.json (solo CC0 o CC BY);
@@ -44,7 +45,7 @@ import s4kit as K  # noqa: E402
 
 W, HH = 1080, 1920
 X0, X1 = 90, 970            # colonna dei contenuti: a destra restano liberi i pulsanti di Instagram e TikTok
-Y0, Y1 = 315, 1500          # titolo, righe, striscia, logo e invito
+Y0, Y1 = 315, 1500          # logo, titolo, righe, striscia e invito
 ZONA = {"x0": X0 - 1, "x1": X1 + 1, "y0": Y0 - 1, "y1": Y1 + 1}
 FEED_45 = (285, 1635)       # ritaglio 4:5 dell'anteprima nel feed di Instagram
 GRIGLIA_34 = (240, 1680)    # ritaglio 3:4 della griglia del profilo
@@ -130,8 +131,9 @@ h1 .o{background:var(--ora)}
 .strip .et{flex:none;font-weight:700;font-size:16px;letter-spacing:1px;text-transform:uppercase;color:var(--dark);background:#FFD166;padding:7px 11px 6px;border-radius:9px;white-space:nowrap}
 .strip span:last-child{text-wrap:balance}
 .strip strong{font-weight:700;color:#BFF0CF}
-.piede{flex:none;margin-top:10px;height:46px;display:flex;align-items:center;gap:18px}
-.logo{height:46px;display:block}
+.testa{flex:none;height:58px;margin-bottom:14px;display:flex;align-items:center;justify-content:flex-end}
+.logo{height:58px;display:block}
+.piede{flex:none;margin-top:10px;height:30px;display:flex;align-items:center;justify-content:center}
 .cta{font-weight:700;font-size:24px;line-height:1.1;letter-spacing:-.3px;white-space:nowrap}
 .cta b{color:var(--acc);font-weight:700}
 .legale{position:absolute;left:90px;top:1512px;width:880px;font-weight:500;font-size:14px;line-height:1.25;color:#3f5a48}
@@ -263,7 +265,8 @@ def costruisci(sp, crediti):
         raise SystemExit(f"{len(sp['righe'])} righe: con più di {MAX_RIGHE} le scritte diventano troppo piccole (correzione di Valerio del 10/12/2026)")
     coppie = sp.get("riga") == "coppia"
     o = ['<!doctype html><html lang="it"><head><meta charset="utf-8"><style>', CSS, sp.get("css", ""), "</style></head><body>", sfondo(sp.get("seme", 4)), '<div id="z">']
-    h1, t = titolo(sp, 0.15)
+    o.append(f'<div class="testa" data-a="0.10"><img class="logo" data-z src="{K.LOGO.as_uri()}"></div>')
+    h1, t = titolo(sp, 0.35)
     o.append(h1)
     leg = ""
     if sp.get("legenda"):
@@ -278,7 +281,7 @@ def costruisci(sp, crediti):
         s = sp["striscia"]
         o.append(f'<div class="strip" data-z data-a="{t:.2f}"><span class="et">{e(s["etichetta"])}</span><span>{colora(s["testo"])}</span></div>')
         t += 0.4
-    o.append(f'<div class="piede" data-a="{t:.2f}"><img class="logo" data-z src="{K.LOGO.as_uri()}"><div class="cta" data-z>{colora(sp["invito"])}</div></div></div>')
+    o.append(f'<div class="piede" data-a="{t:.2f}"><div class="cta" data-z>{colora(sp["invito"])}</div></div></div>')
     tfine = t + 0.6
     aut = []
     for n in usate:

@@ -4,23 +4,23 @@ Sei prodotti a base di microrganismi, ognuno con le avversità che ha in etichet
 
 🟢 T34 Biocontrol (Trichoderma asperellum T34): marciumi del colletto e delle radici da Pythium, su solanacee e cucurbitacee in serra. Nel substrato o con l'irrigazione al trapianto. È un fungo vivo: si conserva a 4 °C.
 
-🟢 Amylo-X (Bacillus amyloliquefaciens D747): muffa grigia e oidio su pomodoro, peperone, melanzana e cucurbitacee; batteriosi su pomodoro, peperone e melanzana.
+🟢 Amylo-X (Bacillus amyloliquefaciens D747): muffa grigia e oidio su pomodoro, peperone, melanzana e cucurbitacee in serra; in campo anche la batteriosi del pomodoro.
 
 🟢 Taegro (Bacillus amyloliquefaciens FZB24): oidio su solanacee e cucurbitacee, alternariosi su pomodoro, peperone e melanzana. Si tratta fino a 4 ore prima della raccolta; lavora meglio tra 15 e 30 °C.
 
-🟢 Kristal 32 WG (Bacillus thuringiensis kurstaki ABTS-351): Tuta absoluta, nottua gialla, Spodoptera e plusia su pomodoro, peperone, melanzana e cetriolo. Agisce sulle larve che lo mangiano: alla comparsa delle prime larve, nelle ore più fresche, meglio verso sera.
+🟢 Kristal 32 WG (Bacillus thuringiensis kurstaki ABTS-351): Tuta absoluta, nottua gialla, Spodoptera e plusia su pomodoro, peperone, melanzana e cetriolo. Agisce sulle larve che lo mangiano: alla comparsa delle prime larve, nelle ore più fresche, meglio verso sera. Tra trattamento e raccolta almeno 2 giorni.
 
 🟢 Naturalis (Beauveria bassiana ATCC 74040): mosca bianca, tripidi e ragnetto rosso su solanacee e cucurbitacee; sul pomodoro anche l'eriofide rugginoso. In etichetta l'intervallo di pre-raccolta non è necessario.
 
-🟢 Bioact Prime DC (Purpureocillium lilacinum 251): nematodi galligeni (Meloidogyne). Con la manichetta 7–14 giorni prima del trapianto, poi ogni 4–6 settimane, con il terreno sempre umido.
+🟢 Bioact Prime DC (Paecilomyces lilacinus 251, oggi Purpureocillium lilacinum): nematodi galligeni (Meloidogyne). Con la manichetta 7–14 giorni prima del trapianto, poi ogni 4–6 settimane, con il terreno sempre umido.
 
-💡 Lo sapevi? Conta il ceppo, non solo la specie: D747 e FZB24 sono lo stesso batterio, ma in etichetta hanno malattie diverse.
+💡 Lo sapevi? Conta il ceppo, non solo la specie: D747 e FZB24 sono la stessa specie e hanno tutti e due l'oidio, ma sulle solanacee la muffa grigia è del primo, l'alternariosi del secondo.
 
 📍 Li trovi al banco di Studio 4, Via A. Pacinotti 1, Vittoria (RG)
 📲 WhatsApp 393 666 4394
 
 Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.
 
-📷 Foto di insetti e malattie da iNaturalist. CC BY 4.0: Bonnie Semmling, Tyler Ekholm, Bryan Rennick, Ben Jobson, Rich Sommer, Reid Hardin. Le altre sono CC0.
+📷 Foto: iNaturalist. CC BY 4.0: Nick Kleinschmidt, Tyler Ekholm, Bryan Rennick, Ben Jobson, Rich Sommer, Reid Hardin. Le altre CC0.
 
 #studio4srl #agricoltura #ortaggiinserra #difesabiologica #vittoria
