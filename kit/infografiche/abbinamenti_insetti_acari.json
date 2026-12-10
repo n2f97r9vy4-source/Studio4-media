@@ -1,0 +1,160 @@
+{
+ "id": "abbinamenti_insetti_acari",
+ "riga": "coppia",
+ "stesso_colore": true,
+ "titolo": [
+  "5 ABBINAMENTI",
+  "[INSETTI E ACARI]"
+ ],
+ "sottotitolo": "Ortaggi in serra: due prodotti, due meccanismi d'azione",
+ "larghezza_foto": 54,
+ "sovrapposizione": 9,
+ "larghezza_testo": 362,
+ "durata": 15,
+ "passo": 0.8,
+ "seme": 11,
+ "righe": [
+  {
+   "foto": [
+    "altacor",
+    "sivanto"
+   ],
+   "prodotti": [
+    "Altacor",
+    "Sivanto Prime"
+   ],
+   "gruppi": [
+    "IRAC 28",
+    "IRAC 4D"
+   ],
+   "colture": "pomodoro, peperone, melanzana",
+   "bersagli": [
+    {
+     "foto": [
+      "tuta_frutti.jpg",
+      "nottua_gialla_2.jpg"
+     ],
+     "nome": "Tuta e nottue",
+     "tipo": "ins"
+    },
+    {
+     "foto": "afidi.jpg",
+     "nome": "Afidi",
+     "tipo": "ins"
+    }
+   ]
+  },
+  {
+   "foto": [
+    "affirm",
+    "kristal"
+   ],
+   "prodotti": [
+    "Affirm",
+    "Kristal 32 WG"
+   ],
+   "gruppi": [
+    "IRAC 6",
+    "IRAC 11A"
+   ],
+   "colture": "pomodoro, peperone, melanzana",
+   "bersagli": [
+    {
+     "foto": "tuta_larva.jpg",
+     "nome": "Tuta",
+     "tipo": "ins"
+    },
+    {
+     "foto": "spodoptera.jpg",
+     "nome": "Nottue",
+     "tipo": "ins"
+    }
+   ]
+  },
+  {
+   "foto": [
+    "laser",
+    "oikos"
+   ],
+   "prodotti": [
+    "Laser 120 SC",
+    "Oikos"
+   ],
+   "gruppi": [
+    "IRAC 5",
+    "IRAC UN"
+   ],
+   "colture": "pomodoro, peperone, melanzana",
+   "bersagli": [
+    {
+     "foto": "tripidi.jpg",
+     "nome": "Tripidi",
+     "tipo": "ins"
+    },
+    {
+     "foto": "minatrice.jpg",
+     "nome": "Minatrici",
+     "tipo": "ins"
+    }
+   ]
+  },
+  {
+   "foto": [
+    "kanemite",
+    "matacar"
+   ],
+   "prodotti": [
+    "Kanemite",
+    "Matacar FL"
+   ],
+   "gruppi": [
+    "IRAC 20B",
+    "IRAC 10A"
+   ],
+   "colture": "melanzana, zucchino, cetriolo",
+   "bersagli": [
+    {
+     "foto": "ragnetto_rosso.jpg",
+     "nome": "Ragnetto rosso",
+     "tipo": "ins"
+    },
+    {
+     "nota": "Forme mobili|più uova"
+    }
+   ]
+  },
+  {
+   "foto": [
+    "milbeknock",
+    "naturalis"
+   ],
+   "prodotti": [
+    "Milbeknock",
+    "Naturalis"
+   ],
+   "gruppi": [
+    "IRAC 6",
+    "IRAC UNF"
+   ],
+   "colture": "pomodoro, melanzana",
+   "bersagli": [
+    {
+     "foto": "eriofide.jpg",
+     "nome": "Eriofide",
+     "tipo": "ins"
+    },
+    {
+     "foto": "mosca_bianca.jpg",
+     "nome": "Mosca bianca",
+     "tipo": "ins"
+    }
+   ]
+  }
+ ],
+ "striscia": {
+  "etichetta": "Prima di miscelare",
+  "testo": "Mai insieme due prodotti dello {stesso gruppo IRAC}. Fai la {prova di miscibilità}; vale la carenza più lunga."
+ },
+ "invito": "Al banco di Vittoria (RG) · WhatsApp [393 666 4394]",
+ "didascalia": "🎯 Insetti e acari in serra: cinque abbinamenti tra insetticidi e acaricidi. La regola è una: due prodotti, due meccanismi d'azione (gruppi IRAC diversi).\n\n1️⃣ Altacor + Sivanto Prime (clorantraniliprolo, IRAC 28 + flupyradifurone, IRAC 4D): larve di Tuta e nottue più afidi e mosca bianca su pomodoro, peperone e melanzana. Sivanto Prime in serra solo in strutture permanenti e chiuse.\n\n2️⃣ Affirm + Kristal 32 WG (emamectina benzoato, IRAC 6 + Bacillus thuringiensis kurstaki, IRAC 11A): Tuta e nottue su pomodoro, peperone e melanzana. Stesse larve, due meccanismi: il primo per contatto e ingestione, il secondo solo per ingestione, sulle larve giovani.\n\n3️⃣ Laser 120 SC + Oikos (spinosad, IRAC 5 + azadiractina, IRAC UN): tripidi e minatrici, più afidi e mosca bianca, su pomodoro, peperone e melanzana. Laser contiene una sostanza attiva tossica per le api.\n\n4️⃣ Kanemite + Matacar FL (acequinocil, IRAC 20B + exitiazox, IRAC 10A): ragnetto rosso su pomodoro, peperone, melanzana, zucchino e cetriolo. Il primo lavora sulle forme mobili, il secondo su uova e larve: l'abbinamento lo suggeriscono tutte e due le etichette.\n\n5️⃣ Milbeknock + Naturalis (milbemectina, IRAC 6 + Beauveria bassiana, IRAC UNF): eriofide e ragnetto rosso più mosca bianca e tripidi su pomodoro e melanzana; su zucchino e cetriolo ragnetto rosso, mosca bianca e tripidi. L'etichetta di Naturalis ammette la miscela con gli insetticidi; Milbeknock non si usa con le api in attività.\n\n💡 Lo sapevi? Affirm e Milbeknock sono dello stesso gruppo (IRAC 6): non vanno nella stessa botte.\n\n⚠️ Prima di miscelare: prova di miscibilità in poca acqua. Vale la carenza più lunga e ogni prodotto resta sulle colture della sua etichetta.\n\n📍 Banco di Studio 4, Via A. Pacinotti 1, Vittoria (RG)\n📲 WhatsApp 393 666 4394\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto. Vendita ai possessori di patentino.\n\n📷 Foto: iNaturalist. CC BY 4.0: Henry Van T. Cotter, Lucas Kaminski, Ben Jobson. Le altre CC0.\n\n#studio4srl #agricoltura #ortaggiinserra #difesaintegrata #vittoria"
+}

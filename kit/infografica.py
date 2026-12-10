@@ -3,6 +3,8 @@
 
 Una tabella "chi controlla cosa": a sinistra il prodotto (foto scontornata del kit), a destra le foto di insetti e malattie
 che ha in etichetta. Esce come immagine (png) e come video muto in cui le righe compaiono una alla volta e poi l'immagine resta ferma.
+Due tipi di riga: un prodotto per riga (microrganismi_serra.json) oppure, con "riga": "coppia", due prodotti da usare insieme con le
+colture e i due bersagli (miscele_insetticida_fungicida.json, abbinamenti_insetti_acari.json).
 
 Uso:  python3 kit/infografica.py kit/infografiche/<id>.json [--prova] [--solo-immagine]
       --prova           scrive solo /tmp/infografica_<id>/prova.jpg con la zona sicura e i ritagli disegnati sopra
@@ -14,8 +16,9 @@ Impaginazione (correzioni di Valerio del 10/12/2026: "scritte con caratteri ugua
 gli spazi e usa le giuste proporzioni, le giuste grandezze dei testi"):
   - un solo carattere, Poppins dritto (il kit ha Regular, Medium e Bold: niente corsivi, che il browser disegnerebbe finti);
   - poche grandezze fisse, uguali in tutte le infografiche: titolo 100 su due righe, sottotitolo e nomi dei prodotti 30,
-    scritte e note delle caselle 22, testo 20. Nessuna scritta viene rimpicciolita per farla entrare: se non entra il programma
-    si ferma e si cambia la parola o la griglia;
+    scritte e note delle caselle 22, testo e gruppi IRAC/FRAC 20. Nessuna scritta viene rimpicciolita per farla entrare e le
+    scritte delle caselle vanno a capo solo dove lo dice la scheda (|): se una non entra il programma si ferma e si cambia la
+    parola o la griglia;
   - griglia regolare: le stesse colonne in ogni riga, caselle uguali, le righe si dividono in parti uguali lo spazio;
   - poco testo nell'immagine: il resto va in didascalia. Al massimo 6 righe.
 
@@ -69,7 +72,7 @@ def colora(s):
 
 
 # Scala dei caratteri (px): titolo 100 · sottotitolo e nomi dei prodotti 30 · invito 24 · scritte e note delle caselle 22 ·
-# testo 20 · righe piccole dentro le caselle 16 · frase obbligatoria 14 · crediti 12.
+# testo, colture e gruppi IRAC/FRAC 20 · righe piccole dentro le caselle 16 · frase obbligatoria 14 · crediti 12.
 CSS = K.FONT + """
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--acc:#1B9A4B;--dark:#0E3B22;--ora:#DF502E;--carta:#FFFFFF;--bordo:#D2E4D6;--tenue:#3F5A48}
@@ -102,7 +105,7 @@ h1 .o{background:var(--ora)}
 .t .ph{position:absolute;inset:0;display:flex;gap:2px;background:#fff}
 .t .ph img{flex:1 1 0;min-width:0;height:100%;object-fit:cover}
 .t>span{position:absolute;left:0;right:0;bottom:0;z-index:2;color:#fff;font-weight:700;font-size:22px;line-height:1.06;text-align:center;letter-spacing:-.3px;
- padding:26px 4px 9px;background:linear-gradient(180deg,rgba(6,30,16,0) 0%,rgba(6,30,16,.62) 38%,rgba(6,30,16,.93) 100%);text-shadow:0 1px 3px rgba(0,0,0,.55)}
+ white-space:nowrap;padding:26px 4px 9px;background:linear-gradient(180deg,rgba(6,30,16,0) 0%,rgba(6,30,16,.62) 38%,rgba(6,30,16,.93) 100%);text-shadow:0 1px 3px rgba(0,0,0,.55)}
 .t small{display:block;font-weight:500;font-size:16px;line-height:1.1;letter-spacing:0;margin-top:2px}
 .t.ins>span,.t.mal>span{padding-bottom:13px}
 .t.ins::after,.t.mal::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;z-index:3;background:#35D07F}
@@ -114,15 +117,14 @@ h1 .o{background:var(--ora)}
 .pp .ph{height:100%;display:flex;align-items:center;justify-content:center}
 .pp .piu{flex:none;width:26px;height:26px;border-radius:50%;background:var(--dark);color:#fff;font-weight:700;font-size:22px;line-height:27px;text-align:center;
  margin:0 -3px;z-index:2}
-.nu{flex:none;width:58px;display:flex;align-items:center;justify-content:center;padding-left:12px;font-weight:700;font-size:54px;letter-spacing:-2px;color:var(--acc)}
 .tx2{flex:none;display:flex;flex-direction:column;justify-content:center;padding-left:12px;min-width:0}
 .cl{white-space:nowrap}
 .n1{color:var(--acc)}
 .n2{color:var(--ora)}
 .n2 em{color:var(--dark);margin:0 7px 0 0}
 .n1 em{color:var(--dark);margin:0 7px}
-.sa{font-weight:700;font-size:17px;line-height:1.2;letter-spacing:-.1px;color:var(--tenue);margin-top:3px;white-space:nowrap}
-.pc{font-weight:500;font-size:20px;line-height:1.2;letter-spacing:-.2px;color:var(--dark);margin-top:5px;text-wrap:balance}
+.gr{display:inline-block;position:relative;top:-4px;margin-left:8px;padding:4px 8px 2px;border-radius:9px;background:#E1F1E5;color:var(--dark);font-weight:700;font-size:20px;
+ line-height:1.15;letter-spacing:0}
 .strip{flex:none;margin-top:8px;min-height:60px;border-radius:16px;background:var(--dark);color:#fff;padding:7px 18px 6px;font-weight:500;font-size:20px;line-height:1.18;
  letter-spacing:-.2px;display:flex;align-items:center;gap:15px;overflow:hidden}
 .strip .et{flex:none;font-weight:700;font-size:16px;letter-spacing:1px;text-transform:uppercase;color:var(--dark);background:#FFD166;padding:7px 11px 6px;border-radius:9px;white-space:nowrap}
@@ -222,26 +224,19 @@ def riga_agente(r, i, t0, sp, crediti, usate):
 
 
 def riga_coppia(r, i, t0, sp, crediti, usate):
-    """Riga "due prodotti insieme": le due confezioni con il più in mezzo, i due nomi (verde il primo, arancione il secondo) con le
-    colture, e le caselle di quello che controllano (bordo verde insetti e acari, arancione malattie).
-    Con "numerate" e "perche" diventa la riga tecnica: numero, nomi su una riga, sostanze attive e perché si usano insieme."""
-    wf = sp.get("larghezza_foto", 64); wt = sp.get("larghezza_testo", 300); num = sp.get("numerate"); ov = sp.get("sovrapposizione", 3)
-    o = [f'<div class="row" style="--fascia:{r.get("fascia", "var(--acc)")}" data-a="{t0:.2f}" data-m="sx" data-d="0.55">']
-    if num:
-        o.append(f'<div class="nu" data-z data-a="{t0 + .08:.2f}" data-m="pop">{i + 1}</div>')
-    largo = wf * 2 + 26 - 2 * ov + (8 if num else 20)
-    o.append(f'<div class="pp" style="width:{largo}px;padding-left:{8 if num else 20}px" data-a="{t0 + .12:.2f}" data-m="pop">'
-             f'<div class="ph" style="width:{wf}px"><img src="{foto_prodotto(r["foto"][0])}"></div><div class="piu" style="margin:0 -{ov}px">+</div>'
-             f'<div class="ph" style="width:{wf}px"><img src="{foto_prodotto(r["foto"][1])}"></div></div>')
+    """Riga "due prodotti insieme": le due confezioni con il più a cavallo, i due nomi uno sotto l'altro (verde il primo, arancione
+    il secondo; tutti e due verdi con "stesso_colore"), le colture su una riga e le due caselle di quello che controllano (bordo verde
+    insetti e acari, arancione malattie). "gruppi" mette accanto a ogni nome il suo gruppo (IRAC o FRAC)."""
+    wf = sp.get("larghezza_foto", 64); wt = sp.get("larghezza_testo", 300); ov = sp.get("sovrapposizione", 3)
+    gr = [f'<span class="gr">{e(g)}</span>' for g in r["gruppi"]] if r.get("gruppi") else ["", ""]
     col2 = "var(--acc)" if sp.get("stesso_colore") else "var(--ora)"
-    if r.get("perche"):
-        o.append(f'<div class="tx2" style="width:{wt}px" data-z><div class="n1">{e(r["prodotti"][0])}<em>+</em><span style="color:{col2}">{e(r["prodotti"][1])}</span></div>'
-                 + (f'<div class="sa">{e(r["sostanze"])}</div>' if r.get("sostanze") else "") + f'<div class="pc">{e(r["perche"])}</div></div>')
-    else:
-        o.append(f'<div class="tx2" style="width:{wt}px" data-z><div class="n1">{e(r["prodotti"][0])}</div>'
-                 f'<div class="n2" style="color:{col2}"><em>+</em>{e(r["prodotti"][1])}</div>'
-                 + (f'<div class="cl">{e(r["colture"])}</div>' if r.get("colture") else "") + "</div>")
-    o.append('<div class="tl">')
+    o = [f'<div class="row" style="--fascia:{r.get("fascia", "var(--acc)")}" data-a="{t0:.2f}" data-m="sx" data-d="0.55">',
+         f'<div class="pp" style="width:{wf * 2 + 26 - 2 * ov + 20}px" data-a="{t0 + .12:.2f}" data-m="pop">'
+         f'<div class="ph" style="width:{wf}px"><img src="{foto_prodotto(r["foto"][0])}"></div><div class="piu" style="margin:0 -{ov}px">+</div>'
+         f'<div class="ph" style="width:{wf}px"><img src="{foto_prodotto(r["foto"][1])}"></div></div>',
+         f'<div class="tx2" style="width:{wt}px" data-z><div class="n1">{e(r["prodotti"][0])}{gr[0]}</div>'
+         f'<div class="n2" style="color:{col2}"><em>+</em>{e(r["prodotti"][1])}{gr[1]}</div>'
+         + (f'<div class="cl">{e(r["colture"])}</div>' if r.get("colture") else "") + '</div><div class="tl">']
     o += [casella(b, t0 + .34 + j * .1, crediti, usate) for j, b in enumerate(r["bersagli"])]
     o.append("</div></div>")
     return "".join(o)
@@ -312,7 +307,7 @@ def testi_scheda(sp):
     for r in sp["righe"]:
         if r.get("attesa"):
             continue
-        parti += [r.get("organismo", ""), r.get("colture", ""), r.get("perche", ""), r.get("sostanze", "")]
+        parti += [r.get("organismo", ""), r.get("colture", ""), " ".join(r.get("gruppi", []))]
         parti += [b.get("nome", "") + " " + b.get("sotto", "") + " " + b.get("nota", "") for b in r.get("bersagli", [])]
     return " ".join(parti)
 

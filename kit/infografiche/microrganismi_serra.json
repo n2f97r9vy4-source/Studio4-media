@@ -90,7 +90,7 @@
    "bersagli": [
     {
      "foto": "mosca_bianca_2.jpg",
-     "nome": "Mosca bianca"
+     "nome": "Mosca|bianca"
     },
     {
      "foto": "tripidi.jpg",
@@ -98,7 +98,7 @@
     },
     {
      "foto": "ragnetto_rosso.jpg",
-     "nome": "Ragnetto rosso",
+     "nome": "Ragnetto|rosso",
      "fuoco": "50% 100%"
     }
    ]
