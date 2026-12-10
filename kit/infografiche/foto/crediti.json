@@ -1,0 +1,186 @@
+{
+ "colletto.jpg": {
+  "autore": "Collier Sparks",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/524277474",
+  "soggetto": "Pythium: piantina collassata al colletto",
+  "osservazione": "https://www.inaturalist.org/observations/fe5f1cf2-9698-4157-bdfc-fd62b306b29d",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "radici.jpg": {
+  "autore": "Collier Sparks",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/524277474",
+  "soggetto": "Pythium: radici marcite",
+  "osservazione": "https://www.inaturalist.org/observations/fe5f1cf2-9698-4157-bdfc-fd62b306b29d",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "muffa_grigia.jpg": {
+  "autore": "Terhi Jakonen",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/460931521",
+  "soggetto": "Botrytis cinerea (muffa grigia) su un frutto",
+  "osservazione": "https://www.inaturalist.org/observations/7279ae24-a76e-4f2f-b65b-c0799c09e7ee",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "muffa_grigia_2.jpg": {
+  "autore": "Nick Kleinschmidt",
+  "licenza": "CC BY",
+  "fonte": "https://www.inaturalist.org/photos/339295632",
+  "soggetto": "Botrytis cinerea (muffa grigia) su un frutto",
+  "osservazione": "https://www.inaturalist.org/observations/4f7291e4-2efe-47f2-b25b-14fbc6252ac2",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "oidio_pomodoro.jpg": {
+  "autore": "Tyler Ekholm",
+  "licenza": "CC BY",
+  "fonte": "https://www.inaturalist.org/photos/163801054",
+  "soggetto": "Erysiphe neolycopersici (oidio) su foglia di pomodoro",
+  "osservazione": "https://www.inaturalist.org/observations/73a8d8fa-65c4-4d3b-9acf-1ce59031b84d",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "oidio_zucchino.jpg": {
+  "autore": "Alex Heyman",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/594079900",
+  "soggetto": "Podosphaera xanthii (oidio) su foglia di cucurbitacea",
+  "osservazione": "https://www.inaturalist.org/observations/5a0e55ed-9219-48b1-a3d5-04652488f064",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "batteriosi.jpg": {
+  "autore": "Bonnie Semmling",
+  "licenza": "CC BY",
+  "fonte": "https://www.inaturalist.org/photos/575282935",
+  "soggetto": "Xanthomonas vesicatoria (maculatura batterica) su peperone",
+  "osservazione": "https://www.inaturalist.org/observations/67295be4-d637-48af-8cd2-b7a405541000",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "alternaria.jpg": {
+  "autore": "Bryan Rennick",
+  "licenza": "CC BY",
+  "fonte": "https://www.inaturalist.org/photos/83645468",
+  "soggetto": "Alternaria solani (alternariosi)",
+  "osservazione": "https://www.inaturalist.org/observations/f7cea786-3238-4f57-9007-f919d3d53689",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "tuta_mine.jpg": {
+  "autore": "Ben Jobson",
+  "licenza": "CC BY",
+  "fonte": "https://www.inaturalist.org/photos/346528546",
+  "soggetto": "Tuta absoluta: mine su foglia di pomodoro",
+  "osservazione": "https://www.inaturalist.org/observations/e1a18770-ec13-4f23-b548-8bcce27a1c8d",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "tuta_frutti.jpg": {
+  "autore": "Henry Van T. Cotter",
+  "licenza": "CC BY",
+  "fonte": "https://www.inaturalist.org/photos/43651829",
+  "soggetto": "Tuta absoluta: danno sul frutto di pomodoro",
+  "osservazione": "https://www.inaturalist.org/observations/ea676140-5979-4b9b-8225-f2dc8e08ac3e",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "tuta_adulto.jpg": {
+  "autore": "Joey Bom",
+  "licenza": "CC BY",
+  "fonte": "https://www.inaturalist.org/photos/431980214",
+  "soggetto": "Tuta absoluta, adulto",
+  "osservazione": "https://www.inaturalist.org/observations/5eac1a78-4550-4c6e-9584-d237fa4a6e36",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "nottua_gialla.jpg": {
+  "autore": "Federico Biguzzi",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/747073272",
+  "soggetto": "Helicoverpa armigera (nottua gialla), larva su pomodoro",
+  "osservazione": "https://www.inaturalist.org/observations/406609923",
+  "controllo_licenza": "scheda GBIF dell'osservazione 6871502126, letta il 10/12/2026"
+ },
+ "spodoptera.jpg": {
+  "autore": "Ben Jobson",
+  "licenza": "CC BY",
+  "fonte": "https://www.inaturalist.org/photos/626831617",
+  "soggetto": "Spodoptera exigua, larva",
+  "osservazione": "https://www.inaturalist.org/observations/344051842",
+  "controllo_licenza": "scheda GBIF dell'osservazione 6185650277, letta il 10/12/2026"
+ },
+ "plusia.jpg": {
+  "autore": "Athan",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/462166272",
+  "soggetto": "Chrysodeixis chalcites (plusia), larva",
+  "osservazione": "https://www.inaturalist.org/observations/f1c98041-702a-4e7d-be5f-6c3a56062c96",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "mosca_bianca.jpg": {
+  "autore": "Fabian Battiege",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/576295978",
+  "soggetto": "Trialeurodes vaporariorum (mosca bianca), adulti",
+  "osservazione": "https://www.inaturalist.org/observations/9d314add-57e5-4393-8fc2-34f161225aeb",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "mosca_bianca_2.jpg": {
+  "autore": "Rich Sommer",
+  "licenza": "CC BY",
+  "fonte": "https://www.inaturalist.org/photos/556762359",
+  "soggetto": "Trialeurodes vaporariorum (mosca bianca), adulti",
+  "osservazione": "https://www.inaturalist.org/observations/996a2918-a002-4366-a350-d4d1b973eee2",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "tripidi.jpg": {
+  "autore": "Jesse Rorabaugh",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/14827649",
+  "soggetto": "Frankliniella occidentalis (tripide)",
+  "osservazione": "https://www.inaturalist.org/observations/62b33395-e4a2-4e03-bbf1-551bf6cc09d0",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "ragnetto.jpg": {
+  "autore": "余世文",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/351902091",
+  "soggetto": "Tetranychus urticae (ragnetto rosso)",
+  "osservazione": "https://www.inaturalist.org/observations/61747a54-8786-45a9-8d95-784b8c204d69",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "eriofide.jpg": {
+  "autore": "余世文",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/378027160",
+  "soggetto": "Aculops lycopersici (eriofide rugginoso)",
+  "osservazione": "https://www.inaturalist.org/observations/9cb9292f-cf30-4faf-847a-e381a0ae8964",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "nematodi.jpg": {
+  "autore": "Reid Hardin",
+  "licenza": "CC BY",
+  "fonte": "https://www.inaturalist.org/photos/530291161",
+  "soggetto": "Meloidogyne incognita: radici colpite",
+  "osservazione": "https://www.inaturalist.org/observations/49d2c46d-3c1a-4e33-8337-5ec1ae7386f0",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "afidi.jpg": {
+  "autore": "Jesse Rorabaugh",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/31595121",
+  "soggetto": "Myzus persicae (afidi)",
+  "osservazione": "https://www.inaturalist.org/observations/093c6808-6af5-476f-b2e6-263a88b07af1",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "peronospora.jpg": {
+  "autore": "Michael Bomford",
+  "licenza": "CC0",
+  "fonte": "https://www.inaturalist.org/photos/575882574",
+  "soggetto": "Phytophthora infestans (peronospora) su pomodoro",
+  "osservazione": "https://www.inaturalist.org/observations/ba36fccb-be67-4445-bed5-5d9ae9495e32",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ },
+ "cladosporiosi.jpg": {
+  "autore": "Roman Titov",
+  "licenza": "CC BY",
+  "fonte": "https://www.inaturalist.org/photos/216896543",
+  "soggetto": "Fulvia fulva (cladosporiosi) su pomodoro",
+  "osservazione": "https://www.inaturalist.org/observations/5c42a362-0230-43bf-ac58-ed6707844e7e",
+  "controllo_licenza": "elenco ufficiale inaturalist-open-data (photos.csv.gz), letto il 10/12/2026"
+ }
+}
