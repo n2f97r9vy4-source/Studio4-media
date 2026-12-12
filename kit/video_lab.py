@@ -71,8 +71,25 @@ with sync_playwright() as pw:
     # controllo: niente deve uscire dalla zona sicura (sotto 1660 px)
     over = p.evaluate("()=>[...document.querySelectorAll('.s')].map((s,i)=>{const t=s.getBoundingClientRect().top;let m=0;s.querySelectorAll('.c,.ph,.sub,.sub2,h1,.fin p').forEach(e=>{m=Math.max(m,e.getBoundingClientRect().bottom-t)});return [i+1,Math.round(m)]})")
     print("fondo contenuti (px):", over)
+    p.add_style_tag(content=".hid{visibility:hidden!important}")
+    STRATI = {}
     for i in range(len(pagine)):
+        s_ = p.locator(".s").nth(i)
         p.locator(".s").nth(i).screenshot(path=str(TMP / f"o{i}.png"), omit_background=True)
+        # strati: 0 = intestazione (top/fin), poi foto, schede, fonte in ordine
+        sel = [".top,.fin", ".ph", ".c", ".fonte"]
+        els = []
+        for q in sel:
+            n = s_.locator(q).count()
+            for k in range(n):
+                els.append((q, k))
+        STRATI[i] = []
+        for j, (q, k) in enumerate(els):
+            p.evaluate("([i,q,k])=>{const s=document.querySelectorAll('.s')[i];s.querySelectorAll('.top,.fin,.ph,.c,.fonte').forEach(e=>e.classList.add('hid'));const t=s.querySelectorAll(q)[k];t.classList.remove('hid');t.querySelectorAll('.c').forEach(e=>e.classList.add('hid'))}", [i, q, k])
+            if q == ".top,.fin":  # le schede dentro .top non esistono, ma il contenitore .c sta fuori: ok
+                pass
+            out = TMP / f"o{i}_{j}.png"; s_.screenshot(path=str(out), omit_background=True); STRATI[i].append(out)
+            p.evaluate("(i)=>document.querySelectorAll('.s')[i].querySelectorAll('.hid').forEach(e=>e.classList.remove('hid'))", i)
     b.close()
 
 def sfondo_args(pg, sec):
@@ -96,12 +113,22 @@ parti = []
 for i, pg in enumerate(pagine):
     sec = pg.get("sec", 5.5)
     inp, bg = sfondo_args(pg, sec)
-    fc = (f"{bg}[b];[1:v]format=rgba[o];[b][o]overlay=0:0,format=yuv420p,"
-          f"fade=t=in:st=0:d=0.3,fade=t=out:st={sec-0.3}:d=0.3[v]")
+    strati = STRATI[i]; n = len(strati)
+    # tempi di comparsa: intestazione subito, poi gli altri distribuiti nel primo 70% della pagina
+    t0 = [0.15] + [0.15 + (sec * 0.7 - 0.15) * k / max(1, n - 1) for k in range(1, n)]
+    if pg.get("tempi"): t0 = pg["tempi"]
+    fc = f"{bg}[b0];"
+    extra = []
+    for k, (st, png) in enumerate(zip(t0, strati)):
+        extra += ["-loop", "1", "-framerate", str(FPS), "-t", str(sec), "-i", str(png)]
+        fc += (f"[{k+1}:v]format=rgba,fade=t=in:st={st:.2f}:d=0.35:alpha=1[l{k}];"
+               f"[b{k}][l{k}]overlay=x=0:y='if(lt(t,{st:.2f}),40,if(lt(t,{st+0.35:.2f}),40*(1-(t-{st:.2f})/0.35),0))'[b{k+1}];")
+    fc += f"[b{n}]format=yuv420p,fade=t=in:st=0:d=0.25,fade=t=out:st={sec-0.25}:d=0.25[v]"
     out = TMP / f"s{i:02d}.tmp.mp4"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", *inp, "-loop", "1", "-framerate", str(FPS), "-i", str(TMP / f"o{i}.png"),
-                    "-filter_complex", fc, "-map", "[v]", "-t", str(sec), "-r", str(FPS),
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", str(out)], check=True)
+    cmd = ["ffmpeg", "-v", "error", "-y", *inp, *extra, "-filter_complex", fc, "-map", "[v]", "-t", str(sec), "-r", str(FPS),
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", str(out)]
+    if pg.get("audio") or u.get("audio"): pass
+    subprocess.run(cmd, check=True)
     fin = TMP / f"s{i:02d}.mp4"; out.rename(fin); parti.append(fin)
     print("pagina", i + 1, "ok")
 (TMP / "lista.txt").write_text("".join(f"file '{x}'\n" for x in parti))
@@ -111,4 +138,9 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i
 for i in range(len(pagine)):
     shutil.copy(TMP / f"o{i}.png", TMP / f"anteprima_{i+1}.png")
 (Path(sys.argv[1]).with_name(f"{u['id']}_didascalia.txt")).write_text(u["didascalia"], encoding="utf-8")
+if u.get("audio"):
+    tmpd = dest.with_suffix(".tmp.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(dest), "-i", str(K.REPO / u["audio"]), "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", str(tmpd)], check=True)
+    tmpd.replace(dest)
 print("video:", dest)
