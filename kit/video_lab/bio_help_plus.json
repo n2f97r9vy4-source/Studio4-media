@@ -3,19 +3,19 @@
  "whatsapp": "393 666 4394",
  "scuro": 0.55,
  "pagine": [
-  {"tag": "Serra · Freddo e sbalzi", "titolo": "Notte fredda?<br>La pianta si ferma.", "sotto": "3 molecole antistress", "sotto2": "come lavorano dentro la cellula", "sec": 4.5},
+  {"tag": "Serra · Freddo e sbalzi", "titolo": "Notte fredda?<br>La pianta si ferma.", "sotto": "3 molecole contro lo stress", "sotto2": "e per far ripartire la pianta", "sec": 4.5},
   {"tag": "Il problema", "titolo": "Cosa succede<br>sotto stress", "schede": [
     ["Freddo o caldo", "Membrane meno stabili, enzimi che lavorano male"],
     ["Acqua", "La cellula perde acqua e turgore: gli stomi si chiudono"],
     ["Risultato", "Fotosintesi ferma, crescita bloccata, fiori che cascano"]], "sec": 6},
   {"tag": "Molecola 1", "titolo": "Glicinbetaina", "sotto": "l'osmoprotettore", "schede": [
-    ["Cosa fa", "Si accumula nella cellula e trattiene acqua senza disturbare il metabolismo"],
+    ["Cosa fa", "Aiuta la cellula a mantenere l'equilibrio idrico senza disturbare il metabolismo"],
     ["Protegge", "Stabilizza membrane ed enzimi, compreso l'apparato della fotosintesi"],
-    ["Lo sapevi?", "Pomodoro e solanacee ne accumulano pochissima da sole: per questo l'apporto conta"]], "sec": 6.5},
+    ["Lo sapevi?", "Pomodoro e altre solanacee coltivate ne accumulano poca da sole: per questo l'apporto conta"]], "sec": 6.5},
   {"tag": "Molecola 2", "titolo": "Trealosio", "sotto": "lo zucchero che fa da scudo", "schede": [
-    ["Cosa fa", "Quando la cellula si disidrata, prende il posto dell'acqua attorno a membrane e proteine"],
-    ["Protegge", "Forma uno strato vetroso che impedisce alle strutture di collassare"],
-    ["Risultato", "Turgore più a lungo e ripresa più rapida dopo lo stress"]], "sec": 6.5},
+    ["Cosa fa", "Quando la cellula perde acqua, aiuta a stabilizzare membrane e proteine"],
+    ["Segnale", "Fa da messaggero: attiva le difese della pianta contro lo stress"],
+    ["Risultato", "Aiuta a mantenere il turgore e favorisce la ripresa"]], "sec": 6.5},
   {"tag": "Molecola 3", "titolo": "Zeatina", "sotto": "la citochinina che fa ripartire", "schede": [
     ["Cosa fa", "Stimola la divisione cellulare: nuovi tessuti dopo il blocco"],
     ["Foglie", "Ritarda l'invecchiamento: foglie verdi e attive più a lungo"],
@@ -35,7 +35,7 @@
     ["No con", "Prodotti a base di rame o zolfo"],
     ["No con", "Oli minerali ed emulsioni"],
     ["Conserva", "Tra 0 e 35 °C · agita bene la soluzione prima dell'uso"]], "sec": 5.5},
-  {"chiusura": true, "legale": "Usare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto.", "sec": 4.5}
+  {"chiusura": true, "legale": "Prima dell'uso leggere sempre l'etichetta e la scheda tecnica del prodotto.", "sec": 4.5}
  ],
- "didascalia": "Notte fredda in serra e la pianta si ferma? Ecco cosa fanno glicinbetaina, trealosio e zeatina dentro la cellula. 🥶🍅\n\nSotto freddo o caldo la cellula perde acqua, le membrane perdono stabilità e gli enzimi lavorano male: gli stomi si chiudono e la crescita si blocca.\n\n• Glicinbetaina: osmoprotettore, trattiene l'acqua nella cellula e stabilizza membrane ed enzimi della fotosintesi. Pomodoro e solanacee ne accumulano pochissima da sole.\n• Trealosio: quando la cellula si disidrata prende il posto dell'acqua attorno a membrane e proteine e le protegge dal collasso.\n• Zeatina: citochinina naturale, rilancia la divisione cellulare, ritarda l'ingiallimento e sostiene l'allegagione.\n\nBio-Help Plus: concime organico ad azione antistress, azoto organico 9,5%, consentito in biologico.\n💧 Fogliare 1–2 kg/ha (100–200 g ogni 1.000 m²) · Fertirrigazione 5–10 kg/ha. Meglio prima dell'ondata di freddo o caldo. Non miscelare con rame, zolfo, oli minerali ed emulsioni.\n\nDosi da scheda tecnica. Chiedi al banco: Studio 4, Vittoria.\n\nUsare i prodotti fitosanitari con precauzione. Prima dell'uso leggere sempre l'etichetta e le informazioni sul prodotto.\n\n#studio4srl #agricoltura #coltivazioneinserra #biostimolanti #vittoria"
+ "didascalia": "Notte fredda in serra e la pianta si ferma? Ecco cosa fanno glicinbetaina, trealosio e zeatina dentro la cellula. 🥶🍅\n\nSotto freddo o caldo la cellula perde acqua, le membrane perdono stabilità e gli enzimi lavorano male: gli stomi si chiudono e la crescita si blocca.\n\n• Glicinbetaina: osmoprotettore, aiuta la cellula a mantenere l'equilibrio idrico e stabilizza membrane ed enzimi della fotosintesi. Pomodoro e altre solanacee coltivate ne accumulano poca da sole.\n• Trealosio: quando la cellula si disidrata aiuta a stabilizzare membrane e proteine e attiva le difese della pianta.\n• Zeatina: citochinina naturale, rilancia la divisione cellulare, ritarda l'ingiallimento e sostiene l'allegagione.\n\nBio-Help Plus: concime organico ad azione antistress, azoto organico 9,5%, consentito in biologico.\n💧 Fogliare 1–2 kg/ha (100–200 g ogni 1.000 m²) · Fertirrigazione 5–10 kg/ha. Meglio prima dell'ondata di freddo o caldo. Non miscelare con rame, zolfo, oli minerali ed emulsioni.\n\nDosi da scheda tecnica. Chiedi al banco: Studio 4, Vittoria.\n\nPrima dell'uso leggere sempre l'etichetta e la scheda tecnica del prodotto.\n\n#studio4srl #agricoltura #coltivazioneinserra #biostimolanti #vittoria"
 }
