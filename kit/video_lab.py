@@ -141,6 +141,6 @@ for i in range(len(pagine)):
 if u.get("audio"):
     tmpd = dest.with_suffix(".tmp.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(dest), "-i", str(K.REPO / u["audio"]), "-map", "0:v", "-map", "1:a",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", str(tmpd)], check=True)
+                    "-c:v", "copy", "-af", "apad", "-c:a", "aac", "-b:a", "160k", "-shortest", str(tmpd)], check=True)
     tmpd.replace(dest)
 print("video:", dest)
