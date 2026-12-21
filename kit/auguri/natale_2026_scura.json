@@ -1,0 +1,227 @@
+{
+  "id": "natale_2026_scura",
+  "richiesta": "Valerio, 21/12/2026: \"mi fai una foto per le storie di Instagram e TikTok per i giorni di chiusura di Natale, in cui auguriamo buone feste ai nostri clienti, buon Natale, quello che è, vedi un po' tu. E inoltre avvisiamo che saremo chiusi il 24, saremo aperti fino alle 12:30, anzi fino alle 12, mentre il 25 e il 26 saremo chiusi e riapriremo il 28. Forse, siccome sono a Rossi, è scontato che siamo chiusi il 25 e il 26, mettiamo direttamente, riapriremo il 28.\" e \"in stile l'offerta, cioè la promozione che volevamo fare per i 1000 follower, in quello stile lì come design.\"",
+  "colore": "studio4",
+  "titolo": [
+    "Buon Natale",
+    "e buone feste"
+  ],
+  "sotto_titolo": "a tutti i nostri clienti",
+  "immagine": "auguri/albero_natale_3d.png",
+  "bollino": {
+    "sopra": "TANTI",
+    "grande": "AUGURI",
+    "sotto": "da tutti noi"
+  },
+  "etichetta": "Orari delle feste",
+  "righe": [
+    {
+      "data": "2026-12-24",
+      "testo": "Aperti fino alle 12:00",
+      "colore": "arancio"
+    },
+    {
+      "data": "2026-12-28",
+      "testo": "Riapriamo",
+      "colore": "verde",
+      "accanto": "vi aspettiamo!"
+    }
+  ],
+  "palline": [
+    [
+      176,
+      122,
+      124,
+      "arancio"
+    ],
+    [
+      318,
+      64,
+      92,
+      "oro"
+    ],
+    [
+      452,
+      178,
+      106,
+      "verde"
+    ]
+  ],
+  "stelline": [
+    [
+      160,
+      842,
+      20,
+      "#F6B93B",
+      1
+    ],
+    [
+      196,
+      980,
+      10,
+      "#C8F2D6",
+      0.8
+    ],
+    [
+      142,
+      1062,
+      8,
+      "#F6B93B",
+      0.9
+    ],
+    [
+      866,
+      1050,
+      18,
+      "#F6B93B",
+      1
+    ],
+    [
+      800,
+      1098,
+      9,
+      "#C8F2D6",
+      0.8
+    ],
+    [
+      884,
+      960,
+      7,
+      "#F6B93B",
+      0.9
+    ],
+    [
+      650,
+      1072,
+      8,
+      "#F6B93B",
+      0.9
+    ],
+    [
+      196,
+      1600,
+      18,
+      "#F6B93B",
+      1
+    ],
+    [
+      330,
+      1668,
+      9,
+      "#C8F2D6",
+      0.8
+    ],
+    [
+      404,
+      1560,
+      8,
+      "#F6B93B",
+      0.9
+    ],
+    [
+      820,
+      420,
+      14,
+      "#F6B93B",
+      0.9
+    ],
+    [
+      880,
+      560,
+      8,
+      "#C8F2D6",
+      0.7
+    ]
+  ],
+  "punti_cerchio": [
+    [
+      292,
+      862,
+      4,
+      "#fff",
+      0.8
+    ],
+    [
+      322,
+      806,
+      3,
+      "#fff",
+      0.6
+    ],
+    [
+      556,
+      900,
+      4,
+      "#fff",
+      0.8
+    ],
+    [
+      520,
+      806,
+      3,
+      "#fff",
+      0.6
+    ],
+    [
+      270,
+      956,
+      3,
+      "#fff",
+      0.6
+    ],
+    [
+      574,
+      984,
+      3,
+      "#fff",
+      0.7
+    ],
+    [
+      362,
+      782,
+      2.5,
+      "#fff",
+      0.6
+    ]
+  ],
+  "uscita": "storia_natale_2026_verde_scuro_v1",
+  "regali": [
+    470,
+    1538,
+    430
+  ],
+  "colle": 1744,
+  "stelline_colle": [
+    [
+      170,
+      1826,
+      14,
+      "#F6B93B",
+      0.9
+    ],
+    [
+      300,
+      1872,
+      7,
+      "#C8F2D6",
+      0.7
+    ],
+    [
+      420,
+      1810,
+      6,
+      "#C8F2D6",
+      0.6
+    ],
+    [
+      960,
+      1850,
+      9,
+      "#F6B93B",
+      0.8
+    ]
+  ],
+  "tema": "scuro",
+  "etichetta_alta": "Natale 2026",
+  "cartella": "natale_2026"
+}

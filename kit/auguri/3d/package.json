@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Scene 3D di Natale per kit/storia_auguri.py (vedi kit/auguri/rendi_3d.py)",
+  "dependencies": {
+    "three": "0.188.0"
+  }
+}
